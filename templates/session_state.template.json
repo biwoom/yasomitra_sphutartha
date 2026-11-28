@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "project": "yasomitra",
+  "mode": "not_assigned",
+  "chapter": null,
+  "current_document": null,
+  "source_path": "",
+  "source_sha256": "",
+  "boundary_verified": false,
+  "assigned_units": [],
+  "completed_units": [],
+  "reviewed_units": [],
+  "saved_files": [],
+  "pending_issues": [],
+  "last_checkpoint": "",
+  "next_action": "Read STATUS.md and current user instruction before assigning work.",
+  "authorization_scope": "",
+  "checks": {
+    "structural": "not_run",
+    "linguistic": "not_run",
+    "doctrinal": "not_run",
+    "independent_edition_collation": "not_run"
+  }
+}

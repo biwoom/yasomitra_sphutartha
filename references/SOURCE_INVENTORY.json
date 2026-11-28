@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "scope": "user-provided project sources; copied byte-for-byte",
+  "files": [
+    {
+      "source_id": "SRC-01",
+      "original_workspace_filename": "01-0.-.md",
+      "path": "research/prior_overviews/01-0.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 91679,
+      "sha256": "a80fbdaa82b449b69148bf864875bf79d466cc3327078b448291a7dab8174df6",
+      "display_name": "0.해제.md"
+    },
+    {
+      "source_id": "SRC-02",
+      "original_workspace_filename": "02-md",
+      "path": "research/prior_overviews/02-md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 10228,
+      "sha256": "22e92b44a9ee408bac67615ceb0bf010590755aa8f856f39f618c9123140d257",
+      "display_name": "구사론-분별계품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-03",
+      "original_workspace_filename": "03-2.-.md",
+      "path": "research/prior_overviews/03-2.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 7138,
+      "sha256": "b9743ff20dcbb49bc79bf6afafe6719fe0e896d2d5ed64a9dbbd0135b637c254",
+      "display_name": "2.분별근품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-04",
+      "original_workspace_filename": "04-3.-.md",
+      "path": "research/prior_overviews/04-3.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 7923,
+      "sha256": "965d3b54cd1aaaf8995f7cb7ff9f2dae34dd1f93bf887d7967cd31c65d2c65f8",
+      "display_name": "3.분별세품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-05",
+      "original_workspace_filename": "05-4.-.md",
+      "path": "research/prior_overviews/05-4.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 7898,
+      "sha256": "b80d68ae27a34b6246640ab73e27966208ba8f6c6dd806f2656bd34a48a8d3b4",
+      "display_name": "4.분별업품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-06",
+      "original_workspace_filename": "06-5.-.md",
+      "path": "research/prior_overviews/06-5.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 8812,
+      "sha256": "bd0c91e287e394bad604beeddde6b5891cf1ab53d74289c1e19b346a362df847",
+      "display_name": "5.분별수면품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-07",
+      "original_workspace_filename": "07-6.-.md",
+      "path": "research/prior_overviews/07-6.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 6347,
+      "sha256": "af0fc2bb43d10273d89061833a952f6d562bf029b32341910646acc6cf18bea3",
+      "display_name": "6.분별현성품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-08",
+      "original_workspace_filename": "08-7.-.md",
+      "path": "research/prior_overviews/08-7.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 6453,
+      "sha256": "c67fc997201cc3f6056c15cd2e7cabb39272b9c25aee123e24714250ef8d0266",
+      "display_name": "7.분별지품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-09",
+      "original_workspace_filename": "09-8.-.md",
+      "path": "research/prior_overviews/09-8.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 7713,
+      "sha256": "0a068283187a2c9485598a1b4ce277a2b7a761156026d457a557477be8049830",
+      "display_name": "8.분별정품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-10",
+      "original_workspace_filename": "10-9.-.md",
+      "path": "research/prior_overviews/10-9.-.md",
+      "role": "R0 prior generated study overview; not primary textual evidence",
+      "authority": "prior_working_overview",
+      "size_bytes": 5658,
+      "sha256": "c61d1b8fc934dde14fa0814d4377864631d0eddd7db69040b385466a2b4a94c9",
+      "display_name": "9.파집아품연구-총론.md"
+    },
+    {
+      "source_id": "SRC-11",
+      "original_workspace_filename": "11-md",
+      "path": "sources/parallel/Abhidharmakosa_Sanskrit_Chinese_parallel.md",
+      "role": "S2 Sanskrit/Chinese parallel; bibliographic lineage must be checked",
+      "authority": "comparison_transcription",
+      "size_bytes": 2765670,
+      "sha256": "ea2e1787129f61d7537ac403eccf3aeea131e57a0eed1b3ae685384f0ba09b7c",
+      "display_name": "구사론범한대조-북경대.md"
+    },
+    {
+      "source_id": "SRC-12",
+      "original_workspace_filename": "12-T29n1558.xml",
+      "path": "sources/cbeta/T29n1558.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 1870643,
+      "sha256": "8f142e9cff3073e193b231ad40522bb80cb9760e84c62d158f63ebab47cde241",
+      "display_name": "T29n1558.xml"
+    },
+    {
+      "source_id": "SRC-13",
+      "original_workspace_filename": "13-Yasomitra-Sphutartha-Wogihara-GRETIL.xml",
+      "path": "sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.xml",
+      "role": "S1 Sanskrit commentary; same transcription lineage",
+      "authority": "primary_edition_transcription",
+      "size_bytes": 1972466,
+      "sha256": "b26fb944dc9c9897927726cf6743472d1c7295e7e7b72f9f6d27dbee8f5632bb",
+      "display_name": "Yasomitra-Sphutartha-Wogihara-GRETIL.xml"
+    },
+    {
+      "source_id": "SRC-14",
+      "original_workspace_filename": "14-Yasomitra-Sphutartha-Wogihara-GRETIL.html",
+      "path": "sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.html",
+      "role": "S1 Sanskrit commentary; same transcription lineage",
+      "authority": "primary_edition_transcription",
+      "size_bytes": 2280832,
+      "sha256": "f894eaa8dffe6c387d596719712187ee8fce59fc573dc9dbe7fbfb76181eca92",
+      "display_name": "Yasomitra-Sphutartha-Wogihara-GRETIL.html"
+    },
+    {
+      "source_id": "SRC-15",
+      "original_workspace_filename": "15-Chim-Jampelyang-Ornament-W1KG15593.pdf",
+      "path": "sources/secondary/Chim-Jampelyang-Ornament-W1KG15593.pdf",
+      "role": "S3 Tibetan secondary commentary PDF; not a direct independent Sanskrit witness",
+      "authority": "secondary_commentary",
+      "size_bytes": 15685373,
+      "sha256": "146410137633cfe1851b571f3ac51fe9050f6f480dc64f50a5b8c4ab6ca2b1c3",
+      "display_name": "Chim-Jampelyang-Ornament-W1KG15593.pdf"
+    },
+    {
+      "source_id": "SRC-16",
+      "original_workspace_filename": "16-zkz149003EPUB.xhtml",
+      "path": "sources/secondary/zkz149003EPUB.xhtml",
+      "role": "S3 provided XHTML; verify title/translator before attribution",
+      "authority": "unconfirmed_bibliography",
+      "size_bytes": 1683739,
+      "sha256": "d70f274fb51d7556df304255e0caf8f7a220b94b521822f47257c747db42bb5f",
+      "display_name": "zkz149003EPUB.xhtml"
+    },
+    {
+      "source_id": "SRC-17",
+      "original_workspace_filename": "17-T27n1545.xml",
+      "path": "sources/cbeta/T27n1545.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 9556356,
+      "sha256": "f090046f19a7afd5cd410437e53f9b7a1f887264ba5827a028aecba363dc7fe9",
+      "display_name": "T27n1545.xml"
+    },
+    {
+      "source_id": "SRC-18",
+      "original_workspace_filename": "18-T29n1559.xml",
+      "path": "sources/cbeta/T29n1559.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 2027259,
+      "sha256": "8a03aa19e6e9cd187c6de82886220a00dfab6b171d6cca67a18023e59bd34aba",
+      "display_name": "T29n1559.xml"
+    },
+    {
+      "source_id": "SRC-19",
+      "original_workspace_filename": "19-T29n1560.xml",
+      "path": "sources/cbeta/T29n1560.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 157348,
+      "sha256": "3f62688a9a4b9c4b53cb1b810adda298894b91b700669627522801c08fc7e60a",
+      "display_name": "T29n1560.xml"
+    },
+    {
+      "source_id": "SRC-20",
+      "original_workspace_filename": "20-T29n1562.xml",
+      "path": "sources/cbeta/T29n1562.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 4793904,
+      "sha256": "8663d81199cfaf3d8a6f0049a1e46b728fab88dd22436298aeb8eb9ab7d30e83",
+      "display_name": "T29n1562.xml"
+    },
+    {
+      "source_id": "SRC-21",
+      "original_workspace_filename": "21-T29n1563.xml",
+      "path": "sources/cbeta/T29n1563.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 2137904,
+      "sha256": "94a2bf5a26fad83a154da45f31f966383828e0049a1ffaea666cf67619a23ac9",
+      "display_name": "T29n1563.xml"
+    },
+    {
+      "source_id": "SRC-22",
+      "original_workspace_filename": "22-T41n1821.xml",
+      "path": "sources/cbeta/T41n1821.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 6446053,
+      "sha256": "71efee0b8c38204ae9e608bf79fcd0875ad71451fb0d822494fce4a516dd9794",
+      "display_name": "T41n1821.xml"
+    },
+    {
+      "source_id": "SRC-23",
+      "original_workspace_filename": "23-T41n1822.xml",
+      "path": "sources/cbeta/T41n1822.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 7577561,
+      "sha256": "5e848cfe90c1adf76a4f9c9fafc3fe35675254bcacaec7e5692a6d3de5ead1ff",
+      "display_name": "T41n1822.xml"
+    },
+    {
+      "source_id": "SRC-24",
+      "original_workspace_filename": "24-T41n1823.xml",
+      "path": "sources/cbeta/T41n1823.xml",
+      "role": "S2 Chinese primary/comparative source",
+      "authority": "primary_digital_edition",
+      "size_bytes": 2053862,
+      "sha256": "d6378b3b3505aa07b4dd078ac5cd0c02b3ddcd94d68c66be06b079f19cdf130a",
+      "display_name": "T41n1823.xml"
+    }
+  ]
+}

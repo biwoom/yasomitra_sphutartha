@@ -1,0 +1,131 @@
+안정ID	범어	채택역어	문맥/동음이의주의	상태	근거위치
+YSM-T0001	dharma	법	일반적 사물·가르침·분류항을 문맥으로 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0002	saṃskṛta	유위	원인과 조건에 의해 생긴 법의 분류	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0003	asaṃskṛta	무위	유위와 구별하며 특정 학파의 무위 목록을 보편화하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0004	sāsrava	유루	번뇌의 소연이 된다는 사실만으로 일괄 판정하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0005	anāsrava	무루	유루의 반대 분류; 무기·불염오와 동일하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0006	kliṣṭa	염오	sāṃkleśika의 범위를 자동으로 동일시하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-019
+YSM-T0007	akliṣṭa	불염오	무루와 동일하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0008	kuśala	선	선성 및 선법의 분류	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0009	akuśala	불선	무기와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0010	avyākṛta	무기	유부무기와 무부무기를 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0011	nivṛtāvyākṛta	유부무기	염오성과 윤리적 선불선 분류를 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0012	anivṛtāvyākṛta	무부무기	번뇌와 상응한다는 뜻을 무기법 전부에 적용하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0013	āsrava	누(漏)	sāsrava·anāsrava는 각각 유루·무루	G:현행 지침 채택	work/chapter_02/TRANSLATION_GUIDE.md; work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0014	skandha	온	온·처·계의 분석 틀을 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0015	āyatana	처	감관·대상을 분류하는 처와 장소 일반을 문맥으로 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0016	dhātu	계(界)	욕계 등 삼계와 십팔계 등 분류 문맥을 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0017	rūpa	색; 현색	일반 색법은 색; 승론의 현색·향·미·촉 열거에서는 현색	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-013
+YSM-T0018	varṇa	현색	saṃsthāna 형색과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0019	saṃsthāna	형색	일반 문장에서는 형태·모양의 뜻도 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0020	avijñapti	무표; 무표색	단순히 보이지 않는 색 전부를 뜻하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a008
+YSM-T0021	vijñapti	표	신표·어표와 표업의 문맥 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0022	mahābhūta	대종	다른 문맥의 bhūta와 자동 대응시키지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0023	upādāyarūpa	소조색	대종을 원인·의지처로 하는 관계를 문맥별 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0024	paramāṇu	극미	실체적 극미·극미취·승론의 상주극미를 구별	L:대역 용례 확인	translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md#unit-ii-02-001; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0025	dravyaparamāṇu	실체적 극미	앞뒤 부분이 없는 극미의 논의; 승론 유분과 혼동 금지	L:대역 용례 확인	translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md#unit-ii-02-001
+YSM-T0026	saṃghātaparamāṇu	극미취	가장 미세한 색의 집합; 단일 실체적 극미와 구별	L:대역 용례 확인	translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md#unit-ii-02-001
+YSM-T0027	citta	심; 마음	vitarka의 심(尋)과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0028	caitta / caitasika	심소	심과 함께 생기더라도 동일한 법으로 합치지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0029	prajñā	혜	jñāna 지와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0030	jñāna	지	prajñā 혜와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0031	vedanā	수(受)	수명·수생·수행과 동음 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md#unit-ii-02-001
+YSM-T0032	sukha	낙	일반 문맥에서는 즐거움·행복 가능; 낙근과 범위 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0033	duḥkha	고; 괴로움	고근·고제·일반 고통의 문맥을 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0034	saumanasya	희	śraddhā 신과 다르며 prīti와의 대응은 문맥별 검토	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0035	daurmanasya	우	신수인 고와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0036	upekṣā	사(捨)	vicāra 사(伺), cetanā 사(思)와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0037	vitarka	심(尋)	citta 심(心)과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0038	vicāra	사(伺)	사(捨)·사(思)와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0039	cetanā	사(思)	운동을 뜻하는 승론의 karman과 혼동하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0040	manaskāra	작의	의근·의식·의근행과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md#unit-ii-07-023
+YSM-T0041	manas / manendriya	의; 의근	문맥에 따라 마음을 가리키기도 함	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0042	manovijñāna	의식	의근이나 작의로 대체하지 않음	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0043	sparśa	촉	주로 심소·연기지; 승론 덕의 감촉 문맥은 별도	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-024; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0044	spraṣṭavya	촉; 촉경	신근의 대상; 심소인 촉과 구별	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0045	indriya	근	감관과 증상 기능을 가진 근 분류의 범위 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0046	jīvitendriya	명근	āyus 수명과 논증상 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0047	āyus	수명	vedanā 수(受)와 구별	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0048	āyuḥsaṃskāra	수행(壽行)	수행(修行)과 혼동 방지를 위해 한자 병기	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0049	jīvitasaṃskāra	명행(命行)	수행(壽行)과의 문법·교학적 관계는 본문 확인	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0050	āśraya	소의	ālambana 소연과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0051	ādhāra	의지처; 받침	A2의 원격성 및 세계의 받침 문맥을 구별; 대종으로 일괄 확정하지 않음	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a008; translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-003
+YSM-T0052	ālambana	소연	의지처나 소재지와 바꾸지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0053	saṃprayoga	상응	구유·결합 일반과 문맥별 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0054	saṃtāna	상속	pratisaṃdhi 결생과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0055	prāpti	득	pratilambha 획득, samanvāgama 성취와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0056	pratilambha	획득	득이라는 심불상응행과 일률적으로 동일시하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0057	samanvāgama	성취	현재 현행과 동일하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-017
+YSM-T0058	aprāpti	비득	득의 상대 분류	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0059	anuśaya	수면(隨眠)	잠·졸음인 睡眠과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0060	anuśerate	수증(隨增)한다	소연 관계와 상응 관계를 구별하여 독해	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md#unit-iii-01-011
+YSM-T0061	kāraṇahetu	능작인	육인 가운데 하나	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0062	sahabhūhetu	구유인	동류인과 시간 관계를 혼동하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0063	sabhāgahetu	동류인	niṣyandaphala 등류과와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0064	saṃprayuktakahetu	상응인	상응 관계에 관한 인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0065	sarvatragahetu	변행인	변행과 대지법을 혼동하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0066	vipākahetu	이숙인	이숙과·이숙생과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md#unit-d001
+YSM-T0067	hetupratyaya	인연	사연 가운데 하나; 원인과 조건 일반을 모두 이 이름으로 묶지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0068	samanantarapratyaya	등무간연	시간적 바로 앞뒤의 조건 관계 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0069	ālambanapratyaya	소연연	대상 일반과 전문 분류를 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0070	adhipatipratyaya	증상연	증상과와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0071	vipākaphala	이숙과	이숙인·이숙생과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0072	niṣyandaphala	등류과	동류인과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0073	visaṃyogaphala	이계과	단순한 분리 일반과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0074	puruṣakāraphala	사용과(士用果)	일상어 사용(使用)으로 오독하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0075	adhipatiphala	증상과	증상연과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0076	vipāka / vipākaja	이숙; 이숙생	약초·물자의 vipāka를 곧바로 업의 이숙으로 확대하지 않음	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md#unit-d001; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-005
+YSM-T0077	niṣyanda / naiṣyandika	등류	배설·흘러나옴 문맥의 niṣyanda는 등류로 옮기지 않음	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md#unit-d001; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-023
+YSM-T0078	aupacayika	소장양	이숙생·등류와 구별	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md#unit-d001
+YSM-T0079	niyāmāvakrānti	정성이생에 들어감	정성리생으로 자동 치환하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md#unit-ii-07-023; translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md#unit-ii-07-024
+YSM-T0080	pratītyasamutpāda	연기	pratītyasamutpanna와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0081	pratītyasamutpanna	연이생	II에서는 연생; III의 현재 채택어는 연이생	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md; work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0082	aṅga	지(支)	연기의 요소를 가리키는 문맥	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0083	bhavāṅga	유지(有支)	다른 전통의 bhavaṅga와 개념을 합치지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0084	nāmarūpa	명색	명·색 각 항의 범위를 본문대로 확인	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0085	mana-upavicāra	의근행(意近行)	意根行이라는 조어로 오인하지 않음	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-017; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-019
+YSM-T0086	sattva	유정(有情)	bhavāgra 유정(有頂)과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md#unit-iii-01-015
+YSM-T0087	bhavāgra	유정(有頂)	생존 최상지; 유정(有情)과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md#unit-iii-01-015
+YSM-T0088	bhava	유	존재 단계·유지 등의 문맥; 장소만을 뜻하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0089	punarbhava	후유	다음 생의 유; 임의로 후세라는 일반어와 합치지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0090	antarābhava	중유	생유와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0091	upapattibhava	생유	출생 과정 전체와 태어나는 찰나를 문맥에 맞게 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0092	pūrvakālabhava	본유	중유·생유·사유와 함께 쓰이는 네 유의 하나	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0093	maraṇabhava	사유(死有)	사유(四有)·사유(思惟)와 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-022
+YSM-T0094	caturbhava / bhavacatuṣṭaya	사유(四有)	중유·생유·본유·사유(死有)의 네 유	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-022
+YSM-T0095	gati	취(趣)	오취를 임의로 육도로 바꾸지 않음; upādāna 취(取)와 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0096	upādāna	취(取); 질료인	번뇌의 취와 물질적 발생의 질료인 문맥 구별; 욕취·견취·계금취·아어취	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md#unit-iii-03-025
+YSM-T0097	pratisaṃdhi	결생	상속 일반·태어남과 구별	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0098	vijñānasthiti	식주	사식주와 칠식주를 같은 목록으로 보지 않음	L:대역 용례 확인	work/chapter_03/TERMINOLOGY_REVIEW.md
+YSM-T0099	Śrīlāta	실리라타	현재 통일 표기; 슈리라타를 자동 생성하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0100	Bhagavadviśeṣa	바가바드비셰샤	현재 통일 표기	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0101	Dharmatrāta	법구	현재 통일 표기	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md#unit-iii-03-029
+YSM-T0102	Vaibhāṣika	비바사사	어떤 비바사 문헌의 주석가든 자동으로 이 학파명에 포섭하지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0103	Sautrāntika	경량부	익명 타설을 자동 귀속하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md#unit-iii-01-014
+YSM-T0104	Dārṣṭāntika	비유자; 비유논사	경량부와 무조건 동일한 화자로 합치지 않음	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0105	Vaiśeṣika	승론	상주극미·유분·실체와 덕의 논쟁 맥락 확인	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0106	Sāṃkhya	수론	전변설의 주장을 주석자의 승인으로 오인하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-002
+YSM-T0107	vinayavibhāṣākāra	율장 비바사의 주석가	이 문장만으로 율비바사라는 독립 학파를 설정하지 않음	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a004
+YSM-T0108	sattvaloka	유정세간	기세간과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-001
+YSM-T0109	bhājanaloka	기세간	유정의 집결과 기세간의 소멸을 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-001
+YSM-T0110	ābhāsvara	극광정천	공통 천명	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0111	tuṣita	도사다천	공통 천명; 한자는 覩史多天	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0112	nirmāṇarati	낙변화천	타화자재천과 구별	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-013
+YSM-T0113	uttarakuru	북구로주	북구로주의 이욕 불가능 문맥은 그곳의 상태에 한정	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-001
+YSM-T0114	avayava	부분	부분들과 별개인 유분이라는 실체를 자동 인정하지 않음	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-012
+YSM-T0115	avayavin	유분(有分)	승론의 부분들과 별개인 전체; 집합 일반과 구별	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-012; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0116	dravya	실체(實)	승론 범주와 불교 논서의 실유·실체 용법을 문맥별 구별	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0117	guṇa	덕(德)	승론의 성질 범주에서는 도덕적 공덕을 뜻하지 않음	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011; translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-014
+YSM-T0118	samavāyikāraṇa	내속인	승론 인과론의 잠정 역어; 불교 육인과 구별	P:문맥 한정 잠정 역어	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011
+YSM-T0119	nimittakāraṇa	계기인	승론 인과론의 잠정 역어; 해당 문장에서는 종자가 극미를 모으는 기능	P:문맥 한정 잠정 역어	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-011
+YSM-T0120	pratyāsa	간추림; 요약	pratyāsanna 등으로 자동 교정하지 않음	L:대역 용례 확인	translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a002; translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a017; translations/chapter_02/Yasomitra_Indriyanirdesa_II_01_이십이근.md#unit-ii-01-029
+YSM-T0121	yojana	유순	현장 음사 유선나(踰繕那); 환산 미터값을 임의 부여하지 않음	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-017
+YSM-T0122	hasta	주(肘)	길이 단위; 구로사·유순과 구별	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-017
+YSM-T0123	krośa	구로사(俱盧舍)	pāda가 이 단위의 4분의 1을 뜻하는 경우 확인	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-017
+YSM-T0124	lakṣa	락샤; 10만	한역 億을 현대 한국어 억으로 일괄 환산하지 않음	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-001; translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md#unit-iii-05-002
+YSM-T0125	asaṃkhya / asaṃkhyeya	무수	수명·겁의 수 계열과 일반적인 셀 수 없음의 뜻을 문맥별 검토	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-004
+YSM-T0126	pratisaṃkhyānirodha	택멸	비택멸과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0127	apratisaṃkhyānirodha	비택멸	택멸과 구별	G:현행 지침 채택	work/chapter_03/TRANSLATION_GUIDE.md
+YSM-T0128	āhāra	식(食)	단식·촉식·의사식·식식; kavaḍīkāra 단과 식의 기능을 구별	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-023; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-024; translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md#unit-iii-04-025
+YSM-T0129	saṃvarta / saṃvartanī	괴; 괴멸; 모여듦	유정은 한 정려에 모이며 기세간은 소멸함; 두 뜻을 문맥으로 구별	L:대역 용례 확인	translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md#unit-iii-06-001
+YSM-T0130	avidyā	무명	연기의 무명지·독립된 법 여부의 논쟁을 문맥별 확인; 아라한과 행지에 관한 귀결을 유위법 일반으로 확대하지 않음	L:대역 용례 확인	work/chapter_03/TRANSLATION_GUIDE.md; translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md#unit-iii-03-026; translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md#unit-iii-03-029

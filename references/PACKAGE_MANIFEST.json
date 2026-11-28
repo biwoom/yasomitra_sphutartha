@@ -1,0 +1,1292 @@
+{
+  "schema_version": 1,
+  "as_of_kst": "2026-11-28",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 29,
+      "sha256": "53f0c100a33a56ebada040287b3d0f5dbab21c6ec6b66209fec5515c508f1144",
+      "kind": "repository_configuration"
+    },
+    {
+      "path": "AGENTS.md",
+      "size_bytes": 6882,
+      "sha256": "9ffdb59afa2dec81dc154bc7353584db039f41c1f6b2b576a6fe731aa0fcda23",
+      "kind": "entry_document"
+    },
+    {
+      "path": "NEXT_ACTION.md",
+      "size_bytes": 3951,
+      "sha256": "1ea9a477a1e81f89266ed885cda217c770f2ca1c0accde0dce1f23575205c6ee",
+      "kind": "entry_document"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4793,
+      "sha256": "708bad019de724ae00ea5d952a38e0492f638150316ccb44184a5cbbff9a8be1",
+      "kind": "entry_document"
+    },
+    {
+      "path": "STATUS.md",
+      "size_bytes": 3736,
+      "sha256": "cede44da43446cd7b1f3f7cee65b213056b2b68e76105e83dd07cd6931059cbc",
+      "kind": "entry_document"
+    },
+    {
+      "path": "Yasomitra_연구번역_로컬이관_설명서.md",
+      "size_bytes": 28437,
+      "sha256": "f8dee672e62609d84fdbdb1c17daf23bccba483eada4fdf6252da13f2a8c7c57",
+      "kind": "entry_document"
+    },
+    {
+      "path": "agents/01_COORDINATOR.md",
+      "size_bytes": 2107,
+      "sha256": "42bd5736564c5714f632a063f093d43cd2c5b0ec65f1497e439f7fd3e695ef1f",
+      "kind": "agents"
+    },
+    {
+      "path": "agents/02_SANSKRIT_TRANSLATOR.md",
+      "size_bytes": 1922,
+      "sha256": "2ee633e3cf6718f46dae3dde1a7b4a4f6fb06019e51608c28ca0615f43aa3f26",
+      "kind": "agents"
+    },
+    {
+      "path": "agents/03_DOCTRINE_REVIEWER.md",
+      "size_bytes": 1778,
+      "sha256": "02f6635c5de805f84df7d4a89db20d5c05698c4d032f1fc922ad10887c8cd907",
+      "kind": "agents"
+    },
+    {
+      "path": "agents/04_TERMINOLOGY_EDITOR.md",
+      "size_bytes": 1737,
+      "sha256": "68631ee8d06d244d0a4b1178a6d9fa365f76ce7d3518b68c147a31d3d5a49839",
+      "kind": "agents"
+    },
+    {
+      "path": "agents/05_COMPLETENESS_EDITOR.md",
+      "size_bytes": 1387,
+      "sha256": "0b89dd4626ed3574028394aec11f4c981f339cb7dc7e4cf1b85ad7460f150879",
+      "kind": "agents"
+    },
+    {
+      "path": "docs/01_RESEARCH_HISTORY.md",
+      "size_bytes": 17557,
+      "sha256": "0af64232bce8a42612f0ad994c483e0fc42252a9ac2038c017bb0662531a7447",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/02_ARTIFACT_STATUS.md",
+      "size_bytes": 20959,
+      "sha256": "4ab56f2c2297a4e782c46f8ed6302bbf5acba5dd65406a2ac11a753214d614a6",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/03_SOURCE_AND_BIBLIOGRAPHY.md",
+      "size_bytes": 8545,
+      "sha256": "39fda880abb7f43854e5b5e675eeb4e5477d4927e1133e52c1ba043b6b66f7f1",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/04_TRANSLATION_AND_RESEARCH_PROTOCOL.md",
+      "size_bytes": 19350,
+      "sha256": "2f89a2be90783f297abdd0961046bbeff18b91858425a7c8eab74c0240149802",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/05_DECISION_AND_ISSUE_REGISTER.md",
+      "size_bytes": 37822,
+      "sha256": "a5adaf161944a873b3cc4c555efd1408d671c15cec8c1721439185a90a132ee5",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/06_WORKFLOW_AND_AGENTS.md",
+      "size_bytes": 6874,
+      "sha256": "dc61281c93a7afdf9a75437a3d3fed150c4f9647ff9bc466ecd6b1cf9162217b",
+      "kind": "docs"
+    },
+    {
+      "path": "docs/07_LOCAL_TOOLS.md",
+      "size_bytes": 12779,
+      "sha256": "f7cbbf986dbc46a272f30400625b69a1f1c6811913bb7cee72de0d53bcc0ab29",
+      "kind": "docs"
+    },
+    {
+      "path": "references/ARTIFACT_INVENTORY.json",
+      "size_bytes": 9594,
+      "sha256": "4d4ded6f193114ec265755c7835d0099f8e0ce5534a6891a34a52747fbfdfef5",
+      "kind": "references"
+    },
+    {
+      "path": "references/PROJECT_STATE.json",
+      "size_bytes": 1384,
+      "sha256": "d66f42f9ba4e36130c6853c432b135e4722fa76c0b7c7e7729d4b67d1a3192ba",
+      "kind": "references"
+    },
+    {
+      "path": "references/SOURCE_INVENTORY.json",
+      "size_bytes": 10401,
+      "sha256": "4fbee295228536c77844c53610acb840a0ae5da199a9962d29c2f5eb124ed1e5",
+      "kind": "references"
+    },
+    {
+      "path": "references/TERMINOLOGY.tsv",
+      "size_bytes": 24184,
+      "sha256": "8d66afa863c3935036ac37109da6c5b78ca00e2d0df1112f5e182c20d8397e78",
+      "kind": "references"
+    },
+    {
+      "path": "reports/HANDOFF_VALIDATION.md",
+      "size_bytes": 7867,
+      "sha256": "3d5e0683908dfe4e69887ed8067be0014c7fa8431dfd42aca88a52e23d80a1ea",
+      "kind": "reports"
+    },
+    {
+      "path": "reports/SKILL_FORWARD_CHECK.md",
+      "size_bytes": 29083,
+      "sha256": "59b1aa11683fe76ee8dd0e755665e541438af9f91b3010667d8ea1a11f04266c",
+      "kind": "reports"
+    },
+    {
+      "path": "reports/SOURCE_LINK_AUDIT.json",
+      "size_bytes": 557,
+      "sha256": "74131b27c2be4de7ca997b7fdb4bb45eda7d92934f28a383fad0eea0407911ce",
+      "kind": "reports"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A2_귀경게_주석_범어원문_전문.md",
+      "size_bytes": 17922,
+      "sha256": "9930516fbb0987820470ff26ba101d088ce79f420209fbc69c83a69e44d5caa5",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A3_아비달마정의_승의세속_범어원문.md",
+      "size_bytes": 5435,
+      "sha256": "5efa595c877d23e07e454b7dc4002cb6d9cde9daf3aaab7004da2b4f9e6408e9",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A4_명칭의_두_해석_범어원문.md",
+      "size_bytes": 1911,
+      "sha256": "10a5289f9b1e66c976b549b0b3d2105a380147d88ac414a670e0c33935779eba",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A5_아비달마설법의목적과전승주체_범어원문.md",
+      "size_bytes": 5616,
+      "sha256": "a49b575327f8c45d6c3a5b1d5516b7d31eaa725a1038dff35bca630dd77e8e55",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md",
+      "size_bytes": 60398,
+      "sha256": "3ea2e98be5c3fd6df205be218410c70b9132827dbbdfd8e20594e6cd4e6223cb",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md",
+      "size_bytes": 5522,
+      "sha256": "2953cba81d4720075dca20aba69af6651a2d0ce90310a51a1480edc4be9f5a3d",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_Sanskrit.md",
+      "size_bytes": 242764,
+      "sha256": "250b4fa151924892e24444b5b12ace05bd456e3e1a981d3cc5b7045ee60f6e7c",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_original.xml",
+      "size_bytes": 260586,
+      "sha256": "2648b2ec4f00cb142f09899f0a8fced5afca293f65ff9efbfe3614045751084e",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/a6_translation_units.json",
+      "size_bytes": 29732,
+      "sha256": "e583719734f4e805ce73e98cecb17d902ffaf26f24b4892c7adc4d1a8843ca48",
+      "kind": "research"
+    },
+    {
+      "path": "research/early_studies/a6_units.json",
+      "size_bytes": 30513,
+      "sha256": "be8d78b1239a7574a259b6d047694531a73b91dc8122ae09bf8d685ef408d2ee",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/01-0.-.md",
+      "size_bytes": 91679,
+      "sha256": "a80fbdaa82b449b69148bf864875bf79d466cc3327078b448291a7dab8174df6",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/02-md",
+      "size_bytes": 10228,
+      "sha256": "22e92b44a9ee408bac67615ceb0bf010590755aa8f856f39f618c9123140d257",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/03-2.-.md",
+      "size_bytes": 7138,
+      "sha256": "b9743ff20dcbb49bc79bf6afafe6719fe0e896d2d5ed64a9dbbd0135b637c254",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/04-3.-.md",
+      "size_bytes": 7923,
+      "sha256": "965d3b54cd1aaaf8995f7cb7ff9f2dae34dd1f93bf887d7967cd31c65d2c65f8",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/05-4.-.md",
+      "size_bytes": 7898,
+      "sha256": "b80d68ae27a34b6246640ab73e27966208ba8f6c6dd806f2656bd34a48a8d3b4",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/06-5.-.md",
+      "size_bytes": 8812,
+      "sha256": "bd0c91e287e394bad604beeddde6b5891cf1ab53d74289c1e19b346a362df847",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/07-6.-.md",
+      "size_bytes": 6347,
+      "sha256": "af0fc2bb43d10273d89061833a952f6d562bf029b32341910646acc6cf18bea3",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/08-7.-.md",
+      "size_bytes": 6453,
+      "sha256": "c67fc997201cc3f6056c15cd2e7cabb39272b9c25aee123e24714250ef8d0266",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/09-8.-.md",
+      "size_bytes": 7713,
+      "sha256": "0a068283187a2c9485598a1b4ce277a2b7a761156026d457a557477be8049830",
+      "kind": "research"
+    },
+    {
+      "path": "research/prior_overviews/10-9.-.md",
+      "size_bytes": 5658,
+      "sha256": "c61d1b8fc934dde14fa0814d4377864631d0eddd7db69040b385466a2b4a94c9",
+      "kind": "research"
+    },
+    {
+      "path": "scripts/build_document.py",
+      "size_bytes": 7691,
+      "sha256": "be546918270d1b0a1afba90d54c70c844a9037cefaeae166aa3f6756b23ddbdd",
+      "kind": "scripts"
+    },
+    {
+      "path": "scripts/extract_chapter.py",
+      "size_bytes": 10925,
+      "sha256": "97980307b86c4b54ecf5928d38ad4494a83a00f52543add976ed51badec6b710",
+      "kind": "scripts"
+    },
+    {
+      "path": "scripts/tests/test_build_document.py",
+      "size_bytes": 1448,
+      "sha256": "f0918227d4cf782b199ef49881571b691eb0094414d233cd028037ba4a7c05a2",
+      "kind": "scripts"
+    },
+    {
+      "path": "scripts/tests/test_validation.py",
+      "size_bytes": 9996,
+      "sha256": "7f6ef170f42390ce0979d217799808ee0f1e6019a67fadb78bec4b2dbb465538",
+      "kind": "scripts"
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "size_bytes": 30868,
+      "sha256": "33ba6c499124a206513472907b5a8e03727eb93fb01bae34a66ec487e1cbc0ae",
+      "kind": "scripts"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/SKILL.md",
+      "size_bytes": 5197,
+      "sha256": "6707c87a076f7369dbda021c6f1a85bbb4fa363450efad16d72d77b70bd9799a",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/agents/openai.yaml",
+      "size_bytes": 524,
+      "sha256": "84e2457332976e7283851cf2b24a11665e1c0b2a6e173bf79bacdec8a357ec8d",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/assets/footnote.template.md",
+      "size_bytes": 630,
+      "sha256": "ec406700bcc0817a09d10f8c7d6dfdadd7227601c7da06f0f3de02de69e00cd6",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/assets/icon.svg",
+      "size_bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/assets/research_note.template.md",
+      "size_bytes": 876,
+      "sha256": "8160e1acdeeb5c5ebcdbca48dd2f5938bc4557d2f066f72732faefa23b1cdb52",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/assets/review_record.template.json",
+      "size_bytes": 344,
+      "sha256": "ff377d9cb1ffdeb9abf91c6853cddaa8184ab9cb8ae0cf589d4a5e72b64e9949",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/assets/translation_unit.template.json",
+      "size_bytes": 109,
+      "sha256": "1ffb10dcad2cc25beea318960dc5a9fcfac1ed277d2a87500757ea7e4f61e737",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/references/output_contract.md",
+      "size_bytes": 1618,
+      "sha256": "4cec18db0509cb8ad69452ad2bfbd02afd2ef754fb8d1d561b85b13592b7f123",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/references/review_cases.md",
+      "size_bytes": 2280,
+      "sha256": "a103f23794b52cc4966a042b8947a6b4fea29c4dfb33635df2acaf1720976974",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/references/terminology.tsv",
+      "size_bytes": 24184,
+      "sha256": "8d66afa863c3935036ac37109da6c5b78ca00e2d0df1112f5e182c20d8397e78",
+      "kind": "skills"
+    },
+    {
+      "path": "skills/yasomitra-research-translation/references/translation_protocol.md",
+      "size_bytes": 3313,
+      "sha256": "1b4a836ec3a437936505eef79abf997c98bec3da542fa0794c07ca1cdd42c9d7",
+      "kind": "skills"
+    },
+    {
+      "path": "sources/cbeta/T27n1545.xml",
+      "size_bytes": 9556356,
+      "sha256": "f090046f19a7afd5cd410437e53f9b7a1f887264ba5827a028aecba363dc7fe9",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T29n1558.xml",
+      "size_bytes": 1870643,
+      "sha256": "8f142e9cff3073e193b231ad40522bb80cb9760e84c62d158f63ebab47cde241",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T29n1559.xml",
+      "size_bytes": 2027259,
+      "sha256": "8a03aa19e6e9cd187c6de82886220a00dfab6b171d6cca67a18023e59bd34aba",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T29n1560.xml",
+      "size_bytes": 157348,
+      "sha256": "3f62688a9a4b9c4b53cb1b810adda298894b91b700669627522801c08fc7e60a",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T29n1562.xml",
+      "size_bytes": 4793904,
+      "sha256": "8663d81199cfaf3d8a6f0049a1e46b728fab88dd22436298aeb8eb9ab7d30e83",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T29n1563.xml",
+      "size_bytes": 2137904,
+      "sha256": "94a2bf5a26fad83a154da45f31f966383828e0049a1ffaea666cf67619a23ac9",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T41n1821.xml",
+      "size_bytes": 6446053,
+      "sha256": "71efee0b8c38204ae9e608bf79fcd0875ad71451fb0d822494fce4a516dd9794",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T41n1822.xml",
+      "size_bytes": 7577561,
+      "sha256": "5e848cfe90c1adf76a4f9c9fafc3fe35675254bcacaec7e5692a6d3de5ead1ff",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/cbeta/T41n1823.xml",
+      "size_bytes": 2053862,
+      "sha256": "d6378b3b3505aa07b4dd078ac5cd0c02b3ddcd94d68c66be06b079f19cdf130a",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.html",
+      "size_bytes": 2280832,
+      "sha256": "f894eaa8dffe6c387d596719712187ee8fce59fc573dc9dbe7fbfb76181eca92",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.xml",
+      "size_bytes": 1972466,
+      "sha256": "b26fb944dc9c9897927726cf6743472d1c7295e7e7b72f9f6d27dbee8f5632bb",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/parallel/Abhidharmakosa_Sanskrit_Chinese_parallel.md",
+      "size_bytes": 2765670,
+      "sha256": "ea2e1787129f61d7537ac403eccf3aeea131e57a0eed1b3ae685384f0ba09b7c",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/secondary/Chim-Jampelyang-Ornament-W1KG15593.pdf",
+      "size_bytes": 15685373,
+      "sha256": "146410137633cfe1851b571f3ac51fe9050f6f480dc64f50a5b8c4ab6ca2b1c3",
+      "kind": "sources"
+    },
+    {
+      "path": "sources/secondary/zkz149003EPUB.xhtml",
+      "size_bytes": 1683739,
+      "sha256": "d70f274fb51d7556df304255e0caf8f7a220b94b521822f47257c747db42bb5f",
+      "kind": "sources"
+    },
+    {
+      "path": "templates/document_metadata.template.json",
+      "size_bytes": 448,
+      "sha256": "7ec58e804f79b868062515d4e05ee18ca5dedd6fcd86a00c6c26051a4141579c",
+      "kind": "templates"
+    },
+    {
+      "path": "templates/footnote.template.md",
+      "size_bytes": 630,
+      "sha256": "ec406700bcc0817a09d10f8c7d6dfdadd7227601c7da06f0f3de02de69e00cd6",
+      "kind": "templates"
+    },
+    {
+      "path": "templates/research_note.template.md",
+      "size_bytes": 876,
+      "sha256": "8160e1acdeeb5c5ebcdbca48dd2f5938bc4557d2f066f72732faefa23b1cdb52",
+      "kind": "templates"
+    },
+    {
+      "path": "templates/review_record.template.json",
+      "size_bytes": 344,
+      "sha256": "ff377d9cb1ffdeb9abf91c6853cddaa8184ab9cb8ae0cf589d4a5e72b64e9949",
+      "kind": "templates"
+    },
+    {
+      "path": "templates/session_state.template.json",
+      "size_bytes": 610,
+      "sha256": "351fff980a18e69748a176d580d8c437d8bf0bf4dba2932170203ed33f2586a6",
+      "kind": "templates"
+    },
+    {
+      "path": "templates/translation_unit.template.json",
+      "size_bytes": 109,
+      "sha256": "1ffb10dcad2cc25beea318960dc5a9fcfac1ed277d2a87500757ea7e4f61e737",
+      "kind": "templates"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_00_상세목차.md",
+      "size_bytes": 31237,
+      "sha256": "4717e6794ae6b9e54735f3c4fe255135eeaf366413ef171ee06b7096c8ec71b3",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md",
+      "size_bytes": 193739,
+      "sha256": "d8d190e4eb49c98d6344dbc00b5690a7b6dc2eb2ba0152fad338e38c8e8af603",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_02_오온십이처십팔계.md",
+      "size_bytes": 180528,
+      "sha256": "72e49cadcab05bcd5f0eabf08dce36b7fb981a3cd897c1a59dacf559ea8033e5",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_03_분류배열과십팔계속성.md",
+      "size_bytes": 164176,
+      "sha256": "e68ba90c7a9825d093a14e611cbcecb93f9f9c7ea526fdafd7d49445d79e6964",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md",
+      "size_bytes": 167892,
+      "sha256": "70a6e98c497953c82f0a50392275f721978793fba01c5a207fbfa9cea24df570",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_00_상세목차.md",
+      "size_bytes": 47102,
+      "sha256": "8461e000190ee7a3bc4704ed73dad8ddd5102d6a09364ac3e66ff8c4d518cd2b",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_01_이십이근.md",
+      "size_bytes": 215394,
+      "sha256": "a5eeeded28b587fbdddd40cb252717249c7633beddad59b2c48d94cb55f3db82",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md",
+      "size_bytes": 150158,
+      "sha256": "6637915c3bf3ca30cc151a6a15c0b91faf256b8c873edcb9dc6bebfe8ad1cc25",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_03_득과비득.md",
+      "size_bytes": 116757,
+      "sha256": "81b6b95ed94b3076629147f92584e6338be866fe21748890532f2fab7fcb4c9c",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_04_심불상응행.md",
+      "size_bytes": 244916,
+      "sha256": "54a49b0dbc5fd0a0da793ed18fac4b799544fb9125f059c68b83d6dcd68d9a0c",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_05_육인.md",
+      "size_bytes": 218791,
+      "sha256": "b09ac68b0ac4ce3cfa4849160003283e83ce3d02b4045be87c7ee4e303455cf1",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_06_오과와인과.md",
+      "size_bytes": 123982,
+      "sha256": "e7bc70ddec5b496ea0f43957df4c2a8db13745490e622da3334a6b8c3e53451b",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md",
+      "size_bytes": 168003,
+      "sha256": "7f13ca181c6be3975f88f3b15e80de2ad5c62f4e4c02847bb4cb76e1af87682d",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md",
+      "size_bytes": 36633,
+      "sha256": "9f3b4e1fd11825239c769ef2974a1c5e17a636a417350483b41ce8e88fdb2a4e",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md",
+      "size_bytes": 100131,
+      "sha256": "5e9c2c793e483faa080951b4c6045ae6a9c6f6a74f709f8bbe32fb3e8ed4ae5b",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_02_사생중유입태.md",
+      "size_bytes": 153161,
+      "sha256": "c48b2d97607c324f0bdcdf113bf57e11bece4bac1ac3f61f2fbbf36c83bbcef9",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md",
+      "size_bytes": 153102,
+      "sha256": "bc8d46fc0eea5739a750d1ffde2fa581ea971d64e2852cbc7a7d863ce7aad9c4",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md",
+      "size_bytes": 165890,
+      "sha256": "b08497ce68e0b7db891a256e20243396b266dd520ae1454ec32af23978c9a293",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md",
+      "size_bytes": 79646,
+      "sha256": "467475ba15dfa32e985b173aacf98a7e0b391e16dbcde36c995cbf85ba041348",
+      "kind": "translations"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md",
+      "size_bytes": 93114,
+      "sha256": "319a753fb87de0674d3f9f050a41b0ae3b141020768177a0184f50e7c6c71b6f",
+      "kind": "translations"
+    },
+    {
+      "path": "work/chapter_01/all_source_units.json",
+      "size_bytes": 264931,
+      "sha256": "fcf52207c7918fb54c4fbd146500057a3deb80c1d97bb73ccf59b2562efdf27b",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/final_validation.json",
+      "size_bytes": 1873,
+      "sha256": "59dd2d95d53f1d19057ff5d3b39d5dc9ff9c430b1a5da9eb80f561bb1e8164ba",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_A_source.json",
+      "size_bytes": 68281,
+      "sha256": "643a3f55b43cdbf9ae40306a2748294fe63328263c9918766eee3ffd6157e40d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_A_translation.json",
+      "size_bytes": 132768,
+      "sha256": "a223963dd89d8e02ded3a5c664924a39a78aa5ecfd64901bbedd68de58ee35e8",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_B_source.json",
+      "size_bytes": 68213,
+      "sha256": "748fa717afd2a8ad7afc232a9c040ad899f30130f31b31fe8a16e6cac3d3bb90",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_B_translation.json",
+      "size_bytes": 113478,
+      "sha256": "46dd0b1a5b23e89c56dd04f50ea0db3695f130aa10d66a605c78c47c264549b8",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_C_source.json",
+      "size_bytes": 63902,
+      "sha256": "4ae125c5737b593f4f4270767b485a3c8de49059afbde1eac5cfd7a9139b1b0d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_C_translation.json",
+      "size_bytes": 100613,
+      "sha256": "b59bb808c2d60963edb69d492d979b98ebc18da4fb64d83c712077abd8709722",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_D_source.json",
+      "size_bytes": 64544,
+      "sha256": "6525004d1cb20dabcc26138d5f64cdfa3d8ebd7a65e0e595413012d01eeebb9c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/segment_D_translation.json",
+      "size_bytes": 103458,
+      "sha256": "d84c0fb32bf1703e16c630028ca36d0e116505b717b05e142917ebffcbbd0b44",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/source_blocks.json",
+      "size_bytes": 280691,
+      "sha256": "1c2eef98cf10dd892d355630846e23895cba00c679db6508dbaac2abd30f5bc0",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_01/verified_source.json",
+      "size_bytes": 264931,
+      "sha256": "fcf52207c7918fb54c4fbd146500057a3deb80c1d97bb73ccf59b2562efdf27b",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/ACTIVE_TASK.md",
+      "size_bytes": 182,
+      "sha256": "737f0d19951239c2f710f8c108c18734d437a2e68470af09512aa5f24aa0b125",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/TRANSLATION_GUIDE.md",
+      "size_bytes": 5247,
+      "sha256": "7a51494b428936910cf7f7d614af2639cffe800d2d5f0c76b8807a71fb307879",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/all_source_units.json",
+      "size_bytes": 465010,
+      "sha256": "0d2a14442453b5ed500afd8e8550abf9c3650a80099a1734a41f64d658247c55",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/final_validation.json",
+      "size_bytes": 2919,
+      "sha256": "6c2377b7d7bd665c71629db2b6392936df725bcd374317b1ad0539929f69c02a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/manifest.json",
+      "size_bytes": 3268,
+      "sha256": "fe380e5b9fffcf634c2dae5c8ba7e2d9fe0bf466e3d9235b33a90bea5afa5f9c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_a_translation.json",
+      "size_bytes": 33250,
+      "sha256": "916caf747cb4eec8fc65c5f7ab60f9fc9691905e9e2f55c9684ce884cfacca0f",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_b_translation.json",
+      "size_bytes": 37132,
+      "sha256": "e2bb4c1d97b546a000d1af15639a15a6d8bf49fa8a6d3befc81a487005f9b6a6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_c_translation.json",
+      "size_bytes": 29284,
+      "sha256": "4e0f2510793a07638039a733981e5c23d7f8addade884aef5dfbe9b7aa20d818",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_d_translation.json",
+      "size_bytes": 33943,
+      "sha256": "acf0cd30eb75fdbc2da7230a65ae446e6e12c724998c4f89042c57b2372cf44d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_source.json",
+      "size_bytes": 80634,
+      "sha256": "4467794643e949590135d3d8d5eaae4b76b0390b814790d51b69f189369d5bb9",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_01_validation.json",
+      "size_bytes": 308,
+      "sha256": "34c6fdb71121eb33fc2a8659a9c8b6d877306a593fb2e5449494002404a778b6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_a_translation.json",
+      "size_bytes": 21573,
+      "sha256": "b9c1f4829fb71e3b2f436caee4dffd417413d889b8d248af473485281c6f54de",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_b_translation.json",
+      "size_bytes": 21876,
+      "sha256": "e1ccb7c55efda4750d5e36dcc2e30cfaef5a741ddcafe87e0414624c0b64e0b5",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_c_translation.json",
+      "size_bytes": 23125,
+      "sha256": "2f8665e45e92e039d9c96b35f17eca8d17fc391d3dddc544ba5744de97d41c99",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_d_translation.json",
+      "size_bytes": 27025,
+      "sha256": "094fcc122a8a6eb2b909def7200e1eff20e3c08b0e86e39251f6bf74bc22f7b2",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_source.json",
+      "size_bytes": 54169,
+      "sha256": "d1bb18cba7a84490a683d976d2e54b7ac0d0f872792a26a9240201c7f6e59c10",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_02_validation.json",
+      "size_bytes": 314,
+      "sha256": "0f9dd1035338f85ed82fc719953bdb423f5bded6503263f05f3425130f11a33d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_a_translation.json",
+      "size_bytes": 20378,
+      "sha256": "8ec7727862dba4fad0671e39d79fe584bfb8bf0bb0ffff8f2b48f1107f11c634",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_b_translation.json",
+      "size_bytes": 22125,
+      "sha256": "84ab36f323c778a554875b662faf513a95fe2cdcbce5814c4ed25ab415332818",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_c_translation.json",
+      "size_bytes": 12377,
+      "sha256": "9862ff2dbc20ca58acb791ca70abf96e3afd0088f502a5bf50f12dfea3d2af33",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_d_translation.json",
+      "size_bytes": 16956,
+      "sha256": "ab4e654e7a046e0e9480f41f994a9342b15e6a403439741ccda3bc5e944ea05c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_source.json",
+      "size_bytes": 42743,
+      "sha256": "0a05d5e0936660ac03d67ef3efa37b37d8530852b2f4be5530899a1b77cd6fd5",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_03_validation.json",
+      "size_bytes": 307,
+      "sha256": "8c018fc64c644f95e862920ccac6de32f29a0a767b5eb63c88931b207f01f27a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_a_translation.json",
+      "size_bytes": 36402,
+      "sha256": "fd7b9f98a1f2666ee041b41bf6e7265c3447b0da56d1d5ae43423e05e7f1031e",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_b_translation.json",
+      "size_bytes": 37866,
+      "sha256": "546b2463d2a60a856e897eb389b13bf46c0a426c1f094807d6bc95652a781c54",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_c_translation.json",
+      "size_bytes": 40848,
+      "sha256": "6bcac5c9395939e508a816ed3e199464050023266b4a9c0d85e7bb517d09b49d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_d_translation.json",
+      "size_bytes": 31790,
+      "sha256": "6e5a7f9f083ffc6cd29bee032f6ca3b0f59d29af5b5d4402948025761a2c2ac1",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_e_translation.json",
+      "size_bytes": 5976,
+      "sha256": "ebfa76ff6d3ee08fc34a66a2a00123c97a52032b2a59950c56fdfe680784f6a2",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_source.json",
+      "size_bytes": 91449,
+      "sha256": "eef5f458bbcfde9aa268a2a2788d39072fd01afca66afcc4cac92a0446eea7fc",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_04_validation.json",
+      "size_bytes": 311,
+      "sha256": "443f1dd217807b59becdf7d009361ebe194bb5b34147a1709163cc629b63b0e3",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_a_translation.json",
+      "size_bytes": 30137,
+      "sha256": "2897240bf6bd7902683eedcce36173df31bad50885c3067c14870c2d6ea27268",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_b_translation.json",
+      "size_bytes": 36419,
+      "sha256": "4e6ee1c040b8c95e9340b95c96a6db336113e0fffbba381938b71f1e1ef549b5",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_c_translation.json",
+      "size_bytes": 34150,
+      "sha256": "6c7d0477470d0f8f7b504610f4b56a396f0a81fca09ea438a13b0dbbf109b0ed",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_d_translation.json",
+      "size_bytes": 28507,
+      "sha256": "dea60f9c6aae230bd5181664e3aa4acde1d205381b425665a298498e55b724da",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_e_translation.json",
+      "size_bytes": 4460,
+      "sha256": "a62ca08dea8318dbe4c61633f9b4c067f2ebd33929bc1e927f9c8a947dda0396",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_source.json",
+      "size_bytes": 83910,
+      "sha256": "37480d55e97e4834ecef86fe4722d6cab5054b889b2220d74e899ca5f0523a07",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_05_validation.json",
+      "size_bytes": 302,
+      "sha256": "2a1279edfad38de66a4c81b45a701572dbab7755be44d841f56e814580164f09",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_a_translation.json",
+      "size_bytes": 28600,
+      "sha256": "f93dbf5764e3881cc87e2c33901dead9d89541b17850b76c0b418b9c75882aee",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_b_translation.json",
+      "size_bytes": 18099,
+      "sha256": "984eeeda8913508be1af3b4cbe45fac0eaa2dc39527974ad6e9ba7b76fef08b6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_c_translation.json",
+      "size_bytes": 14049,
+      "sha256": "df2d1837b2102f7ccb8742d8cd9875f1747ec623c7420406336687903cd68443",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_d_translation.json",
+      "size_bytes": 15112,
+      "sha256": "977f29b5837e1542bd917f6a8fc6895ca60c8fbed7e8fdcfc4ad2b6b30e83a08",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_source.json",
+      "size_bytes": 46364,
+      "sha256": "3d9472f98b8c6f629ea954fbb972a2fe456671bc5ad49c2cef30e8db35ea10ce",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_06_validation.json",
+      "size_bytes": 310,
+      "sha256": "2873a4db837d789853321bb8d35f317cfc86eb7903a6297205796277cdb02ccf",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_a_translation.json",
+      "size_bytes": 29942,
+      "sha256": "25e2c88ad8a14345506ecc33389ebddef82cd4f835deea3ad25d67144844360b",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_b_translation.json",
+      "size_bytes": 24890,
+      "sha256": "0a2f529c2cc3b1a2b0b1679433403065ce81a165015e056f8e98fcb934c46671",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_c_translation.json",
+      "size_bytes": 28845,
+      "sha256": "58ded6e42d1f4a0f19dfd670a33611179e820babbb8018966e1a077f86801634",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_d_translation.json",
+      "size_bytes": 21751,
+      "sha256": "48ff841c01fddf0712c322c1e533ab484e6e21fafb11fbba500b2299afc87c79",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_source.json",
+      "size_bytes": 61313,
+      "sha256": "198664d007cefad21ffb708c5182c991b94a2074ffd5ca4441591048a9839223",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/part_07_validation.json",
+      "size_bytes": 313,
+      "sha256": "135f36f824eb2cd9d70da4ca81208598c6584f82309966081c312d31f4e18971",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_02/source_blocks.json",
+      "size_bytes": 516877,
+      "sha256": "190db1b98f7a1e242fe2ce8057fc9bcc3dfc16d8916b712b67d63b1ff8fc584e",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/ACTIVE_TASK.md",
+      "size_bytes": 5220,
+      "sha256": "e4ef34fcafd917611262449690f8edd00792a8978928524e8b65131c485d9a4d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/TERMINOLOGY_REVIEW.md",
+      "size_bytes": 7719,
+      "sha256": "8843147e716df1865d4dae3b848d1a3de75116832eb1a5d2a7ff5df817948685",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/TRANSLATION_GUIDE.md",
+      "size_bytes": 6669,
+      "sha256": "6749679f4ed2533466692dd5b7ed25c773b0ed532a51d6bc0f2f4cc07adf83a1",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/all_source_units.json",
+      "size_bytes": 273284,
+      "sha256": "276e1cefd9b433c81db67f7fb4b3eeb01f125227ee9e4908baf72612919821fe",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/assignments.json",
+      "size_bytes": 957,
+      "sha256": "f9aa1d196d96dca1942f17c4104e733645d3786ff102dd9ae3ddcf57b663b3c8",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/final_validation.json",
+      "size_bytes": 1123,
+      "sha256": "67c2bf8d3cea3d3921f6b90b7e2b2921e885828b742f34704bb252fd6466980f",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/manifest.json",
+      "size_bytes": 2828,
+      "sha256": "efa1066cb224862bcdb8215d06229e6a8582620b2dfa0d29928b0fda46ee6622",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_a_translation.json",
+      "size_bytes": 16840,
+      "sha256": "6795ecc2b748b7c19c3b4e25eef20be5c48ab48a1ac9bcfb186a186b61de3b3a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_b_translation.json",
+      "size_bytes": 18913,
+      "sha256": "1929ccf88f0bd0cc0d9896d911c486c2a4960b3913105b407480a85701b41bd4",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_c_translation.json",
+      "size_bytes": 16575,
+      "sha256": "682245ef47e25ba9e8ad917435004ccddf3159c64b64e8418a1fb699993261c5",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_d_translation.json",
+      "size_bytes": 10476,
+      "sha256": "e6b3e79847c7252ebaf850f8e1ccc9836c5eab7454212a540c83f8f506735dfb",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_source.json",
+      "size_bytes": 36668,
+      "sha256": "3f8e03cef71d49ba05a8a0f519244e15dc7778854d199f4c7865ad3be2ae7c7d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_toc.json",
+      "size_bytes": 5484,
+      "sha256": "685c09c47bafb64556e6da766f1407a6f61312fe2fda8c7517f848406941c9b0",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_01_validation.json",
+      "size_bytes": 343,
+      "sha256": "4397cdd399855e5fc4e4a892ba4a89e164499ba4c2700689f51cefb61527249a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_a_translation.json",
+      "size_bytes": 18866,
+      "sha256": "6aaf89f81604805d4cb4d5d02a81f573cd2e78622a8d36c053a082aa70f86e1d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_b_translation.json",
+      "size_bytes": 27284,
+      "sha256": "89cf5e5ed85871b8ec7f4b2f7a6fb1080c45d7c90a3dfdb301448ff1a1b2213a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_c_translation.json",
+      "size_bytes": 26443,
+      "sha256": "6cb21c874c99291f0ec6cf6fd75996b2af8e722040a1c952fd2a11e3e920f982",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_d_translation.json",
+      "size_bytes": 23722,
+      "sha256": "20b10af367179284969149e713098a13ebcbb7a01e87db3b62b6d9f99a531e46",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_source.json",
+      "size_bytes": 57383,
+      "sha256": "5b4655bccd98a1b2e75cc2b2e132dae5659ee9f2718c96b9bd1bfe1abbe81e21",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_toc.json",
+      "size_bytes": 8683,
+      "sha256": "90b020fc19092c77390562796339eef40f6b328b6ffac3b240977cb9e35137de",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_02_validation.json",
+      "size_bytes": 340,
+      "sha256": "b446a20a5ba354d5db14650553d23e678b086bb61ec4d33dd7da66a5ab8efb4d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_a_translation.json",
+      "size_bytes": 17691,
+      "sha256": "f755e91bf3658e7a47f88127da1a99473f33053d51ef7d4865c18a9527402637",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_b_translation.json",
+      "size_bytes": 20036,
+      "sha256": "c24bb7b0fd3524746d477b4b96d11a9492b5c08e8ddcc9c1b70c32dfe85979c7",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_c_translation.json",
+      "size_bytes": 26746,
+      "sha256": "7094cf40ae34b2f81d803c4a1b33e06e24328744f06b66c21b704ad2ff6a89af",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_d_translation.json",
+      "size_bytes": 32784,
+      "sha256": "f27838ecf9f80ce054a3d86291ae305078c3c96d5e177fe92004faf43373dd0a",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_source.json",
+      "size_bytes": 56171,
+      "sha256": "44e0a2020f894aaf58165472d9a15350cccb686a923a4651382e0f291d795ccc",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_toc.json",
+      "size_bytes": 9182,
+      "sha256": "189caeb6104b106439b0b24d39b3bc8775709809383dd97c93d35c95b21eb083",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_03_validation.json",
+      "size_bytes": 343,
+      "sha256": "ebdb0de20476cbba1e5cc359bee2dcb6eff00c1170e1852e9333b3c875b17f33",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_a_translation.json",
+      "size_bytes": 24395,
+      "sha256": "321588215164bd2e6131394729eefc93bb25eaf41be256f9748cc547af6429bf",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_b_translation.json",
+      "size_bytes": 29087,
+      "sha256": "3d79d864163186c581931518ab25e154967f64fdab9c9af753d0b72eaad22bd6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_c_translation.json",
+      "size_bytes": 24580,
+      "sha256": "a186b6de6697eade9d781c99ad1e60b481227b204b721e42ec4180b6de7c90c6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_d_translation.json",
+      "size_bytes": 26276,
+      "sha256": "5c97d01b67d4d8110da1bbca0279aa7f40b66bf02726bb6a736e2eb89629737c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_source.json",
+      "size_bytes": 62073,
+      "sha256": "ab84dfed377e17d9d16dc4fd40b894d0d10271e332460a5d54ff6160dcc17c7f",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_toc.json",
+      "size_bytes": 10809,
+      "sha256": "3a59339920937acbe02d6c805f34e9fe9811f6c080e977a42b4f7231e2c436ae",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_04_validation.json",
+      "size_bytes": 344,
+      "sha256": "5ec1ac2b6f2042b0c23738963e86a1df5329b5d2b66fd24d56b0ca52fd8702d8",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_a_translation.json",
+      "size_bytes": 16470,
+      "sha256": "10729919d9df4e223d0b18487a9b5a11c2c1de083f5a2b6f5a2216917810b78c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_b_translation.json",
+      "size_bytes": 12945,
+      "sha256": "368ee605911131eecc5edacf3bc43e59d8d781bdba76120bf8012446cf2b9548",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_c_translation.json",
+      "size_bytes": 10434,
+      "sha256": "40b04e16a9110603e01d80fbd65dd79228089a2d2f3118e2fe57daf6f4dee7b4",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_d_translation.json",
+      "size_bytes": 10190,
+      "sha256": "cea86c3b4d897a94717b1ec12eb1bf188d0a0e6d452ba01ba2ec7fcf702deada",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_source.json",
+      "size_bytes": 28099,
+      "sha256": "1a36c25eae5fdfd81a098c214e126eacb2183ef519cdce0838c4674f32bced7d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_toc.json",
+      "size_bytes": 8810,
+      "sha256": "8e63993360683e50224dbe91241b9082de4fe14c48317c19463b75047789a8d2",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_05_validation.json",
+      "size_bytes": 340,
+      "sha256": "cbd7a74a6b587ad1970818a8f2cd6123f4b71b347eebace788bfba274b10fc9b",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_a_translation.json",
+      "size_bytes": 20155,
+      "sha256": "dfe236bd16b099286ce0961d62c1725325ca8321f3f987253fc678827d5120de",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_b_translation.json",
+      "size_bytes": 13527,
+      "sha256": "cf3b22805e5d7deb4f09d5a2bf3bd6241247b97663d84f7222a918282632372c",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_c_translation.json",
+      "size_bytes": 15402,
+      "sha256": "5f61a2849705ed76fdc6e85ad838f947ff6481e755438f7c2ecb9284a753c3c9",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_d_translation.json",
+      "size_bytes": 9827,
+      "sha256": "bfaa83c8ba4bafc4eab951c9979c3c565085850a523304deb411f6ff2f3bbc36",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_source.json",
+      "size_bytes": 32905,
+      "sha256": "9e37eed08e1bd440f845738e5f36292cb823b965caf8f38e7fe2175381ff612d",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_toc.json",
+      "size_bytes": 5852,
+      "sha256": "4e9251fa4df1727cb972aa88e6586dcf696b6fe50c542f58f71971e25f19095e",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/part_06_validation.json",
+      "size_bytes": 339,
+      "sha256": "7990df12e37535e6e9e822c776c83a0e762a7e70b4702ebd14fc77e9af147fd6",
+      "kind": "work"
+    },
+    {
+      "path": "work/chapter_03/source_blocks.json",
+      "size_bytes": 306253,
+      "sha256": "631ed19ea5780c015bd4cc014efcc0bd71ef8326a00af729479059572719115c",
+      "kind": "work"
+    }
+  ],
+  "excluded_paths": [
+    "reports/unit_tests.txt",
+    "reports/verification.json"
+  ],
+  "notes": [
+    "The manifest is a file inventory, not a digital signature.",
+    "Generated verification and unit-test logs are excluded to permit local reruns."
+  ]
+}

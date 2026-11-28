@@ -1,0 +1,60 @@
+{
+  "units": 177,
+  "sections": 46,
+  "parts": 4,
+  "footnotes": 189,
+  "sanskrit_words": 20464,
+  "sanskrit_characters": 196986,
+  "korean_translation_characters": 138048,
+  "source_coverage": "all 500 body elements; normalized Sanskrit exactly identical",
+  "documents": 4,
+  "toc_documents": 1,
+  "files": [
+    {
+      "file": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md",
+      "bytes": 193739,
+      "sha256": "d8d190e4eb49c98d6344dbc00b5690a7b6dc2eb2ba0152fad338e38c8e8af603",
+      "units": 53,
+      "first_id": "A001",
+      "last_id": "A038",
+      "sections": 9,
+      "footnotes": 56
+    },
+    {
+      "file": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_02_오온십이처십팔계.md",
+      "bytes": 180528,
+      "sha256": "72e49cadcab05bcd5f0eabf08dce36b7fb981a3cd897c1a59dacf559ea8033e5",
+      "units": 44,
+      "first_id": "B001",
+      "last_id": "B044",
+      "sections": 11,
+      "footnotes": 47
+    },
+    {
+      "file": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_03_분류배열과십팔계속성.md",
+      "bytes": 164176,
+      "sha256": "e68ba90c7a9825d093a14e611cbcecb93f9f9c7ea526fdafd7d49445d79e6964",
+      "units": 42,
+      "first_id": "C001",
+      "last_id": "C042",
+      "sections": 16,
+      "footnotes": 45
+    },
+    {
+      "file": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md",
+      "bytes": 167892,
+      "sha256": "70a6e98c497953c82f0a50392275f721978793fba01c5a207fbfa9cea24df570",
+      "units": 38,
+      "first_id": "D001",
+      "last_id": "D038",
+      "sections": 10,
+      "footnotes": 41
+    }
+  ],
+  "toc": {
+    "file": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_00_상세목차.md",
+    "bytes": 31237,
+    "sha256": "4717e6794ae6b9e54735f3c4fe255135eeaf366413ef171ee06b7096c8ec71b3"
+  },
+  "total_bytes": 706335
+}

@@ -1,0 +1,27 @@
+{
+  "edition": "제1·2품 편집 개정판",
+  "inventory_counts": {
+    "SOURCE_INVENTORY.json": 24,
+    "ARTIFACT_INVENTORY.json": 30
+  },
+  "document_scope": [
+    "root/*.md",
+    "docs",
+    "reports",
+    "agents",
+    "skills",
+    "templates",
+    "work"
+  ],
+  "documents_checked": 32,
+  "relative_links_checked": 210,
+  "terminology_rows": 130,
+  "terminology_reference_locations_checked": 174,
+  "terminology_copies_identical": true,
+  "toc_section_and_unit_targets_in_order": {
+    "I": 223,
+    "II": 317,
+    "III": 208
+  },
+  "errors": []
+}

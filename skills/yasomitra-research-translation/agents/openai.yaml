@@ -1,0 +1,14 @@
+interface:
+  display_name: 야쇼미뜨라 범어 연구·번역
+  short_description: 범어 대역·화자 판별·교학 검토·용어 정합과 완결성 검증
+  default_prompt: $yasomitra-research-translation을 사용하여 지정한 야쇼미뜨라 주석 범위를 대본과 대조하고,
+    논리적 단위별 대역과 검토 각주를 작성해 주세요.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

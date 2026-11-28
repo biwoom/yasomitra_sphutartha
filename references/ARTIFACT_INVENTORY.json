@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "as_of_kst": "2026-11-28",
+  "files": [
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_00_상세목차.md",
+      "chapter": "01",
+      "kind": "detailed_toc",
+      "status": "completed_draft",
+      "size_bytes": 31237,
+      "sha256": "4717e6794ae6b9e54735f3c4fe255135eeaf366413ef171ee06b7096c8ec71b3"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md",
+      "chapter": "01",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 193739,
+      "sha256": "d8d190e4eb49c98d6344dbc00b5690a7b6dc2eb2ba0152fad338e38c8e8af603"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_02_오온십이처십팔계.md",
+      "chapter": "01",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 180528,
+      "sha256": "72e49cadcab05bcd5f0eabf08dce36b7fb981a3cd897c1a59dacf559ea8033e5"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_03_분류배열과십팔계속성.md",
+      "chapter": "01",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 164176,
+      "sha256": "e68ba90c7a9825d093a14e611cbcecb93f9f9c7ea526fdafd7d49445d79e6964"
+    },
+    {
+      "path": "translations/chapter_01/Yasomitra_Dhatunirdesa_I_04_십팔계관계와인식작용.md",
+      "chapter": "01",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 167892,
+      "sha256": "70a6e98c497953c82f0a50392275f721978793fba01c5a207fbfa9cea24df570"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_00_상세목차.md",
+      "chapter": "02",
+      "kind": "detailed_toc",
+      "status": "completed_draft",
+      "size_bytes": 47102,
+      "sha256": "8461e000190ee7a3bc4704ed73dad8ddd5102d6a09364ac3e66ff8c4d518cd2b"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_01_이십이근.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 215394,
+      "sha256": "a5eeeded28b587fbdddd40cb252717249c7633beddad59b2c48d94cb55f3db82"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 150158,
+      "sha256": "6637915c3bf3ca30cc151a6a15c0b91faf256b8c873edcb9dc6bebfe8ad1cc25"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_03_득과비득.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 116757,
+      "sha256": "81b6b95ed94b3076629147f92584e6338be866fe21748890532f2fab7fcb4c9c"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_04_심불상응행.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 244916,
+      "sha256": "54a49b0dbc5fd0a0da793ed18fac4b799544fb9125f059c68b83d6dcd68d9a0c"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_05_육인.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 218791,
+      "sha256": "b09ac68b0ac4ce3cfa4849160003283e83ce3d02b4045be87c7ee4e303455cf1"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_06_오과와인과.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 123982,
+      "sha256": "e7bc70ddec5b496ea0f43957df4c2a8db13745490e622da3334a6b8c3e53451b"
+    },
+    {
+      "path": "translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md",
+      "chapter": "02",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 168003,
+      "sha256": "7f13ca181c6be3975f88f3b15e80de2ad5c62f4e4c02847bb4cb76e1af87682d"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md",
+      "chapter": "03",
+      "kind": "detailed_toc",
+      "status": "completed_draft",
+      "size_bytes": 36633,
+      "sha256": "9f3b4e1fd11825239c769ef2974a1c5e17a636a417350483b41ce8e88fdb2a4e"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 100131,
+      "sha256": "5e9c2c793e483faa080951b4c6045ae6a9c6f6a74f709f8bbe32fb3e8ed4ae5b"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_02_사생중유입태.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 153161,
+      "sha256": "c48b2d97607c324f0bdcdf113bf57e11bece4bac1ac3f61f2fbbf36c83bbcef9"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 153102,
+      "sha256": "bc8d46fc0eea5739a750d1ffde2fa581ea971d64e2852cbc7a7d863ce7aad9c4"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 165890,
+      "sha256": "b08497ce68e0b7db891a256e20243396b266dd520ae1454ec32af23978c9a293"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 79646,
+      "sha256": "467475ba15dfa32e985b173aacf98a7e0b391e16dbcde36c995cbf85ba041348"
+    },
+    {
+      "path": "translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md",
+      "chapter": "03",
+      "kind": "bilingual_translation",
+      "status": "completed_draft",
+      "size_bytes": 93114,
+      "sha256": "319a753fb87de0674d3f9f050a41b0ae3b141020768177a0184f50e7c6c71b6f"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A2_귀경게_주석_범어원문_전문.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 17922,
+      "sha256": "9930516fbb0987820470ff26ba101d088ce79f420209fbc69c83a69e44d5caa5"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A3_아비달마정의_승의세속_범어원문.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 5435,
+      "sha256": "5efa595c877d23e07e454b7dc4002cb6d9cde9daf3aaab7004da2b4f9e6408e9"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A4_명칭의_두_해석_범어원문.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 1911,
+      "sha256": "10a5289f9b1e66c976b549b0b3d2105a380147d88ac414a670e0c33935779eba"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A5_아비달마설법의목적과전승주체_범어원문.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 5616,
+      "sha256": "a49b575327f8c45d6c3a5b1d5516b7d31eaa725a1038dff35bca630dd77e8e55"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 60398,
+      "sha256": "3ea2e98be5c3fd6df205be218410c70b9132827dbbdfd8e20594e6cd4e6223cb"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 5522,
+      "sha256": "2953cba81d4720075dca20aba69af6651a2d0ce90310a51a1480edc4be9f5a3d"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_Sanskrit.md",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 242764,
+      "sha256": "250b4fa151924892e24444b5b12ace05bd456e3e1a981d3cc5b7045ee60f6e7c"
+    },
+    {
+      "path": "research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_original.xml",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 260586,
+      "sha256": "2648b2ec4f00cb142f09899f0a8fced5afca293f65ff9efbfe3614045751084e"
+    },
+    {
+      "path": "research/early_studies/a6_translation_units.json",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 29732,
+      "sha256": "e583719734f4e805ce73e98cecb17d902ffaf26f24b4892c7adc4d1a8843ca48"
+    },
+    {
+      "path": "research/early_studies/a6_units.json",
+      "kind": "early_research_or_source_extract",
+      "status": "preserved_historical_work",
+      "size_bytes": 30513,
+      "sha256": "be8d78b1239a7574a259b6d047694531a73b91dc8122ae09bf8d685ef408d2ee"
+    }
+  ],
+  "notes": [
+    "The early A2-A5 Markdown files are Sanskrit extracts, not the complete earlier Korean chat commentaries.",
+    "Translation completeness refers to the supplied electronic text; it is not manuscript-critical completion."
+  ]
+}

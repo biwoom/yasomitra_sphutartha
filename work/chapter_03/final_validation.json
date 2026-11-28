@@ -1,0 +1,27 @@
+{
+  "raw_source_blocks": 588,
+  "translation_units": 150,
+  "source_chars": 199548,
+  "translation_chars": 146781,
+  "translation_files": 6,
+  "markdown_files": 7,
+  "footnotes": 162,
+  "sections": 58,
+  "all_source_equal": true,
+  "all_codeblocks_original": true,
+  "toc_links_valid": true,
+  "zip_crc_valid": true,
+  "zip_file": "historical-output/Yasomitra_Lokanirdesa_III_Complete.zip",
+  "zip_bytes": 243864,
+  "zip_sha256": "1caeb95f3c66d74e4cf44315e967211f721a735b26d971f7c5c10de30151399d",
+  "files": [
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_02_사생중유입태.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md",
+    "translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md"
+  ],
+  "save_status": "succeeded"
+}

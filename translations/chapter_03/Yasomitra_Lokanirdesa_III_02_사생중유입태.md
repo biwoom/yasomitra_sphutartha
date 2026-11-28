@@ -1,0 +1,1551 @@
+# 야쇼미뜨라 『명료한 뜻풀이』 제3 분별세품
+
+## 02. 사생·중유·입태와 생사의 상속
+
+범어·한국어 대역 | III.8cd–19 | Wogihara pp.265–284.[^edition]
+
+범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
+
+---
+
+<a id="section-02-1"></a>
+
+## 02.1 사생의 뜻과 인간·아귀의 태생·난생·습생에 관한 사례 — III.8cd, 9
+
+<a id="unit-iii-02-001"></a>
+
+### 02.1.1 사생의 뜻과 인간·아귀의 태생·난생·습생에 관한 사례[^n-iii-02-001]
+
+**범어 원문**
+
+```original
+(III.8cd, 9) yac caitad gatyādibhedabhinnam iti. ādiśabdena bhājanāṃtarābhavabhūmyādir gṛhyate. jarāyur
+yena mātuḥ kukṣau garbho veṣṭitas tiṣṭhati. tasmāj jātā jarāyujāḥ. bhūtasaṃsvedajā iti. bhūtānāṃ
+pṛthivyādīnāṃ saṃsvedād dravatvalakṣaṇāj jātā bhūtasaṃsvedajāḥ. avikalāś cakṣurindriyādyavaikalyāt.
+ahīnendriyāḥ kāṇavibhrāntāder abhāvāt. sarvāṅgair upetā hastapādādibhiḥ. sarvaiś ca pratyaṃgair
+aṃgulyādibhir upetāḥ. sakṛd upajāyaṃte. na kalalādyanupūrvyā aṇḍājādivat. upapādane upapattau
+sādhukāritvāt. śuklaśoṇitādyanupādānena sakṛd upajātatvāt. upapādukā ity ucyaṃte. krauṃcīnirjātāv iti
+vistaraḥ. bhinnayānapātrau kila vaṇijau samudratīre krauṃcīṃ samabhigatau. tato nirjātau śailopaśailau
+sthavirāv iti. paṃcālarājasyeti. tasya mahādevyāḥ paṃcāṇḍaśatāni jātāni. tena rājñā maṃjūṣāyāṃ prakṣipya
+gaṃgāyām avavāhitāni. licchavirājena sāṃtaḥpureṇa snāyatā sā maṃjūṣohyamānā dṛṣṭā udghāṭitā ca. tasyāṃ
+paṃcaśatāni dārakāṇāṃ dṛṣṭāni gṛhītāni ceti. māṃdhātṛprabhṛtayaḥ saṃsvedajāḥ. kathaṃ. upoṣadhasya kila
+rājño mūrdhni piṭako jātaḥ. tasya vṛddher anvayāt paripākānvayāt paribhedānvayād dārako jātah. so 'yaṃ
+māndhāteti saṃsvedajo bhavati. rājñaḥ khalv api māṃdhātur jānūpari piṭakau jātau tayor vṛddher anvayāt
+pūrvavad yāvad dārakau jātau. tāv imau cārūpacārau. brahmadattasya kila rājña urasi piṭako jātaḥ. tasya
+vṛddher anvayāt pūrvavad yāvad dārikā jātā. seyaṃ. kapotamālinīti. āmrapāly api kadalīstaṃbhāj jāteti
+śrūyate. prāthamakalpikā iti. prāg āsan rūpivat sattvā iti vacanāt. suparṇī garuḍaḥ. pretānāṃ
+jarāyujatvasiddhyartham ucyate. āyuṣmata iti vistaraḥ. kathaṃ gamyate jarāyujatvasiddhyartham iti. rātrau
+paṃcatāṃ janitveti vacanāt. nanu ca sutarām upapādukatvasiddhyartham iti gamyate.
+```
+
+**한국어 번역**
+
+“또한 취 등의 차이에 따라 나뉜 이 [유정세간]은”이라고 하였다. ‘등’이라는 말로 기세간·중유·지 등을 취한다.
+
+태막(jarāyu)은 어머니의 배 안에서 태아를 둘러싸고 있는 것이다. 거기에서 태어난 이들이 태생이다.
+
+“대종의 습기에서 태어난 이들”이라고 하였다. 지 등의 대종에서 유동성을 특징으로 하는 습기가 생기는데, 거기에서 태어났으므로 대종의 습기에서 태어난 이들이다.
+
+안근 등이 결여되지 않았으므로 ‘온전하다’고 한다. 애꾸눈이거나 [근이] 비뚤어진 등의 상태가 없으므로 ‘근이 결손되지 않았다’고 한다. 손·발 등의 모든 지체를 갖추고, 손가락 등의 모든 작은 지체도 갖춘 채 한꺼번에 태어난다. 난생 등의 경우처럼 갈랄람 등의 순서를 따르지 않는다. 생겨나는 일, 곧 태어남을 능숙하게 이루며, 정액·혈액 등을 취하지 않고 한꺼번에 태어나므로 화생이라고 부른다.
+
+“암학에서 태어난 두 사람” 이하를 [풀이한다]. 배가 파선한 두 상인이 바닷가에서 암학과 교합하였다고 한다. 거기에서 태어난 이들이 세라(Śaila)·오파세라(Upaśaila) 두 장로라고 한다.
+
+“판찰라왕의”라고 하였다. 그 왕의 대왕비에게서 오백 개의 알이 생겼다. 왕은 그것들을 궤에 넣어 갠지스강에 띄워 보냈다. 릿차비왕이 후궁들과 목욕하다가 그 궤가 떠내려오는 것을 보고 열었다. 그 안에서 오백 명의 사내아이를 발견하여 데려갔다고 한다.
+
+만다타 등의 이들은 습생이다.
+
+[문] 어떻게 그러한가?
+
+[답] 우포샤다왕의 머리에 종기가 생겼다고 한다. 그것이 자라고 무르익고 터짐에 따라 사내아이가 태어났다. 그가 바로 만다타이므로 습생이다.
+
+또한 만다타왕의 두 무릎 위에 종기가 생겼다. 그것들이 자란 데서부터 앞에서와 마찬가지로, 나아가 두 사내아이가 태어났다. 그들이 차루·우파차루이다.
+
+브라흐마닷타왕의 가슴에도 종기가 생겼다고 한다. 그것이 자란 데서부터 앞에서와 마찬가지로, 나아가 여자아이가 태어났다. 그녀가 카포타말리니이다. 암라팔리도 파초 줄기에서 태어났다고 전해진다.
+
+“겁초의 유정들”이라고 하였다. “이전에는 유정들이 색계의 유정들과 같았다”라고 말했기 때문이다. suparṇī는 가루다, 곧 금시조이다.
+
+아귀들에게 태생이 있음을 성립시키기 위하여 “구수에게” 이하를 말한다.
+
+[문] 태생을 성립시키기 위해서라는 것을 어떻게 아는가?
+
+[답] “밤에 다섯 아들을 낳고”라고 말했기 때문이다.
+
+[문] 오히려 화생을 성립시키기 위해서라고 알아야 하지 않는가?
+
+<a id="unit-iii-02-002"></a>
+
+### 02.1.2 아귀의 태생과 마지막 생 보살의 태생, 화생 금시조의 먹이[^n-iii-02-002]
+
+**범어 원문**
+
+```original
+paṃca rātrau divā paṃca tathāparān. nāsti tṛptis tathāpi me iti vacanāt. jarāyujair hi bhakṣitais tṛptir
+bhavet. jarāyujasiddhyartham eva. nopapādukasiddhyarthaṃ. rātrau paṃcānāṃ sakṛjjanma divā capareṣāṃ
+paṃcānāṃ na virudhyate. tāvatkālena tadātmabhāvaparipūritaḥ. krameṇāpi ca rātrau paṃcānāṃ divāpareṣāṃ
+paṃcānāṃ janma na virudhyate. sattvajātiḥ sā tādṛśī karmaṇāṃ cāciṃtyo vipāka iti.
+abhipravṛddhajighāṃsādoṣatvāt tu nāpi tṛptir astīti. prāptopapattivaśitvo 'pīty anena jarāyujopapattau
+karmabalātkārayogaṃ darśayati. yathānyatīrthyā apabhāṣanta iti. anyatīrthyā maskariprabhṛtayaḥ. yathoktaṃ
+nirgranthaśāstre ṛddhiṃ bhadanta ko darśayti. māyāvī gautama iti. tathā bhagavantam evoddiśyānyatroktaṃ.
+kalpaśatasyātyayād evaṃvidho loke māyāvī prādurbhūya māyayā lokaṃ bhakṣayatīti. upajīvatīty arthaḥ.
+bāhyabījābhāvād iti. bāhyasya śukaśoṇitakardamāder abhāvād ity arthaḥ ādhiṣṭhānikīm iti. yad adhitiṣṭhati
+idam evaṃ bhavatv iti tad adhiṣṭhānaṃ. tat prayojanam asyās tatra vā bhavā ṛddhir ādhiṣṭhānikī. tām
+icchatāṃ bauddhānāṃ na yukta eṣa parihāra iti. katamaḥ. ya uktaḥ. śarīradhātūnām avasthāpanārtham iti.
+praśnāt praśnāntaram utpadyata iti. atha kimarthaṃ caramabhaviko bodhisattva iti praśna ukto vistareṇa.
+tatra coktaṃ. śarīradhātūnām avasthāpanārtham iti vistaraḥ. tasmāt praśnād idaṃ praśnāntaram upajāyate.
+yady upapādukānām iti vistaraḥ. kāyanidhanaṃ kāyanāśaḥ. upapādukaḥ suparṇī upapādukaṃ nāgam iti
+viśeṣaṇadvayaṃ kimarthaṃ. kim anupapādukā api suparṇino nāgāś ca santi. santīty āhuḥ. caturvidhā hi
+garuḍā nāgāś cāṃḍajādibhedāt. teṣām upapādukā uttamāḥ. saṃsvedajā upottamāḥ. jarāyujā madhyāḥ aṇḍajā
+jaghanyāḥ. tatropapādukaḥ suparṇī sarvān upapādukādīn uddharati bhakṣārthaṃ.
+```
+
+**한국어 번역**
+
+“밤에 다섯을, 낮에도 그와 같이 다른 다섯을 [먹지만], 그래도 내게는 배부름이 없다”라고 말했기 때문이다. 태생으로 태어난 이들을 먹었다면 배부름이 있어야 할 것이다.
+
+[답] 바로 태생을 성립시키기 위해서이지, 화생을 성립시키기 위한 것이 아니다. 밤에 다섯이 한꺼번에 태어나고 낮에 다른 다섯이 태어나는 것은 모순되지 않는다. 그만한 시간에 그들의 몸이 완성되기 때문이다. 밤에 다섯이 차례로 태어나고 낮에 다른 다섯이 차례로 태어나는 것도 모순되지 않는다. 그 유정의 종류가 그러하고, 업의 이숙은 생각으로 헤아릴 수 없기 때문이다. 그러나 살해하려는 욕구가 극도로 증대했다는 허물 때문에 배부름도 없다.
+
+“태어남에 대한 자재력을 이미 얻었는데도”라는 말은, 태생으로 태어나는 것이 업의 힘에 강제되는 데 [해당하지 않음]을 드러낸다.
+
+“다른 외도들이 비방하는 것과 같다”라고 하였다. 다른 외도들은 마스카린 등이다. 니르그란타의 논서에서 “대덕이여, 누가 신통을 나타내는가?”라고 하자 “환술사 고타마이다”라고 말한 것과 같다.
+
+또한 다른 곳에서도 바로 세존을 가리켜 “백 겁이 지난 뒤에 이러한 환술사가 세간에 나타나 환술로 세간을 먹는다”라고 하였다. 세간에 기대어 살아간다는 뜻이다.
+
+“외적인 종자가 없기 때문이다”라고 하였다. 외적인 정액·혈액·진흙 등이 없다는 뜻이다.
+
+“원하여 유지하는 신통”이라고 하였다. ‘이것이 이렇게 되게 하라’고 결정하여 유지하는 것이 adhiṣṭhāna이다. 그것을 목적으로 하거나 거기에 속하는 신통이 ādhiṣṭhānikī이다. 그 신통을 인정하는 불교도들에게는 이 해명이 타당하지 않다.
+
+[문] 어떤 해명인가?
+
+[답] “신체의 사리를 남겨 두기 위해서이다”라고 한 해명이다.
+
+“한 질문에서 다른 질문이 생겨난다”라고 하였다. “그렇다면 마지막 생의 보살은 무슨 이유로…”라는 질문을 자세히 말하였으며, 거기에 “신체의 사리를 남겨 두기 위해서이다” 이하를 말하였다. 그 질문에서 “만일 화생들의…” 이하라는 다른 질문이 생겨난다. ‘몸의 죽음’은 몸이 소멸한다는 뜻이다.
+
+[문] “화생의 금시조가 화생의 용을”이라고 한 데서 두 가지 한정어를 붙인 까닭은 무엇인가? 화생이 아닌 금시조와 용도 있는가?
+
+[답] 있다고 한다. 가루다와 용은 난생 등의 차이에 따라 네 종류이다. 그 가운데 화생이 가장 뛰어나고, 습생이 그다음이며, 태생은 중간이고, 난생은 가장 낮다. 그 가운데 화생의 금시조는 화생 등의 모든 용을 먹으려고 붙잡아 간다.
+
+<a id="unit-iii-02-003"></a>
+
+### 02.1.3 금시조와 용의 사생별 관계, 화생의 사후 소멸[^n-iii-02-003]
+
+**범어 원문**
+
+```original
+saṃsvedajas trīn saṃsvedajādīn. jarāyujo dvau jarāyujāṇḍajau. aṇḍajo 'ṇḍajam eveti varṇayanti. yāvan na
+mṛta iti. yadā jīvati. tadā tan māṃsādi nāntardhīyata iti nidarśitaṃ bhavati. na punar mṛtasyāsya
+tṛpyatīti. na punar mṛtenānena tṛpyatīty arthaḥ. tṛpipūrau vibhāṣeti vibhāṣāṣaṣṭhīṣyate. tasya
+mṛtasyākāśasyeva bhakṣitasya mānsapiṇḍāntardhānān na tṛpyatīty avagantavyaṃ. sā hi dve gatī iti
+narakagatir devagatiś ca. tisṛṇāṃ ca pradeśa iti. tiryakpretamanuṣyagatīnāṃ.
+```
+
+**한국어 번역**
+
+습생의 금시조는 습생 등의 세 종류를 붙잡아 가고, 태생의 금시조는 태생·난생의 두 종류를 붙잡아 가며, 난생의 금시조는 난생만을 붙잡아 간다고 설명한다.
+
+“죽지 않은 동안까지”라고 하였다. 살아 있는 동안에는 그 살 등이 사라지지 않는다는 것을 드러낸다.
+
+“그러나 죽은 그것으로 배부르게 되지는 않는다”라고 하였다. 죽은 그것에 의하여 배부르게 되지는 않는다는 뜻이다. “어근 tṛp와 pūr에는 선택적으로 [제6격을 쓴다]”라는 규칙에 따라 선택적인 제6격을 인정한다.
+
+그것이 죽으면 먹었던 살덩어리가 허공과 같이 사라지므로 배부르게 되지 않는다고 알아야 한다.
+
+“그것은 두 취이다”라고 하였다. 지옥취와 천취이다. “또한 세 취의 일부이다”라고 하였다. 방생취·아귀취·인취의 일부이다.
+
+---
+
+<a id="section-02-2"></a>
+
+## 02.2 취 사이의 중유와 생유라는 명칭, 견인업과 원만업 — III.10
+
+<a id="unit-iii-02-004"></a>
+
+### 02.2.1 취 사이의 중유와 생유라는 명칭, 견인업과 원만업[^n-iii-02-004]
+
+**범어 원문**
+
+```original
+(III.10) gatyantarālatvāt. gatyor antarālatvāt. nanu cāvyākṛtaiva gatir iṣyate. upapattibhavaś caikāṃtena
+kliṣṭaḥ. maraṇabhavo 'pi kadācit kuśalaḥ kliṣṭo vā bhavati. na gatiḥ. kathaṃ tayor gatiśabdam adhyāropya
+gatyantarālatvād ity ucyate. naiṣa doṣaḥ. maraṇopapattibhavayor anivṛtāvyākṛtānāṃ
+nikāyasabhāgajīvitendriyajātyādīnāṃ gatisvabhāvānāṃ tatkāle vidyamānatvāt. kāmarūpadhātvoś ca
+kāyendriyasyāpy avaśyaṃ bhāvāt. na copapattivan maraṇabhavo 'vaśyaṃ kliṣṭo nāpy avaśyaṃ kuśalaḥ. tasmāt
+teṣu gatiśabdam āropya gatyaṃtarālatvād ity uktaṃ. pade gatyarthatvād iti. pada gatāv iti paṭhyate.
+tenopapannaśabdasyopagatārthaṃ darśayati. nopapanno 'ntarābhavaḥ. kiṃ tarhi. upapadyamāna iti.
+abhivyaktiḥ samāptiś ceti. ākṣepakeṇa karmaṇā nikāyasabhāgasyābhivyaktiḥ paripūrakaiḥ parisamāptiḥ.
+sarvasmiṃ janmani karmadvayasya vyāpārāt. ekaṃ janmākṣipaty ekam anekaṃ paripūrakam iti vacanāt. atha vā
+yatra deśe ākṣiptasya karmaṇā nāmarūpasya vipākasya prādurbhāvo 'bhivyaktiḥ. ṣaḍāyatanapūrtiś ca
+samāptiḥ. sa deśo 'vagantavyaḥ.
+```
+
+**한국어 번역**
+
+“취의 중간이기 때문이다”라고 하였다. 두 취의 중간이기 때문이다.
+
+[문] 취는 오직 무기라고 인정한다. 그런데 생유는 한결같이 염오하며, 사유(死有)도 때로는 선하거나 염오하므로 취가 아니다. 어떻게 그 둘에 ‘취’라는 말을 적용하여 “취의 중간이기 때문이다”라고 하는가?
+
+[답] 이것은 허물이 아니다. 사유와 생유의 그때에도 취를 자성으로 하는 무부무기의 중동분·명근·생 등이 존재하기 때문이다. 욕계·색계에서는 신근도 반드시 존재한다. 또한 사유는 생유처럼 반드시 염오한 것도 아니고, 반드시 선한 것도 아니다. 그러므로 그 상태들에 ‘취’라는 말을 적용하여 “취의 중간이기 때문이다”라고 하였다.
+
+“어근 pad는 가는 뜻이기 때문이다”라고 하였다. 어근 목록에 “pad는 가는 뜻이다”라고 나온다. 이를 통하여 ‘태어났다(upapanna)’라는 말이 ‘이미 이르렀다(upagata)’라는 뜻임을 드러낸다. 중유는 이미 태어난 것이 아니다.
+
+[문] 그렇다면 무엇인가?
+
+[답] 태어나고 있는 것이다.
+
+“드러남과 완결”이라고 하였다. 견인업에 의하여 중동분이 드러나고, 원만하게 하는 업들에 의하여 완결된다. 모든 생에서 두 종류의 업이 작용하기 때문이다. “하나의 업이 하나의 생을 견인하며, 원만하게 하는 업은 여러 가지이다”라고 말했기 때문이다.
+
+또는 업에 의하여 견인된 명색의 이숙이 어떤 장소에서 나타나는 것이 ‘드러남’이고, 육처가 채워지는 것이 ‘완결’이다. 그러한 장소라고 알아야 한다.
+
+---
+
+<a id="section-02-3"></a>
+
+## 02.3 벼의 상속을 통한 중유 논증과 거울 영상의 반례 — III.11, 12
+
+<a id="unit-iii-02-005"></a>
+
+### 02.3.1 벼의 상속을 통한 중유 논증과 거울 영상의 반례[^n-iii-02-005]
+
+**범어 원문**
+
+```original
+(III.11, 12) vrīhisaṃtānasādharmyād iti vistaraḥ. saṃbadhnaṃs tānaḥ saṃtāno vrīheḥ saṃtāno vrīhisaṃtānaḥ.
+tena sādharmyād na vicchinnasya bhavasyodbhavo bhavati. yato 'paiti. yatra cotpadyate.
+tadantarālasaṃtānavartirūpapūrvakam upapattibhavarūpaṃ. svopādānarūpasaṃtānarūpasvabhāvatvāt.
+vrīhisaṃtānapaścāttararūpavat. saṃtānavartināṃ hi dharmāṇām avicchedena deśāntarotpattyā deśāntareṣu
+prādurbhāvo dṛṣṭaḥ. tadyathā vrīhisaṃtānasya. vrīhisaṃtānapaścāttararūpaṃ hi yato deśāntarād apaiti.
+yatra ca deśāṃtara utpadyate. tadantarālasaṃtānavartirūpapūrvakam utpadyate. kṣaṇikavādināṃ hy ayam
+asmākaṃ siddhāntaḥ. yadā grāmād grāmāṃtaraṃ nīyate vrīhiḥ. na sa viṛhiḥ pūrvatra grāme nirudhya
+tadgrāmāntarāle 'nutpadyamāno 'nekayojanāntarite 'pi grāmāntara utpadyate. kiṃ tarhi.
+nirantarākāśadeśotpādanirodhakrameṇotpadyate grāmāntare. tac ca svopādānarūpasaṃtānarūpasvabhāvaṃ.
+tathopapattibhavarūpam apy utpadyata iti. atrācāryaguṇamatiḥ saha śiṣyeṇācāryavasumitreṇa
+svanikāyānurāgabhāvitamatir vyākhyānavyāpāram apāsya pratyavasthānapara eva vartate. vayam iha
+śāstrārthavivaraṇaṃ praty ādriyāmahe. na tad dūṣaṇaṃ. niḥsāratvāt bahuvaktavyabhayāc ca. bhaviṣṇur
+bhavanaśīlaḥ. vicchinno 'pīti vistaraḥ. ādarśādiṣu bimbāt pratibimbam iti. ādarśodakādiṣu bimbān mukhāt
+pratibimbaṃ mukhacchāyārūpaṃ vicchinnam utpadyamānaṃ dṛṣṭam ity anenānaikāntikatām udgrāhayati.
+pratisādhanaṃ vā karoti. yato 'paiti. yatra cotpadyate. na tadantarālasaṃtānavartirūpapūrvakam
+upapattibhavarūpaṃ. svopādānarūpasaṃtānarūpasvabhāvatvāt. pratibimbarūpavad iti. pratibimbaṃ nāmānyad
+evotpadyate dharmāntaram ity asiddham etad iti. bimbasāmarthyād eva tatrārśādiṣu pratibimbākāraṃ bhrāntaṃ
+vijñānam utpadyata ity ācāryasyābhiprāyaḥ.
+```
+
+**한국어 번역**
+
+“벼의 상속과 같은 성질을 지니기 때문이다” 이하를 [풀이한다]. 이어 주는 계열이 상속이며, 벼의 상속이 ‘벼의 상속(vrīhisaṃtāna)’이다. 그것과 같은 성질을 지니므로, 단절된 유가 생겨나는 일은 없다.
+
+생유의 색에는, 그것이 떠나는 곳과 생겨나는 곳 사이의 상속에 속하는 색이 선행한다. 자신의 질료인이 되는 색의 상속에 속하는 색을 자성으로 하기 때문이다. 벼의 상속에서 뒤이어 있는 색과 같다.
+
+상속에 속하는 법들은 다른 장소에서 단절 없이 생겨남으로써 여러 다른 장소에 나타나는 것으로 관찰된다. 벼의 상속이 그러하다. 벼의 상속에서 뒤이어 있는 색은 어떤 장소를 떠나 다른 장소에서 생겨날 때, 그 사이의 상속에 속하는 색을 앞세우고 생겨난다.
+
+찰나성을 주장하는 우리들의 정설은 이러하다. 한 마을에서 다른 마을로 벼를 운반할 때, 그 벼가 이전 마을에서 멸한 뒤 두 마을 사이에서는 생겨나지 않다가, 여러 유순 떨어져 있는 다른 마을에서 생겨나는 것은 아니다.
+
+[문] 그렇다면 어떻게 되는가?
+
+[답] 끊임없이 이어지는 공간상의 장소들에서 생겨나고 멸하는 순서에 따라 다른 마을에서 생겨난다. 그리고 그것은 자신의 질료인이 되는 색의 상속에 속하는 색을 자성으로 한다. 생유의 색도 그와 같이 생겨난다.
+
+여기에서 논사 덕혜는 제자인 논사 세우와 함께, 자기 부파에 대한 애착으로 물든 생각을 지닌 채 주석을 풀이하는 일을 내버리고 오직 반대하는 데에만 힘쓴다. 우리는 여기에서 논서의 뜻을 밝히는 일을 중시한다. 그들을 논박하는 일은 중시하지 않는다. 실속이 없고 말해야 할 것이 많아질까 염려되기 때문이다.
+
+bhaviṣṇu는 생겨나는 성질을 지닌다는 뜻이다.
+
+“단절되었어도” 이하를 [풀이한다]. “거울 등에서 본질로부터 영상이 [생겨나는 것과 같다]”라고 하였다. 거울·물 등에서 본질인 얼굴로부터 영상, 곧 얼굴의 그림자인 색이 단절되어 생겨나는 것이 관찰된다는 말로, [앞의 인에] 불정의 허물이 있음을 제시한다.
+
+또는 다음과 같은 반대 논증을 세운다. 생유의 색에는, 그것이 떠나는 곳과 생겨나는 곳 사이의 상속에 속하는 색이 선행하지 않는다. 자신의 질료인이 되는 색의 상속에 속하는 색을 자성으로 하기 때문이다. 영상의 색과 같다.
+
+“영상이라는 다른 별개의 법이 생겨난다는 것은 성립하지 않는다”라고 하였다. 오직 본질의 능력 때문에 그 거울 등에서 영상의 행상을 띤 잘못된 식이 생겨난다는 것이 논사 [세친]의 뜻이다.
+
+<a id="unit-iii-02-006"></a>
+
+### 02.3.2 영상의 실재에 관한 논박과 같은 장소에서 두 색이 보이는 문제[^n-iii-02-006]
+
+**범어 원문**
+
+```original
+na tatra pratibhiṃbaṃ nāma kiṃcid astīty anena dharmyasiddhiṃ nāma dṛṣṭāntadoṣaṃ darśayati. tasmān
+nānaikāntatāsti. na caitat pratisādhanaṃ sādhv iti. siddhāv api ca satyām asāmyād anidarśanam iti.
+pratibimbasya dravyasattvena siddhāv api satyām asāmyād dārṣṭāntikenānidarśanam anudāharaṇaṃ
+pratibimbakam iti. kathaṃ tāvad asiddham iti. tāvacchabdaḥ krame. asiddhatāyuktiṃ tāvad darśayann āha.
+sahaikatra dvayābhāvād iti vistaraḥ. tatraiva hi ādarśadeśe ādarśarūpaṃ dṛśyate pārśvasthitena na
+pratibimbakaṃ. pratibiṃbakaṃ ca tatraiva dṛśyate 'bhimukhāvasthitena nādarśarūpaṃ. na caikatradeśe
+upādāyarūpadvayasyāsti sahabhāvaḥ. kiṃ kāraṇaṃ. āśrayabhūtabhedāt. āśrayabhūtāni hi taryor bhinnānīti.
+nāsty ādarśarūpāśrayabhūtair avaṣṭabdhe deśe pratibimbakarūpāśrayabhūtānāṃ tatrāvakāśaḥ. ato
+nopādāyarūpadvayasyāsti saṃbhavaḥ. tad evaṃ yugapad vijñānadvayasyābhāvāt. upādāyarūpadvayasya caikatra
+sahabhāvābhāvāt. na tat kiṃcid astīti darśayati. yatraiva hi deśe ādarśarūpaṃ dṛśyate. iti bhimbakaṃ ca
+tatraiva. na tv anyatra. ko doṣa ity āha. na caikatra rūpadvayasyāsti sahabhāva iti. pūrvavad vādcyaṃ.
+atha vā sahaikatra dvayābhāvād ity asya sūtrasyāyam arthaḥ. ekatra rūpe puruṣadvayasya paśyata evābhāvāt
+sahadarśanasya pratibimbam asiddham iti vākyadhyāhāraḥ. katham ity āha. digbhedavyavasthitaiḥ puruṣair
+ekair uttaradigvyavasthitair itarair dakṣiṇadigvyavasthitaiḥ. ekasmiṃ vāpyambudeśe ekasmiṃs
+taṭākajaladeśe. svābhimukhadeśasthitānāṃ rūpāṇāṃ dakṣiṇataṭordhvasthitāni rūpāṇy
+uttaradigvyavasthitapuruṣasvābhimukhasthāni uttarataṭordhvasthitāny api rūpāṇi
+dakṣiṇadigvyavasthitapuruṣasvābhimukhasthāni. teṣām ubhayeṣāṃ. kiṃ pratibimbakaṃ anyonyam upalabhyate.
+```
+
+**한국어 번역**
+
+“그곳에는 영상이라는 어떠한 것도 없다”라는 말로, 비유의 의지 대상이 성립하지 않는 허물인 유법불성을 드러낸다. 그러므로 불정의 허물은 없으며, 이 반대 논증도 타당하지 않다.
+
+“설령 성립하더라도 동일하지 않으므로 비유가 아니다”라고 하였다. 영상이 실체로 존재한다는 것이 성립하더라도, 논증하려는 대상과 같지 않으므로 영상은 비유, 곧 실례가 되지 못한다.
+
+“우선 어떻게 성립하지 않는가?”라고 하였다. ‘우선’이라는 말은 순서를 나타낸다. 먼저 성립하지 않는 이유를 드러내면서 “한 곳에 두 가지가 함께 존재하지 않기 때문이다” 이하를 말한다.
+
+바로 그 거울의 장소에서 옆에 서 있는 이는 거울의 색을 보지만 영상을 보지는 않는다. 바로 그곳에서 정면에 서 있는 이는 영상을 보지만 거울의 색을 보지는 않는다. 그런데 한 장소에서 두 소조색이 함께 존재하는 일은 없다.
+
+[문] 무슨 이유인가?
+
+[답] 소의인 대종들이 서로 다르기 때문이다. 그 둘의 소의인 대종들은 서로 다르다. 거울의 색이 의지하는 대종들이 차지한 장소에는 영상의 색이 의지하는 대종들이 들어갈 여지가 없다. 그러므로 두 소조색이 함께 존재할 수 없다.
+
+이처럼 두 식이 동시에 존재하지 않으며, 두 소조색도 한 곳에 함께 존재하지 않으므로, 그 [영상]이라는 어떠한 것도 존재하지 않는다고 드러낸다.
+
+“거울의 색이 보이는 바로 그 장소에서”라고 하였고, “영상도 바로 그곳에서”라고 하였다. 다른 곳에서 보이는 것이 아니다.
+
+[문] 무슨 허물이 있는가?
+
+[답] “한 곳에서 두 색이 함께 존재하는 일은 없다”라고 하였다. 앞에서와 같이 설명해야 한다.
+
+또는 “한 곳에 두 가지가 함께 존재하지 않기 때문이다”라는 이 게송의 뜻은 다음과 같다. 두 사람이 하나의 색을 보고 있더라도 함께 보는 일은 없으므로 영상은 성립하지 않는다. 이러한 문장을 보충해야 한다.
+
+[문] 어떻게 그러한가?
+
+[답] “서로 다른 방향에 자리한 사람들에 의하여”라고 하였다. 한 무리는 북쪽에 있고 다른 무리는 남쪽에 있다. “같은 연못물의 장소에서”라는 것은 동일한 못의 물이 있는 장소에서라는 뜻이다.
+
+“자기와 마주한 곳에 있는 색들의”라고 하였다. 남쪽 물가 위에 있는 색들은 북쪽에 자리한 사람들과 마주한 곳에 있고, 북쪽 물가 위에 있는 색들도 남쪽에 자리한 사람들과 마주한 곳에 있다. 이 두 종류의 색들에 관한 것이다.
+
+[문] 무엇이 서로 다르게 파악되는가?
+
+[답] 영상이다.
+
+<a id="unit-iii-02-007"></a>
+
+### 02.3.3 영상의 공동 관찰·그늘·깊이에 관한 논증[^n-iii-02-007]
+
+**범어 원문**
+
+```original
+uttaradigvyavasthitair dakṣiṇataṭādhaḥ pratibimbakam upalabhyate. dakṣiṇadigvyavasthitair apy
+uttarataṭādhaḥ pratibiṃbakam upalabhyate. evam anyonyam upalabhyate. na tūbhayaṃ yugapad upalabhyate iti
+vākyārthaḥ. na hi svataṭādhaḥ pratibiṃbakaṃ ekataṭasthaiḥ samantato 'pi vāpījalaṃ paśyadbhir upalabhyate.
+tataḥ kim iti ced ata āha. na tv ekatra rūpe ghaṭe paṭe vā dvayoḥ paśyatoḥ puruṣayoḥ sahadarśanaṃ na
+bhavati. bhavaty evety arthaḥ. iha tu na bhavati sahadarśanam ity ato na tatra rūpāntarotpattir yukteti.
+atha vāsyāyam arthaḥ. chāyātapayoś ca dvayos sahaikatrabhāvo na dṛṣṭo loke. yatra chāyā bhavati maṇḍape
+'nyatra vā. na tatrātapaḥ. yatra vātapo bhavaty abhyavakāśe. na tatra chāyā. upalabhyate ca chāyāstha
+ādarśe sūryasya pratibimbakam iti. kathaṃ. taṭāke sūryapratibiṃbakam utpadyate. tattaṭākataṭasthe ca
+chāyāvati maṇḍape ādarśaḥ sthāpyate. tatrādarśake taṭākasthasya sūryapratibiṃbakasyāparaṃ pratibiṃbakam
+utpadyate. taṭāke ca yat sūryapratibhimbakaṃ. tat sūryasamuttham ity avaśyam. ātapasvabhāvam ity
+abhyupagaṃtavyaṃ. yac cāparam ādarśe pratibimbakaṃ. tad ātapasvabhāvapratibiṃbakasamuttham ity etad apy
+avaśyam ātapasvabhāvam abhyupagaṃtavyam. evaṃ sati chāyātapayoḥ sahasvabhāvaḥ syāt. na cānyatra loke
+chāyātapayoḥ sahabhāva iti. na yukto 'sya pratibiṃbakasya tatra prādurbhāvaḥ. kūpa ivodakam iti. yathā
+kūpe dūrāntargatam udakam dṛśyate. tathā candrapratibimbakam apy atraivāntargataṃ dṛśyate. na cādarśas
+tāvad vastuphalo 'sti. tac ca tatrotpadyamānaṃ. tac ca pratibiṃbakam ādaśa evotpadyamānaṃ.
+nānyatrādhastād upalabhyeta. upalabhyate ca. ato nāsty eva tat kiṃcit. sāmagryās tu
+bimbādarśādilakṣaṇāyāḥ. sa tasyāḥ prabhāvo yat tathā darśanaṃ bhavati.
+```
+
+**한국어 번역**
+
+북쪽에 있는 이들은 남쪽 둑 아래에서 영상을 인식한다. 남쪽에 있는 이들도 북쪽 둑 아래에서 영상을 인식한다. 이와 같이 서로 반대편의 영상을 인식하지만, 두 영상을 동시에 인식하지는 않는다는 것이 문장의 뜻이다. 한쪽 둑에 있는 이들은 못의 물을 사방으로 살펴보더라도 자기 쪽 둑 아래의 영상을 인식하지 못하기 때문이다.
+
+[문] 그렇다면 무엇이 문제인가?
+
+[답] 그러므로 다음과 같이 말하였다. 항아리나 천과 같은 하나의 색을 보는 두 사람이 그것을 함께 보지 못하는 것은 아니다. 반드시 함께 본다는 뜻이다. 그러나 여기서는 함께 보는 일이 없으므로, 그곳에서 별개의 색이 생겨났다고 하는 것은 타당하지 않다.
+
+또는 이 구절의 뜻은 이러하다. 세간에서는 그늘과 햇볕이라는 두 가지가 한곳에 함께 있는 것을 보지 못한다. 정자나 다른 곳에 그늘이 있으면 그곳에는 햇볕이 없다. 또한 탁 트인 곳에 햇볕이 있으면 그곳에는 그늘이 없다. 그런데 그늘에 있는 거울에서도 태양의 영상이 인식된다.
+
+[문] 어떻게 그러한가?
+
+[답] 못에 태양의 영상이 생겨난다. 그 못의 둑에 있는 그늘진 정자에 거울을 놓으면, 그 거울에는 못에 있는 태양 영상의 또 다른 영상이 생겨난다. 못에 있는 태양의 영상은 태양으로부터 생겨났으므로 반드시 햇볕을 자성으로 한다고 인정해야 한다. 거울에 있는 또 다른 영상도 햇볕을 자성으로 하는 영상에서 생겨났으므로, 그것 역시 반드시 햇볕을 자성으로 한다고 인정해야 한다.
+
+그렇다면 그늘과 햇볕이 함께 존재하게 된다. 그러나 세간의 다른 곳에서는 그늘과 햇볕이 함께 존재하지 않는다. 그러므로 그 영상이 그곳에 실제로 출현한다는 것은 타당하지 않다.
+
+“우물 속의 물과 같다”라고 하였다. 우물 안의 멀고 깊은 곳에 있는 물이 보이는 것처럼, 달의 영상도 이곳 안쪽 깊이에 있는 것으로 보인다. 그러나 거울에는 그만한 공간적 깊이가 없다.
+
+“그것이 그곳에서 생겨나는 것이라면”이라고 하였다. 그 영상이 바로 거울에서 생겨난다면 다른 곳인 그 아래에서 인식되어서는 안 된다. 그러나 그 아래에서 인식된다. 그러므로 그곳에 그와 같은 별개의 것은 전혀 없다.
+
+다만 본질·거울 등을 특징으로 하는 조건들의 화합이 있다. 그와 같이 보이게 되는 것은 그 화합이 지닌 세력이다.
+
+<a id="unit-iii-02-008"></a>
+
+### 02.3.4 본질·영상의 비연속성과 두 원인에서의 발생[^n-iii-02-008]
+
+**범어 원문**
+
+```original
+acintyo hi dharmāṇāṃ śaktibhedaḥ. ayaso 'yaskāntābhigamanadarśanāt. na kāṣṭhādīnāṃ yathā. candrakāntāc
+candrodaye 'psaṃbhavaprakṣaraṇadarśanaṃ. nāṃgārādīnām. ity evamādi vaktavyaṃ. ādarśasaṃtānasambaddhatvād
+iti. na biṃbasaṃtānabhūtaṃ pratibimbam. ādarśasaṃbaddhatvāt. ādarśarūpavat. sahabhāvāc ca.
+bimbasamānakālarūpāntaravat. tad evaṃ yathā maraṇabhavasyopapattibhavaḥ saṃtānabhūtaḥ. naivaṃ bimbasya
+pratibimbakam iti. sādhanānanvitaḥ pratibimbakadṛṣṭāntaḥ. vrīhisaṃtānapaścāttararūpadṛṣṭāntas tu
+svasaṃtānapūrvarūpasaṃtānabhūta iti. tasmād asāmyaṃ dṛṣṭāntasya pratibiṃbasya ceti. dvayodayād iti
+vistaraḥ. dvayenodayo dvayodayaḥ. tasmād bimbāc cādarśāc cety arthaḥ. yat pradhānaṃ kāraṇam ādarśādi. tad
+āśrityotpadyate pratibimbaṃ. ādarśādi hi pratibhimbasya pradhānaṃ kāraṇaṃ tadanuvidhānāt. tadyathā yady
+asis tiryagavasthito bhavati. pratibimbam api tiryag āyataṃ ca dṛśyate. yady ūrdhvam avasthito bhavati.
+pratibimbam api tathaiva dṛśyate. na caivam upapattibhavasyāpi dvābhyāṃ kāraṇābhyāṃ saṃbhavaḥ
+maraṇabhavāc cānyataś ca pradhānabhūtād ādarśasthānīyāt. bāhyaṃ śuklaśoṇitaṃ pradhānakāraṇam iti cet. na.
+acetanatvāt. upapādukānāṃ ca tadabhāvāt. ato 'py ayam asamāno dṛṣṭāntaḥ. kim anena darśitaṃ bhavati.
+uktālitaviśeṣaṇe hetāv ayam atulyo dṛṣṭāntaḥ iti. katham iti. yato 'paiti. yatra cotpadyate.
+tadantarālasaṃtānavartirūpapūrvakam upapattibhavarūpam. advayotpannasvopādānarūpasaṃtānarūpasvabhāvatvāt.
+vrīhisaṃtānapaścāttararūpavad iti. tad evaṃ sati nāsya sādhanasyānaikāntikatā śakyam udgrāhayituṃ. nāpi
+pratisādhanaṃ kartum ity uktaṃ bhavati. āgamenāntarābhavasyāstitvaṃ sādhayann āha. kaṇṭhokteś cāstīti
+svaśabdābhidhānād ity arthaḥ. naitat sūtraṃ tair āmnāyata iti.
+```
+
+**한국어 번역**
+
+법들의 능력 차이는 참으로 생각으로 헤아릴 수 없다. 쇠가 자석으로 다가가는 것은 보이지만 나무 등에서는 그와 같은 일이 보이지 않기 때문이다. 달이 떠오르면 월광석에서 물이 생겨나 흘러내리는 것은 보이지만 숯 등에서는 그렇지 않다는 등의 예를 말해야 한다.
+
+“거울의 상속과 결부되기 때문이다”라고 하였다. 영상은 본질의 상속을 이루는 것이 아니다. 거울과 결부되기 때문이다. 거울의 색과 같다. 또한 함께 존재하기 때문이다. 본질과 같은 시간에 있는 다른 색과 같다.
+
+이와 같이 생유가 사유(死有)의 상속을 이루는 것과 달리, 영상은 본질의 상속을 이루지 않는다. 그러므로 영상이라는 비유에는 논증의 이유가 수반되지 않는다. 반면 벼의 상속에서 뒤에 생겨나는 색이라는 비유는 자기 상속의 앞선 색에 이어지는 상속을 이룬다. 그러므로 [벼의 상속이라는] 비유와 영상은 같지 않다.
+
+“두 가지에서 생겨나기 때문이다”라고 하였으니, 이하는 자세한 설명이다. 두 가지에 의하여 생겨나는 것이 dvayodaya이다. 그러므로 본질과 거울에서 생겨난다는 뜻이다. 영상은 주요한 원인인 거울 등에 의지하여 생겨난다. 거울 등이 영상의 주요한 원인인 것은 영상이 그것을 따르기 때문이다.
+
+예를 들어 칼이 가로놓이면 영상도 가로로 길게 보인다. 칼이 세로로 서 있으면 영상도 그와 같이 보인다. 그러나 생유가 사유와, 거울에 해당하는 다른 주요한 원인이라는 두 원인에서 생겨나는 것도 이와 같지는 않다.
+
+[문] 외적인 정액과 피가 주요한 원인이라고 하면 어떠한가?
+
+[답] 그렇지 않다. 그것들은 의식이 없으며, 화생하는 유정들에게는 그것들이 없기 때문이다. 이 점에서도 이 비유는 같지 않다.
+
+[문] 이로써 무엇을 나타내는가?
+
+[답] 앞서 말한 한정을 논증의 이유에 붙이면 이 비유는 동일하지 않다는 것이다.
+
+[문] 어떻게 그러한가?
+
+[답] 생유의 색은 떠나는 곳과 태어나는 곳 사이에서 상속을 이루는 색을 앞선 것으로 갖는다. 두 가지에서 생겨난 것이 아닌, 자신의 질료인이 되는 색의 상속에 속하는 색을 자성으로 하기 때문이다. 벼의 상속에서 뒤에 생겨나는 색과 같다.
+
+이와 같이 하면 이 논증의 이유에 불정의 허물이 있음을 지적할 수도 없고, 반대 논증을 세울 수도 없다는 뜻이다.
+
+이제 아함에 의하여 중유의 존재를 성립시키면서 “명시적으로 말하였기 때문에도 존재한다”라고 하였다. 자신의 명칭으로 직접 표현되었기 때문이라는 뜻이다.
+
+“그들은 이 경을 송독하지 않는다”라고 하였다.
+
+<a id="unit-iii-02-009"></a>
+
+### 02.3.5 경전 전승의 차이와 일곱 선사취경의 인용[^n-iii-02-009]
+
+**범어 원문**
+
+```original
+tair nikāyāntarīyaiḥ. kasmān nāmnāyate. tadāgameṣv abhāvāt. nikāyantarāgamaprasiddhaṃ kim iti na pramāṇaṃ
+kriyate. mūlasaṃgītibhraṃśena samāropitasūtrāśaṃkitatvāt. trayāṇāṃ sthānānām iti. trayāṇāṃ hetūnāṃ. mātā
+kalyā mātā nīrogā. ṛtumatī rajasvalā. tad etad ubhayaṃ prathamaṃ sthānaṃ bhavati. raktau saṃnipatitāv
+iti. maithunadharmaṃ kurvantau. idaṃ dvitīyaṃ sthānaṃ. gandharvaś ca pratyupasthita iti tṛtīyaṃ.
+skaṃdhabhedaś ca pratyupasthita iti maraṇabhavaḥ. paṃcānāgāminaḥ sapta satpuruṣagatayaḥ
+pudgalanirdeśakośasthāne vakṣyaṃte. upapadyādayo 'pīti. upapadyā nāma te devā ity evamādayaḥ
+saṃprasajyante. sapta satpuruṣagataya iti. eta eva paṃcāntarāparinirvāyiṇaṃ tridhā bhittvā sapta
+bhavaṃti. tenāhāntarāparinirvāyiṇas traya uktāḥ kāladeśaprakarṣabhedeneti. kālaprakarṣabhedena
+deśaprakarṣabhedena ca yathāyogaṃ. sūtraṃ cātra paṭhyate. śrāvastyāṃ nidānaṃ. tatra bhagavān bhikṣūn
+āmantrayate sma. sapta vo 'haṃ bhikṣavaḥ satpuruṣagatīr deśayiṣyāmy anupādāya ca parinirvāṇaṃ. tac
+chruṇuta sādhu ca suṣṭhu ca manasikuruta bhāṣiṣye. sapta satpuruṣagatayaḥ katamāḥ. iha bhikṣur evaṃ
+pratipanno bhavati. no ca syāṃ no ca me syāt na bhaviṣyāmi na me bhaviṣyati yad asti yad bhūtaṃ tat
+prajahāmīty upekṣāṃ pratilabhate. sa bhave 'smin na rajyate. sa bhave 'smin na sajyate. athottaraṃ padaṃ
+śāntaṃ prajñayā pratividhyati. tac cānena padaṃ kāyena sākṣātkṛtaṃ bhavati. evaṃ pratipannasya bhikṣoḥ kā
+gatiḥ syāt. kopapattiḥ. ko 'bhisaṃparāya iti syuḥ praṣṭāraḥ. tadyathā bhikṣavaḥ parīttaḥ śakalikāgnir
+abhinivartamāna eva nirvāyāt. evam eva tasya tāvan mānāvaśeṣam aprahīṇaṃ bhavaty aparijñātaṃ.
+```
+
+**한국어 번역**
+
+그 다른 부파 사람들이 [송독하지 않는다는 뜻이다].
+
+[문] 어째서 송독하지 않는가?
+
+[답] 그들의 아함에 없기 때문이다.
+
+[문] 다른 부파의 아함에 알려진 것을 어째서 증거로 삼지 않는가?
+
+[답] 근본 결집의 전승이 흩어지면서 덧붙여진 경일 수 있다고 의심하기 때문이다.
+
+“세 가지 경우의”라고 하였다. 세 가지 인을 말한다. “어머니가 건강하다”란 어머니에게 병이 없다는 뜻이다. “월경의 때에 있다”란 월경하는 상태라는 뜻이다. 이 둘을 합친 것이 첫째 경우이다. “[부모가] 탐을 일으켜 결합하였다”란 성교를 행한다는 뜻이다. 이것이 둘째 경우이다. “또한 건달박이 현전해 있다”라는 것이 셋째 경우이다. “또한 온들의 무너짐이 현전해 있다”라는 것은 사유(死有)를 말한다.
+
+다섯 불환자와 일곱 선사취는 뒤의 제6 「분별현성품」에서 말할 것이다.
+
+“생 등도 또한”이라고 하였다. ‘생’이라는 이름의 천들이 있다는 등의 귀결이 생긴다는 뜻이다.
+
+“일곱 선사취”라고 하였다. 바로 그 다섯 가운데 중반열반자를 세 종류로 나누면 일곱이 된다. 그러므로 “시간과 장소의 멀고 가까움의 차이에 따라 세 중반열반자를 말하였다”라고 하였다. 시간의 길이 차이와 공간의 거리 차이에 각각 해당하는 바에 따른 것이다.
+
+여기에서 경도 송독한다.
+
+[인용] 인연은 실라벌성이다. 그곳에서 세존께서 비구들에게 말씀하셨다.
+
+“비구들이여, 나는 너희에게 일곱 선사취와 취착 없이 반열반함을 설하겠다. 그것을 잘 듣고 마음에 잘 새겨라. 내가 설하겠다.
+
+일곱 선사취란 무엇인가? 여기서 비구는 이와 같이 수행한다. ‘내가 있지 않기를, 나의 것이 있지 않기를. 나는 존재하지 않을 것이며, 나의 것도 존재하지 않을 것이다. 현재 있는 것, 생겨난 것을 나는 버린다’라는 사를 획득한다. 그는 이 유에 탐착하지 않고 이 유에 매달리지 않는다. 그리고 더 높은 적정한 경지를 혜로 꿰뚫으며, 그 경지를 몸으로 직접 증득한다.
+
+이와 같이 수행하는 비구의 취는 무엇이고, 태어남은 무엇이며, 후세의 향방은 무엇이겠는가 하고 묻는 이들이 있을 것이다. 비구들이여, 작은 나무 조각의 불꽃이 막 생겨나는 순간에 꺼지는 것과 같다. 그와 같이 그에게도 아직 그만큼의 만이 남아 있어 끊어지지 않았고 두루 알려지지 않았다.”
+
+<a id="unit-iii-02-010"></a>
+
+### 02.3.6 일곱 선사취의 불꽃 비유와 중반·생반·무행반열반[^n-iii-02-010]
+
+**범어 원문**
+
+```original
+tasya tāvan mānāvaśeṣasyāprahāṇād aparijñānāt paṃcānām avarabhāgīyānāṃ saṃyojanānāṃ prahāṇād
+antarāparinirvāyī bhavati. iyaṃ prathamā satpuruṣagatir ākhyātā. punar aparam bhikṣur evaṃ pratipanno
+bhavati. no ca syām iti pūrvavat yāvat syuḥ praṣṭāra iti. tadyathāyoguḍānāṃ vāyasphālānāṃ vā
+pradīptāgnisaṃprataptānām ayoghanena hanyamānānām ayasprapāṭikā utpataṃty eva nirvāyāt. evam eva tasya
+pūrvavat yāvat paṃcānām avarabhāgīyānāṃ saṃyojanānāṃ prahāṇād antarāparinirvāyī bhavati. iyaṃ dvitīyā
+satpuruṣagatiḥ. punar aparaṃ bhikṣur evaṃ pratipanno bhavati. pūrvavad yāvad ayasprapāṭikā
+utplutyāpatitvaiva pṛthivyāṃ nirvāyāt. evam eva tasya pūrvavat yāvad antarāparinirvāyī bhavati. iyaṃ
+tṛtīyā satpuruṣagatiḥ. punar aparaṃ bhikṣur evaṃ pratipanno bhavatīti pūrvavat yāvad ayasprapāṭikā
+utplutya patitamātraiva pṛthivyāṃ nirvāyāt. evam eva tasya pūrvavad yāvat paṃcānām avarabhāgīyānāṃ
+saṃyojanānāṃ prahāṇād upapadyaparinirvāyī bhavati. iyaṃ caturthī satpuruṣagatiḥ. punar aparaṃ bhikṣur
+evaṃ pratipanna iti pūrvavad yāvad ayasprapāṭikā utplutya parītte tṛṇakāṣṭhe nipatet. sā tatra dhūmam api
+kuryāt. arcir api saṃjanayet. sā tatra dhūmam api kṛtvārcir api saṃjanayya tad eva parīttaṃ tṛṇakāṣṭhaṃ
+dagdhvā paryādāya nirupādānā nirvāyāt. evam eva tasya pūrvavad yāvat paṃcānām avarabhāgīyānāṃ
+saṃyojanānāṃ prahāṇād anabhisaṃskāraparinirvāyī bhavati. iyaṃ paṃcamī satpuruṣagatiḥ. punar aparaṃ
+bhikṣur evaṃ pratipanna iti pūrvavad yāvad ayasprapāṭikā utplutya mahati vipule tṛṇakāṣṭhe nipatet. sā
+tatra dhūmam api kuryāt. arcir api saṃjanayet. sā tatra dhūmam api kṛtvārcir api saṃjanayya tad eva mahad
+vipulaṃ tṛṇakāṣṭhaṃ dagdhvā paryādāya nirupādānā nirvāyāt.
+```
+
+**한국어 번역**
+
+[인용 계속] “그에게 그만큼의 만이 남아 있어 아직 끊지 못하고 두루 알지 못하였으나, 다섯 하분결을 끊었으므로 중반열반자가 된다. 이것을 첫째 선사취라고 말한다.
+
+또한 비구는 이와 같이 수행한다. ‘내가 있지 않기를’에서 ‘묻는 이들이 있을 것이다’까지는 앞과 같다. 마치 타오르는 불에 달군 쇳덩이나 쇠보습을 쇠망치로 때릴 때, 쇠 불티가 막 솟아오르는 순간에 꺼지는 것과 같다. 그와 같이 그에게도 앞과 같으며, 나아가 다섯 하분결을 끊었으므로 중반열반자가 된다. 이것이 둘째 선사취이다.
+
+또한 비구는 이와 같이 수행한다. 앞과 같으며, 나아가 쇠 불티가 솟아올라 아직 땅에 떨어지기 전에 꺼지는 것과 같다. 그와 같이 그에게도 앞과 같으며, 나아가 중반열반자가 된다. 이것이 셋째 선사취이다.
+
+또한 비구는 이와 같이 수행한다. 앞과 같으며, 나아가 쇠 불티가 솟아올랐다가 땅에 떨어지자마자 꺼지는 것과 같다. 그와 같이 그에게도 앞과 같으며, 나아가 다섯 하분결을 끊었으므로 생반열반자가 된다. 이것이 넷째 선사취이다.
+
+또한 비구는 이와 같이 수행한다. 앞과 같으며, 나아가 쇠 불티가 솟아올라 적은 풀과 나무 위에 떨어지는 것과 같다. 그것은 그곳에서 연기도 피우고 불꽃도 일으킬 것이다. 그곳에서 연기를 피우고 불꽃을 일으킨 뒤, 바로 그 적은 풀과 나무를 태워 다 소진하고 땔감이 없어져 꺼질 것이다. 그와 같이 그에게도 앞과 같으며, 나아가 다섯 하분결을 끊었으므로 무행반열반자가 된다. 이것이 다섯째 선사취이다.
+
+또한 비구는 이와 같이 수행한다. 앞과 같으며, 나아가 쇠 불티가 솟아올라 크고 넓게 쌓인 풀과 나무 위에 떨어지는 것과 같다. 그것은 그곳에서 연기도 피우고 불꽃도 일으킬 것이다. 그곳에서 연기를 피우고 불꽃을 일으킨 뒤, 바로 그 크고 넓게 쌓인 풀과 나무를 태워 다 소진하고 땔감이 없어져 꺼질 것이다.”
+
+<a id="unit-iii-02-011"></a>
+
+### 02.3.7 유행반열반·상류와 취착 없는 반열반, 중반열반의 다른 해석[^n-iii-02-011]
+
+**범어 원문**
+
+```original
+evam eva tasya pūrvavad yāvat paṃcānām avarabhāgīyānāṃ saṃyojanānāṃ prahāṇāt sābhisaṃskāraparinirvāyī
+bhavati. iyaṃ ṣaṣṭhī satpuruṣagatiḥ. punar aparaṃ bhikṣur evaṃ pratipanna iti pūrvavad yāvad
+ayasprapāṭikā utplutya mahati vipule tṛṇākāṣṭhe nipatet. sā tatra dhūmam api kuryāt arcir api saṃjanayet.
+sā tatra dhūmam api kṛtvārcir api saṃjanayya tad eva mahad vipulaṃ tṛṇakāṣṭhaṃ dagdhvā grāmam api dahed
+grāmapradeśam api nagaram api nagarapradeśam api janapadam api janapadapradeśam api kakṣam api dāvam api
+dvīpam api ṣaṇḍam api dahet. grāmam api dagdhvā yāvad ṣaṇḍam api dagdhvā mārgāntam āgamya udakāntaṃ
+vālpaharitakaṃ yā pṛthivīpradeśam āgamya paryādāya nirupādānā nirvāyāt. evam eva tasya pūrvavad yāvat
+paṃcānām avarabhgīyānāṃ saṃyojanānāṃ prahāṇāt ūrdhvaṃsrotā bhavati. iyaṃ saptamī satpuruṣapatir ākhyātā.
+anupādāya parinirvāṇaṃ katamat. iha bhikṣur evaṃ pratipanna iti pūrvavad yāvat syuḥ praṣṭāra iti.
+tasyaivaṃ pratipannasya bhikṣor na pūrvasyāṃ diśi gatiṃ vadāmi na dakṣiṇasyāṃ na paścimāyāṃ nottarasyāṃ
+nordhvaṃ nādho nānuvidikṣu nānyatra. dṛṣṭa eva dharme niśchāyaṃ parinirvṛtaṃ śītībhūtaṃ brahmībhūtam iti.
+idam ucyate 'nupādāya parinirvāṇaṃ. sapta vo 'haṃ bhikṣavaḥ satpuruṣagatīr deśayiṣyāmy anupādāya ca
+parinirvāṇam iti yad uktam. idam etatprayuktaṃ. anye punar āhur iti vistaraḥ. āyuṣaḥ pramāṇaṃ.
+tasyāntaraṃ tasminn āyuḥpramāṇāntare 'parisamāpta āyuṣīty arthaḥ. devasamīpāntare vā. devānām antikaṃ
+devānāṃ samīpam. devasamīpaṃ gatasyāntare yaḥ kleśān prajahāti. so 'ntarāparinirvāyī. sa punar dhātugato
+vā parinirvāti. yaḥ kleśabījāvasthāyām upapannamātraḥ. asamudācārakleśa ity arthaḥ. saṃjñāgato
+viṣayasaṃjñāsamudācārāvasthāyāṃ yaḥ parinirvāti.
+```
+
+**한국어 번역**
+
+[인용 계속] “그와 같이 그에게도 앞과 같으며, 나아가 다섯 하분결을 끊었으므로 유행반열반자가 된다. 이것이 여섯째 선사취이다.
+
+또한 ‘비구는 이와 같이 수행한다’는 것은 앞과 같으며, 나아가 쇠 불티가 솟아올라 크고 넓게 쌓인 풀과 나무 위에 떨어지는 것과 같다. 그것은 그곳에서 연기도 피우고 불꽃도 일으킬 것이다. 그곳에서 연기를 피우고 불꽃을 일으킨 뒤, 바로 그 크고 넓게 쌓인 풀과 나무를 태우고, 마을도 태우고, 마을의 일부도 태우고, 성읍도 태우고, 성읍의 일부도 태우고, 지방도 태우고, 지방의 일부도 태우고, 덤불도 태우고, 숲도 태우고, 섬도 태우고, 수풀도 태울 것이다. 마을을 태우고 나아가 수풀까지 태운 뒤, 길가나 물가에 이르거나 풀이 드문 땅의 한 구역에 이르러, 모두 소진하고 땔감이 없어져 꺼질 것이다. 그와 같이 그에게도 앞과 같으며, 나아가 다섯 하분결을 끊었으므로 상류자가 된다. 이것을 일곱째 선사취라고 말한다.
+
+취착 없이 반열반함은 무엇인가? 여기에서 ‘비구는 이와 같이 수행한다’는 것은 앞과 같으며, 나아가 ‘묻는 이들이 있을 것이다’까지이다. 나는 그와 같이 수행한 비구에게 동쪽으로 나아갈 곳이 있다고 말하지 않는다. 남쪽에도, 서쪽에도, 북쪽에도, 위에도, 아래에도, 간방에도, 그 밖의 어느 곳에도 있다고 말하지 않는다. 현법에서 그림자 없이 반열반하여 청량해지고 청정한 상태에 이르렀다고 말한다. 이것을 취착 없이 반열반함이라고 한다.
+
+‘비구들이여, 나는 그대들에게 일곱 선사취와 취착 없이 반열반함을 설하겠다’고 말한 것은 이것을 가리켜 한 말이다.”
+
+“다른 이들은 또 말한다”라고 하였으니, 이하는 자세한 설명이다. ‘수명의 한도’란 수명의 양을 말한다. 그 사이, 곧 그 수명의 한도 안이라는 말은 수명이 아직 다하지 않았을 때라는 뜻이다.
+
+“또는 천신들에게 가까이 간 사이에”라고 하였다. 천신들 가까이란 천신들 곁이라는 뜻이다. 천신들 곁에 이른 뒤 그 사이에 번뇌를 끊는 이를 중반열반자라고 한다.
+
+“그는 다시 계(界)의 단계에 있을 때 반열반하기도 한다”라고 하였다. 이는 번뇌의 종자가 있는 상태로 막 태어난 이를 말한다. 번뇌가 현행하지 않는 상태라는 뜻이다. ‘상의 단계에 있는 이’란 대상에 대한 상이 현행하는 상태에서 반열반하는 이이다.
+
+<a id="unit-iii-02-012"></a>
+
+### 02.3.8 중유 없는 중반열반 해석과 공간 이동·무색계에 의한 반박[^n-iii-02-012]
+
+**범어 원문**
+
+```original
+dhātugatāc ciratareṇāyaṃ parinirvāti. vitarkagato vā vitarkasamudācārāvasthāyāṃ yaḥ parinirvāti. ayam api
+saṃjñāgatāc ciratareṇa parinirvāti. tena trividho bhavaty antarāparinirvāyī yathoktena dṛṣṭāntatrayeṇa.
+prathamo vā nikāyasabhāgaparigrahaṃ kṛtvā jātamātra ity arthaḥ. yaṃ praty eṣa parīttaḥ śakalikāgnir iti
+dṛṣṭāntaḥ. dvitīyo devasamṛddhiṃ cānubhūya parinirvātīti. yaṃ praty eṣa dṛṣṭāntaḥ.
+tadyathāyasprapātiketi. tṛtīyo dharmasaṃgītim anupraviśya dharmasāṃkathyam anupraviśya parinirvāti. yaṃ
+praty eṣa dṛṣṭāntaḥ. tadyathāyasprapāṭikā utplutya pṛthivyām apatitvaiva nirvāyāt. tad evaṃ vināpy
+antarābhavena yathāntarāparinirvāyī bhavati. yathā ca tasya dṛṣṭāntatrayeṇa trividho bhedaḥ. tathā
+sādhitaṃ nikāyāntarīyaiḥ. tasmiṃ sādhite idaṃ codyeta yadi dharmasaṃgītim anupraviśya yaḥ parinirvāti. so
+'ntarāparinirvāyīṣyate kīdṛśa upapadyaparinirvāyī bhaviṣyatīty ata āha. upapadyaparinirvāyī punaḥ
+prakarṣayuktāṃ saṃgītim anupraviśya parinirvātīti. prakarṣayogād utpattyartho bhavatīty abhiprāyaḥ.
+saṃgītianupraveśasāmānyān naiṣa bhedo yujyata iti vacanāvakāśaṃ matvā punar āha. bhūyasā vāyur
+upahatyeti. āyuṣo bahu kṣayitvā parinirvātīty arthaḥ. ta eta iti vistaraḥ. ta ete sarve 'pi
+dhātugatādayas trayaḥ śakālikādibhir dṛṣṭāntair na saṃbadhyaṃte. kasmāt. deśagativiśeṣābhāvāt. deśagater
+viśeṣasyābhāvāt. na hy eṣāṃ deśagativiśeṣo 'sti. tatraiva deśe parinirvāṇāt. sūtroktānāṃ trayāṇāṃ
+dṛṣṭāntānāṃ daśagativiśeṣo 'stīti. naibhir ete sambadhyaṃte. ārūpyeṣv api ceti vistaraḥ. yadi caivam
+upapadyaparinirvāyiṇa evāntarāparinirvāyitvena vyavasthāpyeran. ārūpyeṣv api te tathaiva paṭhyeran.
+tatrāyuḥpramāṇāntare parinirvāṇāt. na caivam. ato naivaṃ sūtrārthaḥ. āyuḥpramāṇāntare vetyādiḥ.
+```
+
+**한국어 번역**
+
+이 사람은 계의 단계에 있는 이보다 더 오랜 시간이 지난 뒤 반열반한다. “또는 심(尋)의 단계에 있을 때”란 심이 현행하는 상태에서 반열반하는 이를 말한다. 이 사람도 상의 단계에 있는 이보다 더 오랜 시간이 지난 뒤 반열반한다. 그 때문에 앞서 말한 세 비유와 같이 중반열반자가 세 가지가 된다.
+
+또 다른 해석으로, “첫째는 중동분을 취한 뒤”라는 것은 막 태어났다는 뜻이다. 이 사람을 가리킨 비유가 “작은 나뭇조각의 불”이라는 것이다. “둘째는 천상의 풍요도 누린 뒤 반열반한다”라고 하였다. 이 사람을 가리킨 비유가 “마치 쇠 불티가 …”라는 것이다. “셋째는 법을 함께 송독하는 모임에 들어간 뒤”, 곧 법을 논의하는 모임에 들어간 뒤 반열반한다. 이 사람을 가리킨 비유는 “마치 쇠 불티가 솟아올라 아직 땅에 떨어지기 전에 꺼지는 것과 같다”는 것이다.
+
+이와 같이 다른 부파 사람들은 중유가 없어도 중반열반자가 성립하며, 또한 그가 세 비유에 따라 세 가지로 구별되는 방식을 성립시켰다. 이것이 성립하였을 때 다음과 같이 문제를 제기할 수 있다.
+
+[문] 법을 함께 송독하는 모임에 들어간 뒤 반열반하는 이를 중반열반자라고 인정한다면, 생반열반자는 어떤 이가 될 것인가?
+
+[답: 앞의 다른 해석] 그러므로 “생반열반자는 오래 지속되는 송독의 모임에 들어간 뒤 반열반한다”라고 말한 것이다. 오래 지속된다는 점 때문에 ‘생겨남’이라는 의미가 성립한다는 뜻이다.
+
+송독의 모임에 들어간다는 점이 공통되므로 이러한 구별은 타당하지 않다고 말할 여지가 있다고 생각하여, 다시 “또는 수명의 많은 부분이 소모된 뒤에”라고 말한다. 수명의 많은 부분을 소모한 뒤 반열반한다는 뜻이다.
+
+[반박] “이들 모두는 …”이라고 하였으니, 이하는 자세한 설명이다. 계의 단계에 있는 이 등을 비롯한 이 세 부류 모두는 나뭇조각의 불 등의 비유와 연결되지 않는다.
+
+[문] 왜 그러한가?
+
+[답] 처소 사이를 이동하는 데 차이가 없기 때문이다. 장소를 옮겨 가는 차이가 없다는 말이다. 이들에게는 장소를 옮겨 가는 차이가 없다. 바로 그곳에서 반열반하기 때문이다. 경에서 말한 세 비유에는 장소를 옮겨 가는 차이가 있다. 그러므로 이 부류들은 그 비유들과 연결되지 않는다.
+
+“또한 무색계에서도 …”라고 하였으니, 이하는 자세한 설명이다. 만일 이와 같이 생반열반자에 지나지 않는 이들을 중반열반자로 설정한다면, 무색계에서도 그들을 그와 같이 송독해야 할 것이다. 그곳에서도 수명의 한도 안에서 반열반하기 때문이다. 그러나 그렇지 않다. 그러므로 경의 뜻은 이와 같지 않다. ‘또는 수명의 한도 안에서’라는 등의 말이다.
+
+<a id="unit-iii-02-013"></a>
+
+### 02.3.9 정려·무색정에 따른 경문의 수와 제1정려를 관찰하는 경[^n-iii-02-013]
+
+**범어 원문**
+
+```original
+kathaṃ punar gamyate. nārūpyeṣv antarāparinirvāyī paṭhyata ity āha dhyānaiś catasro daśikā iti vistaraḥ.
+dhyānaiś caturbhiś catasro daśikā sūtrārthānāṃ. prathamasya dhyānasyaikā daśikā yāvac caturthasyaikā
+daśikā. tāḥ kṛtvā. ārūpyais saptikātrayaṃ iti. ākāśavijñānākiṃcanyāyatanais tisraḥ saptikāḥ. tāsāṃ
+trayam. antarābhavābhāvād upapattisthānatrayābhāvena ca dvayābhāvāt. tat kṛtvā.
+naivasaṃjñānāsaṃjñāyatanena ṣaṭkikā. teṣām eva trayāṇāṃ ūrdhvaṃ srotasaś cābhāvāt. tāṃ ca kṛtvā vargo
+bhavati samudito baddha ity arthaḥ. katham. iha bhikṣur yair ākārair yair liṃgair yair nimittair viviktaṃ
+kāmair viviktaṃ pāpakair akuśalair dharmaiḥ savitarkaṃ savicāraṃ vivekajaṃ prītisukhaṃ prathamaṃ dhyānam
+upasaṃpadya viharati. sa na haiva tān ākārān tāni liṃgāni tāni nimittāni manasikaroti. api tu yat
+tatropalabhate rūpagataṃ vā vedanāgataṃ vā saṃjñāgataṃ vā saṃskāragataṃ vā vijñānagataṃ vā. sa tāṃ
+dharmān rogato manasikaroti. gaṇḍataḥ śalyato 'ghato 'nityato duḥkhataḥ śūnyato 'nātmato manasikaroti. sa
+tān dharmān rogato manasikṛtya yāvad anātmato manasikṛtya tebhyo dharmebhyaś cittam udvejayati uttāsayati
+prativārayati. sa tebhyo dharmebhyaś cittam udvejyottrāsya prativārya amṛte dhātāv upasaṃharati. etac
+chāṃtam etat praṇītaṃ. yad uta sarvopadhipratinisargas tṛṣṇākṣayo virāgo nirodho nirvāṇam iti. 1. etad
+eva ca sūtram uktvāyaṃ viśeṣaḥ. tasyaivaṃ jānata evaṃ paśyataḥ kāmāsravāc cittaṃ vimucyate bhavāsravād
+avidyāsravāc cittaṃ vimucyate. vimuktasya vimukto 'smīti jñānadarśanaṃ bhavati kṣīṇā me jātir uṣitaṃ
+brahmacaryaṃ kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmīti. 2. etad eva ca sūtram uktvā no tu
+vimucyate.
+```
+
+**한국어 번역**
+
+[문] 무색계에서는 중반열반자를 송독하지 않는다는 사실을 어떻게 아는가?
+
+[답] “정려들에 따라 열 개씩 네 묶음”이라고 하였으니, 이하는 자세한 설명이다. 네 정려에 따라 경문의 뜻을 열 개씩 묶은 네 묶음이 있다. 제1정려에 열 개로 된 한 묶음이 있으며, 나아가 제4정려에도 열 개로 된 한 묶음이 있다. 이 묶음들을 마련한다.
+
+“무색정들에 따라 일곱 개씩 세 묶음”이라고 하였다. 공무변처·식무변처·무소유처에 따라 일곱 개로 된 묶음이 셋이니, 그 세 묶음이다. 중유가 없는 데다가, 태어나는 처소가 세 가지로 나뉘지 않아서 두 항목이 없기 때문이다. 이 세 묶음을 마련한다.
+
+비상비비상처에는 여섯 개로 된 묶음이 있다. 바로 그 세 항목이 없고 상류자도 없기 때문이다. 이 묶음도 마련하여 ‘품이 모아진다’고 하였으니, 하나로 엮인다는 뜻이다.
+
+[문] 어떻게 그러한가?
+
+[인용] “여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 욕망을 여의고 악한 불선법들을 여의며, 심이 있고 사가 있으며 여읨에서 생겨난 희락을 갖춘 제1정려를 구족하여 머문다. 그는 바로 그 행상들, 그 표지들, 그 상들에 작의하지는 않는다. 오히려 그곳에서 인식되는 것이 색에 속하든, 수에 속하든, 상에 속하든, 행에 속하든, 식에 속하든, 그는 그 법들을 병이라고 작의한다. 종기·화살·재난·무상·고·공·무아라고 작의한다.
+
+그는 그 법들을 병이라고 작의하고, 나아가 무아라고 작의한 뒤, 그 법들에 대하여 마음에 싫증을 일으키고 두려움을 일으키며 그 법들로 향하는 것을 막는다. 그 법들에 대하여 마음에 싫증을 일으키고 두려움을 일으키며 그 법들로 향하는 것을 막은 뒤, 마음을 감로계에 기울인다. ‘이것은 고요하다. 이것은 수승하다. 곧 모든 의(依)를 놓아버림, 갈애의 소멸, 이탐, 멸, 열반이다.’” 〔1〕
+
+바로 이 경을 말한 뒤에 다음과 같은 차이가 있다. “그가 이와 같이 알고 이와 같이 볼 때, 마음이 욕루에서 해탈하고, 유루와 무명루에서 해탈한다. 해탈한 이에게 ‘나는 해탈하였다’는 지견이 생겨난다. ‘나의 생은 다하였고, 범행은 이루어졌으며, 할 일은 마쳤다. 이 뒤에 더 이상 유가 없음을 안다.’” 〔2〕
+
+바로 이 경을 말한 뒤에 “그러나 해탈하지는 않는다”라고 한다.
+
+<a id="unit-iii-02-014"></a>
+
+### 02.3.10 제1정려의 열 경문과 제2정려 경문의 시작[^n-iii-02-014]
+
+**범어 원문**
+
+```original
+api tu tenaiva dharmacchandena tenaiva dharmasnehena tenaiva dharmapremnā tayaiva dharmābhiratyā
+antarāparinirvāyī bhavati. 3. na haivāntarāparinirvāyī bhavati. api tūpapadyaparinirvāyī bhavati. 4. na
+haivopapadyaparinirvāyī bhavati. api tv anabhisaṃskāraparinirvāyī bhavati. 5. na
+haivānabhisaṃskāraparinirvāyī bhavati. api tu sābhisaṃskāraparinirvāyī bhavati. 6. na haiva
+sābhisaṃskāraparinirvāyī bhavati. api tūrdhvaṃsrotā bhavati. 7. na haivordhvaṃsrotā bhavati. api tu
+tenaiva dharmacchandena pūrvavat yāvat tayaiva dharmabhiratyā mahābrahmaṇāṃ devānāṃ sabhāgatāyām
+upapadyate. 8. na haiva mahābrahmaṇāṃ devānāṃ sabhāgatāyām upapadyate. api tu tenaiva dharmacchandena
+pūrvavat yāvat tayaiva dharmābhiratyā brahmapurohitānāṃ devānāṃ sabhāgatāyām upapadyate. 9. na haiva
+brahmapurohitānāṃ devānāṃ sabhāgatāyām upapadyate. api tu tenaiva dharmacchandena pūrvavat yāvat tayaiva
+dharmābhiratyā brahmakāyikānāṃ devānāṃ sabhāgatāyām upapadyate. 10. iha bhikṣur yair ākārair yair liṃgair
+yair nimitair vitarkavicārāṇāṃ vyupaśamād adhyātmasaṃprasādāc cetasa ekotībhāvād avitarkam avicāraṃ
+samādhijaṃ prītisukhaṃ dvitīyaṃ dhyānam upasaṃpadya viharati. sa na haiva tān ākārān tāni liṃgāni tāni
+nimittāni manasikaroti. api tu tatropalabhate pūrvavad granthaḥ. yāvad virāgo nirodho nirvāṇaṃ. 1. etad
+eva sūtram uktvā tasyaivaṃ jānata evaṃ paśyataḥ kāmāsravāc cittaṃ vimucyate. bhavāsravād avidyāsravāt
+pūrvavat yāvat kṛtaṃ karaṇīyaṃ nāparam asmād bhavaṃ prajānāmīti. 2. etad eva sūtram uktvā no tu
+vimucyate. api tu tenaiva dharmacchandena pūrvavat. yāvat tayaiva dharmābhiratyā antarāparinirvāyī
+bhavati. 3. na haivāntarāparinirvāyī bhavati. api tūpapadyaparinirvāyī bhavati. 4.
+```
+
+**한국어 번역**
+
+[인용 계속] “오히려 바로 그 법에 대한 의욕, 바로 그 법에 대한 애착, 바로 그 법에 대한 사랑, 바로 그 법을 즐김에 의하여 중반열반자가 된다.” 〔3〕
+
+“그는 중반열반자가 되는 것은 아니다. 오히려 생반열반자가 된다.” 〔4〕
+
+“그는 생반열반자가 되는 것은 아니다. 오히려 무행반열반자가 된다.” 〔5〕
+
+“그는 무행반열반자가 되는 것은 아니다. 오히려 유행반열반자가 된다.” 〔6〕
+
+“그는 유행반열반자가 되는 것은 아니다. 오히려 상류자가 된다.” 〔7〕
+
+“그는 상류자가 되는 것은 아니다. 오히려 바로 그 법에 대한 의욕으로”부터는 앞과 같으며, 나아가 “바로 그 법을 즐김에 의하여 대범천 천신들의 동분에 태어난다”까지이다. 〔8〕
+
+“그는 대범천 천신들의 동분에 태어나는 것은 아니다. 오히려 바로 그 법에 대한 의욕으로”부터는 앞과 같으며, 나아가 “바로 그 법을 즐김에 의하여 범보천 천신들의 동분에 태어난다”까지이다. 〔9〕
+
+“그는 범보천 천신들의 동분에 태어나는 것은 아니다. 오히려 바로 그 법에 대한 의욕으로”부터는 앞과 같으며, 나아가 “바로 그 법을 즐김에 의하여 범중천 천신들의 동분에 태어난다”까지이다. 〔10〕
+
+“여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 심·사가 가라앉고, 안으로 청정해지며, 마음이 하나로 모여, 심도 없고 사도 없으며 정에서 생겨난 희락을 갖춘 제2정려를 구족하여 머문다. 그는 바로 그 행상들, 그 표지들, 그 상들에 작의하지는 않는다. 오히려 그곳에서 인식되는 …” 이하 문구는 앞과 같으며, “이탐, 멸, 열반이다”까지이다. 〔1〕
+
+바로 이 경을 말한 뒤에 “그가 이와 같이 알고 이와 같이 볼 때, 마음이 욕루에서 해탈한다. 유루와 무명루에서도 …”라고 한 것은 앞과 같으며, 나아가 “할 일은 마쳤다. 이 뒤에 더 이상 유가 없음을 안다”까지이다. 〔2〕
+
+바로 이 경을 말한 뒤에 “그러나 해탈하지는 않는다. 오히려 바로 그 법에 대한 의욕으로”부터는 앞과 같으며, 나아가 “바로 그 법을 즐김에 의하여 중반열반자가 된다”까지이다. 〔3〕
+
+“그는 중반열반자가 되는 것은 아니다. 오히려 생반열반자가 된다.” 〔4〕
+
+<a id="unit-iii-02-015"></a>
+
+### 02.3.11 제2·제3정려의 열 경문과 제4정려의 도입[^n-iii-02-015]
+
+**범어 원문**
+
+```original
+na haivopapadyaparinirvāyī bhavati api tv anabhisaṃskāraparinirvāyī bhavati. 5. na
+haivānabhisaṃskāraparinirvāyī bhavati. api tu sābhisaṃkāraparinirvāyī bhavati. 6. na haiva
+sābhisaṃskāraparinirvāyī bhavati. api tūrdhvaṃsrotā bhavati. 7. na haivordhvaṃsrotā bhavati. api tu
+tenaiva dharmacchandena pūrvavat yāvat tayaiva dharmābhiratyā ābhāsvarāṇāṃ devānāṃ sabhāgatāyām
+upapadyate. 8. na haivābhāsvarāṇāṃ devānāṃ sabhāgatāyām upapadyate. api tu tenaiva dharmacchandena yāvat
+tayaiva dharmābhiratyā apramāṇābhānāṃ devānāṃ sabhāgatāyām upapadyate. 9. na haivāpramāṇābhānāṃ devānāṃ
+sabhāgatāyāṃ upapadyate. api tu tenaiva dharmacchandena pūrvavad yāvat tayaiva dharmābhiratyā
+parīttābhānāṃ devānāṃ sabhāgatāyām upapadyate. 10. iha bhikṣur yair ākārair yair liṃgair yair nimittaiḥ
+prītivirāgād upekṣako viharati. smṛtaḥ saṃprajānan sukhaṃ ca kāyena pratisaṃvedayate. yat tad āryā
+ācakṣate upekṣakaḥ smṛtimāṃ sukhavihārī tṛtīyaṃ dhyānam upasaṃpadya viharati. sa na haiva tān ākārāṃs
+tāni liṃgāni tāni nimittāni manasikaroti pūrvavat sarvāṇi sūtrāṇi. kevalaṃ tu nikāyasabhāgatāyāṃ viśeṣaḥ.
+na haivordhvaṃsrotā bhavati. api tu tenaiva dharmacchandena pūrvavad yāvad chubhakṛtsnānāṃ devānāṃ
+sabhāgatāyām upapadyate. 8. na haiva śubhakṛtsnānāṃ devānāṃ sabhāgatāyām upapadyate. api tenaiva pūrvavat
+apramāṇaśubhānāṃ devānāṃ sabhāgatāyām upapadyate. 9. na haivāpramāṇaśubhānāṃ devānāṃ sabhāgatāyām
+upayadyate. api tu tenaiva pūrvavat parīttaśubhānāṃ devānāṃ sabhāgatāyām upapadyate. 10. iha bhikṣur yair
+ākārair yair liṃgair yair nimittaiḥ sukhasya ca prahāṇād duḥkhasya ca prahāṇāt pūrvam eva
+saumanasyadaurmanasyayor astaṃgamāt. aduḥkhāsukham upekṣāsmṛtipariśuddhaṃ caturthaṃ dhyānam upasaṃpadya
+viharati.
+```
+
+**한국어 번역**
+
+그는 생반열반자가 되는 것이 아니라 무행반열반자가 된다. (5)
+
+그는 무행반열반자가 되는 것이 아니라 유행반열반자가 된다. (6)
+
+그는 유행반열반자가 되는 것이 아니라 상류자가 된다. (7)
+
+그는 상류자가 되는 것이 아니라, 바로 그 법에 대한 의욕으로 — 이하는 앞에서와 같다 — 나아가 바로 그 법을 즐기는 마음으로 극광정천의 동분에 태어난다. (8)
+
+그는 극광정천의 동분에 태어나는 것이 아니라, 바로 그 법에 대한 의욕으로, 나아가 바로 그 법을 즐기는 마음으로 무량광천의 동분에 태어난다. (9)
+
+그는 무량광천의 동분에 태어나는 것이 아니라, 바로 그 법에 대한 의욕으로 — 이하는 앞에서와 같다 — 나아가 바로 그 법을 즐기는 마음으로 소광천의 동분에 태어난다. (10)
+
+여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상(相)들에 의하여 희를 떠나 사에 머물며, 염과 정지를 갖추고 몸으로 낙을 경험하며, 성자들이 ‘사를 갖추고 염을 지니며 낙에 머문다’고 말하는 제3정려를 성취하여 머문다. 그는 바로 그 행상들, 그 표지들, 그 상들을 작의하지 않는다. 모든 경문은 앞에서와 같다. 다만 중동분에 차이가 있다.
+
+그는 상류자가 되는 것이 아니라, 바로 그 법에 대한 의욕으로 — 이하는 앞에서와 같다 — 나아가 변정천의 동분에 태어난다. (8)
+
+그는 변정천의 동분에 태어나는 것이 아니라, 바로 그 [법에 대한 의욕으로] — 이하는 앞에서와 같다 — 무량정천의 동분에 태어난다. (9)
+
+그는 무량정천의 동분에 태어나는 것이 아니라, 바로 그 [법에 대한 의욕으로] — 이하는 앞에서와 같다 — 소정천의 동분에 태어난다. (10)
+
+여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 낙을 끊고 고를 끊으며, 앞서 이미 희와 우가 사라졌으므로, 고도 낙도 없고 사와 염이 청정한 제4정려를 성취하여 머문다.
+
+<a id="unit-iii-02-016"></a>
+
+### 02.3.12 제4정려의 천중과 공무변처·식무변처의 일곱 경문[^n-iii-02-016]
+
+**범어 원문**
+
+```original
+sa na haiva tān ākārāṃs tāni liṃgāni vistareṇa sarvāṇi sūtrāṇi pūrvavad vaktavyāni. devanikāyopapattayas
+tu viśeṣyante. yāvat tayaiva dharmābhiratyā bṛhatphalānāṃ devānāṃ sabhāgatāyām upapadyate. na haiva
+pūrvavat puṇyaprasavānāṃ devānāṃ sabhāgatāyām upapadyate. na haiva pūrvavad anabhrakāṇāṃ devānāṃ
+sabhāgatāyām upapadyate. 10. iha bhikṣur yair ākārair yair liṃgair yair nimittaiḥ sarvaśo rūpasaṃjñānāṃ
+samatikramāt pratighasaṃjñānāṃ astaṃgamāt nānātvasaṃjñānām amanasikārāt anantam ākāśam ity
+ākāśānantyāyatanam upasaṃpadya viharati. sa na haiva tān ākārān iti pūrvavat. kevalaṃ tu rūpagatam iti na
+paṭhitavyaṃ. tatra rūpābhāvāt. yāvan nirodho nirvāṇam iti. 1. etad eva sūtram uktvāyaṃ viśeṣaḥ. tasyaivaṃ
+jānata iti pūrvavat yāvan nāparam asmād bhavaṃ prajānāmīti. 2. etad evoktvā no vimucyate. api tu tenaiva
+dharmacchandena yāvat tayaiva dharmābhiratyā upapadyaparinirvāyī bhavati. 3. na haivopapadyaparinirvāyī
+bhavati. api tu tenaiva yāvad anabhisaṃskāraparinirvāyī bhavati. 4. na haivānabhisaṃskāraparinirvāyī
+bhavatīti sarvam uktvā yāvad ūrdhvaṃsrotā na bhavati. api tu tenaiva pūrvavat. yāvat tayaiva
+dharmābhiratyā ākāśānaṃtyāyatanopagānāṃ devānāṃ sabhāgatāyām upapadyate. 7. iha bhikṣur yair ākārair yair
+liṃgair yair nimittaiḥ sarvaśa ākāśānaṃtyāyatanaṃ samatikramyānaṃtaṃ vijñānam iti vijñānānaṃtyāyatanam
+upasaṃpadya viharati. sa na haiva tān ākārān ity ākāśānaṃtyāyatanavat sapta sūtrāṇi vaktavyāni. kevalaṃ
+tu vijñānānaṃtyāyatanopagānāṃ devānāṃ sabhāgatāyām upapadyata iti viśeṣaḥ. 7. punar aparam iha bhikṣur
+yair ākārair yair liṃgair yair nimittaiḥ sarvaśo vijñānānaṃtyāyatanaṃ samatikramya nāsti kiṃcid ity
+ākiṃcanyāyatanam upasaṃpadya viharati.
+```
+
+**한국어 번역**
+
+‘그는 바로 그 행상들, 그 표지들을 [작의]하지 않고…’ 이하의 모든 경문은 앞에서와 같이 자세히 설해야 한다. 다만 태어나는 천의 부류들이 다르다. 나아가 ‘바로 그 법을 즐기는 마음으로 광과천의 동분에 태어난다’고 한다. ‘그는 [광과천의 동분에 태어나는 것이] 아니라…’ 이하는 앞에서와 같으며, ‘복생천의 동분에 태어난다’고 한다. ‘그는 [복생천의 동분에 태어나는 것이] 아니라…’ 이하는 앞에서와 같으며, ‘무운천의 동분에 태어난다’고 한다. (10)
+
+여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 모든 색상(色想)을 초월하고, 유대상(有對想)이 사라지고, 종종상(種種想)을 작의하지 않음으로써, ‘허공은 무한하다’고 공무변처를 성취하여 머문다. ‘그는 바로 그 행상들을 [작의]하지 않고…’ 이하는 앞에서와 같다. 다만 ‘색에 속하는 것’이라는 문구는 읽지 않아야 한다. 그곳에는 색이 없기 때문이다. 나아가 ‘멸, 열반이다’라고 한다. (1)
+
+바로 이 경문을 설한 뒤 다음의 차이를 둔다. ‘그가 이와 같이 알 때…’ 이하는 앞에서와 같으며, 나아가 ‘나는 이 이후의 다른 유를 알지 않는다’고 한다. (2)
+
+바로 이 내용을 설한 뒤 ‘해탈하지는 않지만, 바로 그 법에 대한 의욕으로, 나아가 바로 그 법을 즐기는 마음으로 생반열반자가 된다’고 한다. (3)
+
+그는 생반열반자가 되는 것이 아니라, 바로 그 [법에 대한 의욕으로], 나아가 무행반열반자가 된다. (4)
+
+‘그는 무행반열반자가 되지는 않는다’에서부터 모든 내용을 설하여, 나아가 ‘상류자가 되는 것이 아니라, 바로 그 [법에 대한 의욕으로]’라고 한다. 이하는 앞에서와 같으며, 나아가 ‘바로 그 법을 즐기는 마음으로 공무변처에 태어난 천들의 동분에 태어난다’고 한다. (7)
+
+여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 공무변처를 완전히 초월하여, ‘식은 무한하다’고 식무변처를 성취하여 머문다. ‘그는 바로 그 행상들을 [작의]하지 않고…’ 이하 일곱 경문을 공무변처에서와 같이 설해야 한다. 다만 ‘식무변처에 태어난 천들의 동분에 태어난다’는 차이가 있다. (7)
+
+또한 여기에서 비구는 어떤 행상들, 어떤 표지들, 어떤 상들에 의하여 식무변처를 완전히 초월하여, ‘아무것도 없다’고 무소유처를 성취하여 머문다.
+
+<a id="unit-iii-02-017"></a>
+
+### 02.3.13 경문 수의 총괄과 도사마라의 현신 타락에 대한 해석[^n-iii-02-017]
+
+**범어 원문**
+
+```original
+sa na haiva tān ākārān iti pūrvavat sapta sūtrāṇi. 7. punar aparam iha bhikṣur yair iti yāvat sarvaśaḥ
+ākiṃcanyāyatanaṃ samatikramya naivasaṃjñānāsaṃjñāyatanam upasaṃpadya viharati. pūrvavat sarvāṇi sūtrāṇi
+vaktavyāny ūrdhvaṃsrotasaṃ tv ekam apanīya. 6. tad evaṃ caturbhir dhyānair
+amṛtadhātucittopasaṃhāracittavimuktyantaropapadyānabhisaṃskārasābhisaṃskāraparinirvāṇordhvagamanatryupapattisthānopapattisvabhāvāś
+catasraḥ sūtrārthadaśikā uktāḥ. tribhis tv ādyair ārūpyair
+amṛtadhātucittopasaṃhāracittavimuktyupapadyānabhisaṃskārasābhisaṃskāraparinirvāṇordhvagamanopapattisthānopapattisvabhāvās
+tisraḥ sūtrārthasaptikāḥ. naivasaṃjñānāsaṃjñāyatanenordhvagamanaṃ parihāya ṣaṭkikā coktā. ato yo 'sāv
+antarāparinirvāyī. nāsāv āyuṣpramāṇāntarāparinirvāyīti yujyate vaktum. ārūpyeṣv api hy
+antarāmaraṇasaṃbhavaḥ. kuruvarjyo 'ntarāmṛtyur iti vacanāt. tasmāt āgamato 'pi siddho 'ntarābhavo na
+kevalaṃ yuktita ity apiśabdaḥ . dūṣīmāra iti. krakucchandasya tathāgatasya viduraṃ nāma śrāvakaṃ dūṣī
+nāma māras tadānīṃ śirasi muṣṭinābhighnan tenāṃgīkṛtaḥ. tatkṣaṇa eva ca svaśarīreṇaivāvīcau mahānarake
+prapatita iti. svaśarīreṇaiveti vacanān nāsty antarābhava ity abhiprāyaḥ. sa hi jīvann eva nārakībhir
+jvālābhir iti. jīvann evāsau māro narakotthitābhir agnijvālābhir āliṃgitatvāt
+svaśarīrāvasthāduḥkhotpatteḥ. svaśarīreṇaiva prapatita ity uktaḥ. na tu kālam akṛtvāntarābhavāvasthānaṃ.
+narakopapattibhavṝāvasthāṃ ca na gatavān ity abhiprāyaḥ. atyudīrṇaparipūrṇānīti. kṣetrāśayaviśeṣayogād
+atyudīrṇāni. upacitatvāt paripūrṇāni. samanaṃtaraṃ narakeṣūpapadyata iti. samanantaravacanān nāsty
+antarābhava ity abhiprāyaḥ. anyāṃ gatim agatveti. upapattyantarapratiṣedhaparam etad vākyaṃ.
+```
+
+**한국어 번역**
+
+‘그는 바로 그 행상들을 [작의]하지 않고…’ 이하 일곱 경문은 앞에서와 같다. (7)
+
+또한 ‘여기에서 비구는 어떤 [행상들에 의하여]…’라고 한 뒤, 나아가 ‘무소유처를 완전히 초월하여 비상비비상처를 성취하여 머문다’고 한다. 모든 경문을 앞에서와 같이 설해야 하지만 상류자에 관한 하나는 제외한다. (6)
+
+이와 같이 네 정려에 따라, 마음을 감로계로 향하게 함·심해탈·중반열반·생반열반·무행반열반·유행반열반·위로 올라감·세 곳의 태어날 장소에 태어남을 내용으로 하는, 경의 뜻을 열 가지씩 묶은 네 묶음을 설했다. 처음 세 무색정에 따라서는 마음을 감로계로 향하게 함·심해탈·생반열반·무행반열반·유행반열반·위로 올라감·그 태어날 장소에 태어남을 내용으로 하는, 경의 뜻을 일곱 가지씩 묶은 세 묶음을 설했다. 비상비비상처에 따라서는 위로 올라감을 제외한 여섯 가지의 묶음을 설했다.
+
+그러므로 그 중반열반자를 수명의 중간에 반열반하는 이라고 말하는 것은 타당하지 않다. 무색계에서도 중간에 죽는 일이 가능하기 때문이다. ‘북구로주를 제외하고는 중간의 죽음이 있다’고 설했기 때문이다. 그러므로 중유는 성교(聖敎)에 의해서도 성립하며, 오직 이치에 의해서만 성립하는 것은 아니다. 이것이 ‘또한’이라는 말의 뜻이다.
+
+‘도사마라’라고 하였다. 크라쿠찬다 여래에게 위두라라는 성문이 있었다. 두시라는 마라는 그때 그 성문의 머리를 주먹으로 때리다가 그에게 인지되었다. 그리고 그 찰나에 바로 자기 몸으로 무간대지옥에 떨어졌다. ‘바로 자기 몸으로’라고 말했으므로 중유는 없다는 것이 [반론의] 취지이다.
+
+‘그는 살아 있는 바로 그때 지옥의 불길에…’라고 하였다. 그 마라는 살아 있는 바로 그때 지옥에서 솟아오른 불길에 휩싸여, 자기 몸으로 있는 상태에서 괴로움이 생겼기 때문에 ‘바로 자기 몸으로 떨어졌다’고 설한 것이다. 그렇다고 그가 죽음을 거치지 않았으며 중유의 상태와 지옥 생유의 상태에도 이르지 않았다는 뜻은 아니다.
+
+‘극도로 강성하고 완전한’이라고 하였다. 전(田)과 의요(意樂)가 특별하기 때문에 극도로 강성하며, 증장되었기 때문에 완전하다. ‘바로 뒤이어 지옥에 태어난다’고 하였다. ‘바로 뒤이어’라는 말에 따라 중유는 없다는 것이 [반론의] 취지이다. ‘다른 취로 가지 않고’라고 하였다. 이 문장은 다른 곳에 태어나는 일을 부정하는 데 뜻이 있다.
+
+<a id="unit-iii-02-018"></a>
+
+### 02.3.14 무간업·노인에 관한 경문과 증거의 유일한 해석[^n-iii-02-018]
+
+**범어 원문**
+
+```original
+nāntarābhavapratiṣedhaparam ity abhiprāyaḥ. paṃcaiveti. yadi yathārutaṃ kalpyate. paṃcabhir
+evānantarryaiḥ kṛtaiḥ na tv ekena dvābhyāṃ vā narakagamanaṃ bhavatīty etat prāpnoti. paṃceti rutāt
+kriyānantaraṃ cānantaryakriyānantaraṃ ca narakeṣūpapanna iti prāpnoti. yāni kṛtvopacitya samanantaraṃ
+narakeṣūpapadyata iti rutān na kālāntaraṃ jīvitvā. ko vāntarābhavasyopapadyamānatvaṃ necchatīti.
+viprakṛtāvasthāvacanāt. upapattyabhimukho hy upapadyamāna ity abhiprāyaḥ. na tu brūma upapanno bhavatīti.
+na tūpapadyata ity etat padam upapannārtham iti brūmaḥ. tasmād adoṣa eṣsḥ. upanītavayā iti vistaraḥ.
+mṛtyusamīpam upanītaṃ vayo yena. so 'yam upanītavayāḥ. dvijety āmantraṇaṃ. kaścij jīrṇo brāhmaṇa
+āmantritaḥ. vāso 'pi hi nāsti te 'ntareti. idam atra jñāpakam. antarābhavābhāva ity abhiprāyaḥ. pātheyaṃ
+pathyaudanaṃ ca na vidyate tava pāralaukikaḥ kuśalasaṃbhāras tava nāstīty abhiprāyaḥ. manuṣyeṣv
+antarāvāso nāstīti. maraṇagatasya te sato manuṣyeṣv antarāvāso nāsti. yatheha kasyacit pratiṣṭhamānasyety
+abhiprāyaḥ. gamanaviṣṭhānād iti. gamanavirāmāt. ayam atrābhiprāyo yathā tvayā varṇyate. asty antarābhava
+iti. nāyam abhiprāyo yathā mayā varṇyate. nāsty antarābhava iti. kuta etat. kuto hetor etad bhavati.
+tulya eṣa bhavato 'py anuyogaḥ. samāna eṣa bhavato 'pi praśna ity arthaḥ. yathoktasūtravirodhād iti.
+dūṣīmārasūtrādyavirodhāt. na bhavaty etat sūtram antarābhavasyābhāve jñāpakaṃ. jñapakaṃ hi nāmāgatikā
+gatir iti. yasyā gater anyā gatir nāsti. asāv agatikā gatiḥ. etad uktaṃ bhavati. yadi yaj jñāpakaṃ
+sūtraṃ. gāthā vā. yesyārthasya dyotanārtham ucyate. yadi tam evārthaṃ dyotayati. nānyad apy arthāntaraṃ
+tadviruddhaṃ. taj jñāpakam ananyagatikam iti.
+```
+
+**한국어 번역**
+
+중유를 부정하는 데 뜻이 있는 것은 아니라는 취지이다.
+
+‘다섯 가지를 모두’라고 하였다. 문구 그대로 해석한다면, 다섯 무간업을 모두 지어야 지옥으로 가며, 한 가지나 두 가지만 지어서는 가지 않는다는 귀결이 따른다. ‘다섯’이라고 말했기 때문이다. 또한 행위를 한 직후, 곧 무간업을 지은 바로 직후에 지옥에 태어나 있어야 한다는 귀결이 따른다. ‘그것들을 짓고 증장시키고서 바로 뒤이어 지옥에 태어난다’고 말했으므로, 얼마 동안 더 살아 있다가 [태어나는 것이] 아니게 된다.
+
+‘또 누가 중유가 태어나는 중이라는 것을 인정하지 않겠는가?’라고 하였다. 진행 중인 상태를 말하기 때문이다. 태어남을 향하고 있는 이를 ‘태어나는 중’이라고 한다는 취지이다. ‘그러나 이미 태어났다고 말하는 것은 아니다’라고 하였다. 곧 ‘태어난다’는 이 말이 ‘이미 태어나 있다’는 뜻이라고 말하는 것은 아니다. 그러므로 이러한 허물은 없다.
+
+‘나이가 이른 이’ 이하를 [설한다]. 나이가 죽음 가까이에 이른 이를 upanītavayas라고 한다. ‘재생족이여’는 부르는 말이다. 어떤 늙은 바라문을 부른 것이다. ‘그대에게는 중간에 머물 곳도 없다’고 하였다. 이것이 여기에서 [중유의 부재를 주장하는] 증거이다. 중유가 없다는 뜻이라는 것이 [반론의] 취지이다.
+
+‘길의 양식, 곧 여행용 밥도 그대에게 없다’고 하였다. 그대에게는 저세상을 위한 선의 자량이 없다는 뜻이다. ‘사람들 가운데 중간에 머묾이 없다’고 하였다. 그대가 죽음에 이른 상태에서는 사람들 가운데 중간에 머묾이 없다는 뜻이다. 이 세상에서 어디론가 떠나는 어떤 사람에게 [도중에 머물 곳이 있는 것]과 같지는 않다는 취지이다. ‘감이 멈추지 않기 때문이다’라고 하였다. 감이 중단되지 않기 때문이다.
+
+[문] 여기의 취지는 그대가 설명하듯이 ‘중유가 있다’는 것이며, 내가 설명하듯이 ‘중유가 없다’는 것이 아니라는 판단은 무엇에 근거하는가? 어떠한 이유로 이와 같이 되는가?
+
+[답] ‘그대에게도 똑같은 추궁이 적용된다’고 하였다. 그대에게도 같은 물음이 제기된다는 뜻이다.
+
+‘앞서 설한 경과 모순되지 않기 때문이다’라고 하였다. 도사마라에 관한 경 등과 모순되지 않기 때문이다. 이 경은 중유의 부재를 입증하는 증거가 되지 않는다.
+
+‘증거란 다른 해석의 길이 없는 해석이기 때문이다’라고 하였다. 어떤 해석에 다른 해석의 길이 없다면 그것이 ‘다른 해석의 길이 없는 해석’이다. 이 말의 뜻은 다음과 같다. 증거가 되는 어떤 경이나 게송이 어떤 뜻을 드러내기 위해 제시될 때, 그것이 바로 그 뜻만을 드러내며 그와 반대되는 다른 뜻까지 드러내지는 않는다면, 그 증거에는 다른 해석의 여지가 없다는 것이다.
+
+---
+
+<a id="section-02-4"></a>
+
+## 02.4 중유의 형상이 미래 본유를 따르는 이유와 입태의 상서로운 꿈 — III.13
+
+<a id="unit-iii-02-019"></a>
+
+### 02.4.1 중유의 형상이 미래 본유를 따르는 이유와 입태의 상서로운 꿈[^n-iii-02-019]
+
+**범어 원문**
+
+```original
+(III.13) aiṣyatpūrvakālabhavākṛtir iti. ā eṣyad aiṣyat. aiṣyataḥ pūrvakālabhavasyevākṛtir asyeti.
+aiṣyatpūrvakālabhavākṛtiḥ. kasmāt. ekākṣepāt. yasmād aiṣyantī gatis tatprāpakaś cāntarābhavas
+tenaivaikena karmaṇākṣipyate. śunīprabhṛtīnām iti. śunīsūkarīprabhṛtīnāṃ. paṃcagatika iti.
+paṃcagatigāmīty arthaḥ. yadi garbhastho 'pi mriyeta tasya nārako 'ntarābhavo mātuḥ kukṣiṃ nirdahet.
+nārako hi pradīpo bhavati. tadrūpaś cāntarābhava iti. pūrvakālabhave 'pīti vistaraḥ.
+nārakapūrvakālabhavāvasthā api nārakā na nityaṃ prajvalitā bhavanty utsadeṣu kukūlādiṣu bhramaṃtaḥ. kim
+aṃgāntarābhavikāḥ. astu vā prajvalita iti. nārako 'ntarābhavaḥ. kukṣāv asaṃśleṣād iti. antarābhavānām
+acchatvād ātmabhāvasyānyonyaṃ asaṃśleṣān na dāhaḥ. karmapratibandhāc ca. tatkarmapratibandhān na dāha iti
+kṛtvā. ata eva śunīprabhṛtīnāṃ kukṣer adāhaḥ. koṭīśataṃ cāturdvīpakānām avabhāsitam iti. yataḥ pūrṇayūna
+iva bodhisattvasyāntarābhavaḥ salakṣaṇānuvyaṃjanaś cāto 'ṃtarābhavasthena tena mātuḥ kukṣiṃ praveṣtum
+icchatā trisāhasramahāsāhasro lokadhātuḥ svakṣetram iti kṛtvāvabhāsitaḥ. pāṃṇḍaraṃ gajapoṭam iti. yady
+aiṣyatpūrvakālabhavākṛtir antarābhavaḥ. kasmād bodhisattvasya mātā gajapotam evaṃrūpam adrākṣīt.
+nimittamātraṃ tat. tasya bodhisattvasya tiryagyoneś ciravyāvartitatvāt. yataḥ prabhṛti lakṣaṇavipākāni
+karmāṇy ārabhate kartuṃ kalpaśate śeṣe tataḥ prabhṛti tasya sarvā durgatayo vyāvṛttāḥ. tadyathā kṛkī rājā
+daśa svapnān adrākṣīt. bhaviṣyato 'rthasya nimittamātram iti. daśa svapnā vinaye paṭhyante. kṛkiṇā kila
+rājñā daśa svapnā dṛṣtāḥ. hastī vātāyanena nirgatya pucche saktah. kūpas tṛṣitasya pṛṣṭato '; nudhāvati.
+saktuprasthena muktāprastho labhyate. candanaṃ kāṣṭhārgheṇa vikrīyate.
+```
+
+**한국어 번역**
+
+‘앞으로 올 본유의 형상을 지닌다’고 하였다. ā와 eṣyat을 합하여 aiṣyat이 된다. 앞으로 올 본유와 같은 형상을 지니므로 aiṣyatpūrvakālabhavākṛti라고 한다. 왜 그러한가? 하나의 업에 의해 이끌어지기 때문이다. 앞으로 갈 취와 그 취에 이르게 하는 중유가 바로 그 동일한 하나의 업에 의해 이끌어지기 때문이다.
+
+‘암캐 등의’라고 하였다. 암캐·암퇘지 등을 뜻한다. ‘다섯 취의 중유’라고 하였다. 다섯 취로 가는 중유라는 뜻이다. 만일 태중에 있는 유정도 죽는다면, 그 유정의 지옥 중유가 어미의 배를 태워 버릴 것이다. 지옥유정은 불타오르며 중유도 그러한 형상을 지니기 때문이다.
+
+‘본유에서도’ 이하를 [설한다]. 본유의 상태에 있는 지옥유정조차 당외(煻煨) 등의 증지옥을 돌아다닐 때 늘 불타오르는 것은 아니다. 하물며 중유의 유정이겠는가? ‘또는 불타오른다고 하더라도’라고 하였다. 지옥의 중유를 말한다.
+
+‘배 안에서 서로 접촉하지 않기 때문이다’라고 하였다. 중유들은 그 몸이 극히 미세하여 서로 접촉하지 않으므로 태우지 않는다. 또한 업이 막기 때문이다. 그 업이 막고 있으므로 태우지 않는다는 뜻이다. 바로 이러한 까닭에 암캐 등의 배를 태우지 않는다.
+
+‘백구지의 사대주 세계를 비추었다’고 하였다. 보살의 중유는 성년이 된 젊은이와 같으며 상과 수형호를 갖추었다. 그러므로 중유에 머무는 그 보살이 어머니의 배에 들어가고자 할 때, 삼천대천세계를 자신의 국토로 삼기 때문에 그곳을 비춘 것이다.
+
+‘흰 새끼 코끼리’라고 하였다. 중유가 앞으로 올 본유의 형상을 지닌다면, 왜 보살의 어머니는 이와 같은 새끼 코끼리를 보았는가? 그것은 단지 징조일 뿐이다. 그 보살은 방생으로 태어남을 오래전에 벗어났기 때문이다. [성불까지] 백 겁이 남았을 때, 상을 이숙과로 낳는 업들을 짓기 시작한 그때부터 모든 악취를 벗어났기 때문이다.
+
+‘흘리기왕이 열 가지 꿈을 꾸었던 것과 같다’고 하였다. 장차 일어날 일의 징조일 뿐이라는 뜻이다. 열 가지 꿈은 율장에서 독송된다. 전해지는 바에 따르면 흘리기왕이 열 가지 꿈을 꾸었다.
+
+코끼리가 창문으로 빠져나갔으나 꼬리가 걸려 있었다. 우물이 목마른 사람의 뒤를 쫓아 달렸다. 미숫가루 한 프라스타로 진주 한 프라스타를 얻었다. 전단향이 장작 값으로 팔렸다.
+
+<a id="unit-iii-02-020"></a>
+
+### 02.4.2 흘리기왕의 나머지 꿈과 가섭여래의 해몽[^n-iii-02-020]
+
+**범어 원문**
+
+```original
+ārāmāḥ puṣpaphalasaṃpannāḥ sarvaṃ ca puṣpaphalam adattādāyibhir hriyate. kalabhair gandhahastinas
+trāsyante. aśucimrakṣito markaṭaḥ parān upaliṃpati. markaṭābhiṣeko vartate. paṭako 'ṣṭādaśabhir janair
+ākṛṣyate. mahājanakāya ekatra kalahabhaṇḍanavigrahavivādenānyonyavighātam āpanna iti. tena ca te
+bhagavate kāśyapāya tathāgatāya niveditāḥ. bhagavatā ca vyākṛtāḥ. bhaviṣyaty anāgate 'dhvani sākyamunir
+nāma tathāgataḥ. tasya śrāvakā vistīrṇasvajanabaṃdhuvargaṃ prahāya pravrajitāḥ vihāreṣu gṛhasaṃjñām
+utpādya saṃgaṃ kariṣyanti hastino vātāyananirgamanapucchalagnavat. kūpasvapnena tacchrāvakā eva
+brāhmaṇagṛhapatīnām abhyupetya dharmaṃ deśayiṣyaṃti. teṣām śrotukāmatā na saṃsthāsyata ity etad
+darśayati. saktumuktāprasthasvapnena tacchrāvakā eva saktubhikṣāyā apy arthāyendriyabalabodhyaṃgādīni
+prakāśayiṣyaṃti. cendanasvapnena tacchrāvakā evābhāvitakāyaśīlaprajñāḥ tīrthyamatāni gṛhītvā
+buddhavacanena samānīkariṣyantīty etad darśayati. ārāmasvapnena tacchrāvakā evāvāsam āśrayaṃ kṛtvā yat
+tad bhaviṣyati saṃghasya puṣpaṃ vā phalaṃ vādhikaṃ vā tad vikrīya vikrīya jīvikāṃ kalpayiṣyanti. tena ca
+gṛhiṇaḥ pratisaṃstariṣyantīty etad darśayati. kalabhasvapnena tacchrāvakā eva duḥśīlaḥ pāpadharmāṇo
+bhaviṣyanti. ye te bhikṣavaḥ sthavirāḥ śīlavaṃtaḥ kalyāṇadharmāṇaḥ. tān āvāsebhyaḥ pravāsayiṣyaṃtīty etad
+darśayati. aśucimraksitamarkaṭasvapnena tacchrāvakā eva duḥśīlāḥ pāpadharmāṇaḥ santo ye te bhikṣavaḥ
+kalyāṇāḥ. tān asadbhir doṣaiś codayiṣyantīty etad darśayati. markaṭābhiṣekasvapnena tacchrāvakā eva
+sāmantikābhiṣekaṃ vīhāreṣu kariṣyanti. loke 'pi ca paṇḍakā adhirājyaṃ kārayiṣyantīty etad darśayati.
+paṭasvapnena tacchāsanam evāṣṭādaśadhābhedaṃ gamiṣyati.
+```
+
+**한국어 번역**
+
+동산들이 꽃과 열매로 가득했지만, 주지 않은 것을 취하는 자들이 꽃과 열매를 모두 가져갔다. 어린 코끼리들이 향상(香象)을 겁주었다. 오물을 몸에 바른 원숭이가 다른 이들에게도 오물을 묻혔다. 원숭이에게 관정이 행해졌다. 열여덟 사람이 한 장의 천을 잡아당겼다. 많은 사람이 한곳에서 다툼·싸움·충돌·논쟁으로 서로 해치는 상태에 이르렀다.
+
+왕은 이 꿈들을 세존 가섭여래께 아뢰었다. 세존께서는 다음과 같이 풀이하셨다.
+
+‘미래에 석가모니라는 여래가 출현할 것이다. 그 성문들은 수많은 가족과 친족의 무리를 버리고 출가했으나, 정사를 집이라고 생각하여 집착하게 될 것이다. 코끼리가 창문으로 빠져나오고도 꼬리가 걸린 것과 같다.
+
+우물의 꿈은 그 성문들이 스스로 바라문들과 장자들에게 찾아가 법을 설하겠지만, 그들에게는 듣고자 하는 마음이 생기지 않으리라는 사실을 보여 준다.
+
+미숫가루와 진주 한 프라스타의 꿈은 그 성문들이 미숫가루의 시주를 얻기 위해서조차 근·력·각지 등을 드러내어 설하리라는 사실을 보여 준다.
+
+전단향의 꿈은 그 성문들이 몸·계·혜를 닦지 않은 채 외도의 학설을 받아들여 불설과 동일시하리라는 사실을 보여 준다.
+
+동산의 꿈은 그 성문들이 거처에 의지하여 승가에 속한 꽃이나 열매나 그 밖의 여분의 물품을 거듭 팔아 생계를 꾸리고, 그것으로 재가자들을 대접하리라는 사실을 보여 준다.
+
+어린 코끼리의 꿈은 그 성문들이 계행이 그릇되고 악한 법을 지닌 이들이 되어, 계를 지키고 선한 법을 지닌 상좌 비구들을 거처에서 쫓아내리라는 사실을 보여 준다.
+
+오물을 몸에 바른 원숭이의 꿈은 그 성문들이 계행이 그릇되고 악한 법을 지닌 이들이 되어, 선한 비구들을 사실이 아닌 허물로 힐난하리라는 사실을 보여 준다.
+
+원숭이의 관정이라는 꿈은 그 성문들이 정사에서 [승가의] 우두머리를 세우는 관정(sāmantikābhiṣeka)을 행하고, 세간에서도 황문들이 왕권을 행사하리라는 사실을 보여 준다.
+
+천의 꿈은 그 여래의 가르침이 열여덟 갈래로 나뉘리라는 사실을 [보여 준다].
+
+<a id="unit-iii-02-021"></a>
+
+### 02.4.3 해탈의 천과 열 꿈의 총괄·생유와 본유의 정의[^n-iii-02-021]
+
+**범어 원문**
+
+```original
+na ca vimuktipaṭaḥ khaṇḍayiṣyata ity etad darśayati. kalahasvapnena tacchrāvakā eva nikāyaparigrahāt
+parasparaṃ vivādam āpatsyanta ity etad darśayatīti. saṃgrahaślokaḥ. karikūpasaktucandanakalabhārāmās
+tathā kaper abhiṣekaḥ aśucikapiḥ paṭakalahāv iti daśa dṛṣṭā nṛpeṇa kṛkiṇā svapnāḥ. apatrāpyotsadavāt
+apatrāpyotkaṭatvāt. upapattibhavaḥ pratisandhikṣaṇa eva. tasmāt pareṇa pratisaṃdhikṣaṇād anyo bhavaḥ
+pūrvakālabhavaḥ. rūpiṣu cet sattveṣūpapadyata iti. ārūpyadhātāv antarābhavābhāvād idaṃ viśeṣavacanaṃ.
+```
+
+**한국어 번역**
+
+‘그러나 해탈의 천은 찢어지지 않으리라는 사실을 보여 준다. 다툼의 꿈은 그 성문들이 부파를 고수하기 때문에 서로 논쟁하게 되리라는 사실을 보여 준다.’
+
+이를 간추린 게송은 다음과 같다.
+
+‘코끼리·우물·미숫가루·전단향·어린 코끼리·동산,  
+그리고 원숭이의 관정,  
+오물 묻은 원숭이·천·다툼,  
+이것이 흘리기왕이 꾼 열 가지 꿈이다.’
+
+‘괴가 왕성하기 때문이다’라고 하였다. 괴(愧)가 매우 강하기 때문이다.
+
+생유는 바로 결생찰나이다. 그 뒤, 결생찰나와 다른 유가 본유이다. ‘색을 지닌 유정들 가운데 태어난다면’이라고 하였다. 무색계에는 중유가 없으므로 이와 같이 한정하여 말한 것이다.
+
+---
+
+<a id="section-02-5"></a>
+
+## 02.5 중유를 보는 천안·취에 따른 시야와 건달박의 어원 — III.14, 15
+
+<a id="unit-iii-02-022"></a>
+
+### 02.5.1 중유를 보는 천안·취에 따른 시야와 건달박의 어원[^n-iii-02-022]
+
+**범어 원문**
+
+```original
+(III.14, 15) samānajātīyair iti. nārako 'ntarābhavo nārakair evāntarābhavair dṛśyate. evaṃ yāvad
+devāntarābhavo devāntarābhavair eveti. suviśuddham iti. ekādaśadivyacakṣurapakṣālavarjitaṃ. te punar
+apakṣālā vicikitsā amanasikāraḥ kāyadauṣṭhulyaṃ styānamiddhaṃ auddhatyaṃ abhyārabhyavīryam audbilyaṃ
+chaṃbhitatvaṃ nānātvasaṃjñā abhijalpaḥ. abhidhyāyitatvaṃ jñeyeṣu yathāsūtraṃ. abhijñāmayam iti.
+abhijñāsvabhāvabhāvanāmayam ity arthaḥ. upapattipratilaṃbhikam api devādīnāṃ divyam iṣyate. na tu
+suviśuddhaṃ. devāntarābhavika iti vistaraḥ. apara āhuḥ. na samānajātīyair evāntarābhavo dṛśyate. kiṃ
+tarhi. devāntarābhavikaḥ sarvān devāntarābhavikādīn paśyati. manuṣyapretatiryaṅnārakāntarābhavikāḥ
+pūrvaṃpūrvam apāsya. kathaṃ. manuṣyāntarābhaviko devāntarābhavikaṃ pūrvam apāsya
+manuṣyapretatiryaṅnārakāntarābhavikān paśyati. pretāntarābhaviko devamanuṣyāntarābhavikau pūrvāv apāsya
+pretatiryaṅnārakāntarābhavikān paśyati. evaṃ yāvan nārakāntarābhaviko devāntarābhavikādīn pūrvān apāsya
+nārakāntarābhavikān eva paśyati. gatīnām uttarottaranikṛṣṭatvād iti. ata eva gandharva iti. yato
+gandhagato gandharvaḥ. gandham arvati bhakṣayati gandharva ity arthaḥ. dhātūnām anekārthatvāt. ayam
+arvati na kevalaṃ gatyarthe vartate. kiṃ tarhi. bhojanarthe 'pīti gatyarthaparigarahe 'py adoṣaḥ. gandham
+arvati gacchati bhoktum iti gandharva iti. hrasvatvaṃ śakandhukarkandhuvad iti. kṛdanta iti.
+pararūpanipātanāt. śakandhukarkandhur iti pararūpasiddhir yathā. tathehapi gandharva iti. alpeśākhyo
+'nudāro hīnajātīya ity arthaḥ. īṣṭa itīśaḥ. alpa īśo 'lpeśaḥ. alpeśa ity ākhyā yasya so 'lpeśākhyaḥ.
+viparyayān maheśākhyaḥ. ekanikāyasabhāgatvād iti. yaś ca pūrvakālabhavo yaś cāntarābhavas tatprāpakaḥ.
+```
+
+**한국어 번역**
+
+‘같은 종류의 이들에게’라고 하였다. 지옥의 중유는 지옥의 중유들에게만 보인다. 이와 같이 나아가 천의 중유는 천의 중유들에게만 보인다.
+
+‘매우 청정한’이라고 하였다. 천안의 열한 가지 때를 벗어난 것이다. 그 때들은 경에 설한 대로 의심, 작의하지 않음, 몸의 추중, 혼침·수면, 도거, 지나치게 일으킨 정진(abhyārabhyavīrya), 들뜬 기쁨, 놀라 두려워함, 종종상, 갈망(abhijalpa), 알아야 할 대상들을 지나치게 생각함이다.
+
+‘신통으로 이루어진’이라고 하였다. 신통을 자성으로 하는 수소성이라는 뜻이다. 천 등의 생득의 눈도 천안으로 인정하지만 매우 청정한 것은 아니다.
+
+‘천의 중유에 있는 이는’ 이하를 [설한다]. 다른 논사들은 다음과 같이 말한다. 중유가 같은 종류의 이들에게만 보이는 것은 아니다. 그렇다면 어떠한가? 천의 중유에 있는 이는 천의 중유에 있는 이들부터 시작하여 모든 중유의 유정들을 본다. 인간·아귀·방생·지옥의 중유에 있는 이들은 각각 앞의 부류들을 제외한다.
+
+어떻게 그러한가? 인간의 중유에 있는 이는 앞의 천의 중유를 제외하고, 인간·아귀·방생·지옥의 중유에 있는 이들을 본다. 아귀의 중유에 있는 이는 앞의 천과 인간의 중유를 제외하고, 아귀·방생·지옥의 중유에 있는 이들을 본다. 이와 같이 나아가 지옥의 중유에 있는 이는 앞의 천의 중유 등의 부류를 제외하고 지옥의 중유에 있는 이들만 본다. 취가 뒤로 갈수록 열등하기 때문이다.
+
+‘바로 이러한 까닭에 건달박이라고 한다’고 하였다. 향을 좇아가므로 건달박이다. ‘향을 먹는다’는 뜻에서 gandharva이다. 여기에서 arvati는 ‘먹는다’는 뜻이다. 어근에는 여러 뜻이 있기 때문이다. 이 arvati는 가는 뜻으로만 쓰이는 것이 아니라 먹는 뜻으로도 쓰인다. 또한 가는 뜻으로 취하더라도 허물은 없다. ‘향을 먹기 위해 향으로 간다’는 뜻에서 gandharva이기 때문이다.
+
+‘모음이 짧은 것은 śakandhu와 karkandhu에서와 같다’고 하였다. [gandharva는] 동사어근에 1차 접미사가 붙은 말이다. 뒤 모음의 형태만 남도록 예외형으로 규정했기 때문이다. śakandhu와 karkandhu에서 뒤 모음의 형태만 남아 단어가 성립하는 것처럼, 여기의 gandharva도 그러하다.
+
+‘복이 적은 이’는 수승하지 않고 열등한 부류라는 뜻이다. 지배하므로 īśa라고 한다. 그 īśa가 작으므로 alpeśa이며, alpeśa라는 이름을 지닌 이를 alpeśākhya라고 한다. 반대의 경우가 복이 많은 이인 maheśākhya이다.
+
+‘하나의 중동분이기 때문이다’라고 하였다. 본유와 그 본유에 이르게 하는 중유를 말한다.
+
+<a id="unit-iii-02-023"></a>
+
+### 02.5.2 중유의 수명과 업이 결생의 조건을 마련하는 방식[^n-iii-02-023]
+
+**범어 원문**
+
+```original
+tayor eka eva nikāyasabhāgaḥ ata ekanikāyasabhāgatvāt. yenaiva karmaṇāyuṣyeṇa pūrvakālabhavasyāyur
+ākṣipyate. tenaivāntarābhavasya. itarathā hi. yadi tasyāntarābhavāyuṣaḥ pṛthagākṣepaḥ syāt. tasyāpy
+āyuṣah āntarābhavikasya kṣayān maraṇabhavaḥ prasajyet pūrvakālabhavavat. tasmān nāsti niyama iti
+bhadantaḥ. te taṃ gandhaṃ ghrātvā gandharasābhigṛddhā iti vistaraḥ. te kṣudrajantavas taṃ gandhaṃ ghrātvā
+tatsahacaraṃ cānubhūtaṃ rasam anusmṛtya gandharasābhigṛddhāḥ kālaṃ kurvantaḥ kriminikāyasabhāgotpādakaṃ
+karma vibodhya. tayā gaṃdharasatṛṣṇayā vipākābhimukhaṃ kṛtvāntarābhavasaṃtatyā krimiṣūpajāyanta iti.
+tatpatyayapracura eva kāla iti. krimipratyayapracure kāle tatsamvartanīyāni karmāṇi krimisamvartanīyāni
+vipākābhinirvṛttau vṛttiṃ labhaṃte. vipākadānāyābhimukhībhavantīty arthaḥ. sāmagrīṃ prāpya kālaṃ ca
+phalaṃti khalu dehinām iti vacanāt. nānyatra. nātatpracure kāle. nānyasyām iti. nālpāyuṣi.
+cakravartisamutpattir nādho 'śītisahasrakād iti vacanāt. ata eveti. yasmād vidyamānāny api
+cakravartisamvartanīyāni karmāṇi vipākābhinirvṛttau kadācid eva vṛttiṃ labhante. bahupratyayāpekṣitvāt.
+saṃbhavaiṣitvād upapattyabhilāṣitvāt. karmāṇy eva pratyayānāṃ sāmagrīm āvahantīti.
+karmādhipatyenāśvādīnāṃ prasiddhaṃ kālam atikramya kālāntare 'pi maithunaṃ bhavatīti. ekakarmākṣepād iti.
+yenaiva karmaṇā gavādinikāyasabhāga ākṣipyate. tenaiva karmaṇā tadantarābhava ākṣipyate. ity ato
+vaktavyam etat. yad uktaṃ yenānyatra kāle goṣūpapattavyaḥ. sa gavayeṣūpapadyata iti vistareṇa. na
+nikāyabhedād ekākṣepakatvaṃ hīyate. tatkarmaṇa ekajātīyatvāt. gavyākṛtisaṃsthānāntaraparityāgāc ca.
+gatiniyatānāṃ hi karmaṇām upapattivaicitryaṃ drṣṭaṃ. kalmāṣapādādivad iti nāsty eṣa doṣa ity
+ācāryasaṃghabhadraḥ.
+```
+
+**한국어 번역**
+
+그 둘의 중동분은 바로 하나이다. 그러므로 ‘하나의 중동분이기 때문이다’라고 하였다. 본유의 수명을 이끄는 바로 그 수명업이 중유의 수명도 이끈다. 그렇지 않고 그 중유의 수명을 별도로 이끄는 것이라면, 본유에서처럼 그 중유의 수명도 다하여 사유(死有)가 있어야 할 것이다. 그러므로 대덕은 ‘정해진 기한이 없다’라고 한다.
+
+‘그 향기를 맡고 향과 맛에 몹시 탐착하여’ 이하를 [풀이한다]. 그 작은 생물들은 그 향기를 맡고, 그 향기와 함께하며 전에 경험했던 맛을 기억하여 향과 맛에 몹시 탐착한다. 그들은 죽을 때 벌레의 중동분을 생겨나게 하는 업을 일깨운다. 곧 향과 맛을 향한 그 갈애에 의해 그 업이 이숙을 낳는 쪽으로 향하게 하고, 중유의 상속을 거쳐 벌레들 가운데 태어난다는 뜻이다.
+
+‘바로 그 조건들이 풍부한 때에’라고 하였다. 벌레가 생겨나는 조건들이 풍부한 때에, 그것을 초래하는 업들, 곧 벌레로 태어남을 초래하는 업들이 이숙을 이루어 내는 작용을 얻는다. 이숙을 주는 쪽으로 향하게 된다는 뜻이다. ‘조건들의 화합과 때를 만나면, 몸을 가진 이들의 [업들은] 참으로 열매를 맺는다’라고 말했기 때문이다. ‘다른 때에는 그렇지 않다’는 것은 그 조건들이 풍부하지 않은 때에는 그렇지 않다는 뜻이다.
+
+‘그 밖의 경우에는 태어나지 않는다’라고 하였다. 수명이 짧을 때에는 태어나지 않는다는 뜻이다. ‘전륜왕은 [사람들의 수명이] 팔만 세보다 짧을 때에는 출현하지 않는다’라고 말했기 때문이다.
+
+‘바로 이 때문에’라고 하였다. 전륜왕으로 태어남을 초래하는 업들이 이미 존재하더라도, 여러 조건을 기다리기 때문에 특정한 때에만 이숙을 이루어 내는 작용을 얻는다. 바로 이 때문이다.
+
+‘태어남을 추구하기 때문에’는 생을 얻기를 바라기 때문이라는 뜻이다. ‘바로 업들이 조건들의 화합을 마련한다’라고 하였다. 업의 증상력에 의해 말 등의 동물은 통상적인 시기를 넘어서 다른 시기에도 성교한다는 뜻이다.
+
+‘하나의 업이 이끌기 때문이다’라고 하였다. 소 등의 중동분을 이끄는 바로 그 업이 그 중유도 이끈다. 그러므로 ‘다른 시기에 소 가운데 태어나야 할 이는 들소 가운데 태어난다’ 이하의 주장에 대해서는 이 점을 말해야 한다.
+
+[중현] 종류에 차이가 있다고 하여 하나의 업이 이끈다는 사실이 손상되지는 않는다. 그 업은 같은 성질이기 때문이며, 소의 외모·형상과 다른 것을 배제하기 때문이기도 하다. 실제로 취가 결정된 업들에서도 태어남이 다양함을 볼 수 있다. 칼마샤파다 등의 경우와 같다. 그러므로 이러한 잘못은 없다. 중현 논사는 이렇게 말한다.
+
+<a id="unit-iii-02-024"></a>
+
+### 02.5.3 전도된 마음에 의한 입태와 정혈의 대종에 관한 첫 번째 해석[^n-iii-02-024]
+
+**범어 원문**
+
+```original
+viparyastamatir iti. anunayasahagatena vā pratighasahagatena vā cittena yathā viparyastamatir bhavati.
+tad darśayann āha. tatrāsya pitror ity vistaraḥ. mātāpitros tāṃ vipratipattiṃ dvīndriyasamāpattilakṣaṇāṃ.
+puṃsaḥ sataḥ puruṣasyāntarābhavasya puṃsāyaṃ pauṃsno rāga utpadyate mātari bhāryāyām iva. striyā ayaṃ
+straiṇo rāga utpadyate pitari bhartarīva. viparyayāt pratigha iti. puṃsaḥ sataḥ pauṃsnaḥ pratigha
+īrṣyotthānabhūta utpadyate pitari pratisapatnapuruṣa iva. striyās satyāḥ straiṇaḥ pratigha utpadyate
+mātari pratisapatnyām iva. sa tābhyām eva viparyastābhyāṃ cittābhyāṃ viparyasto raṃtukāmanatayā
+maithunakarmakāmanatayā taṃ deśaṃ indriyadvayasthānam āśliṣya tām avasthāṃ vipratipattyavasthām ātmany
+adhimucyate. mayaitat karma kriyata iti. tasmiṃś cāśucau śuklaśoṇite garbhasthānasaṃprāpte
+āmāśayapakvāśayāntarāsthānasaṃprāpte abhiniviśate pratitiṣṭhatīty arthaḥ. pṛṣṭhābhimukha utkuṭuka iti.
+maithunakriyātmābhimānakriyāyogāt. āpyāyamāno vardhamānaḥ. etāny eveti. śuklaśoṇitamahābhūtāni.
+bhūtāntarāṇy eveti. śuklaśoṇitavyatiriktāni. bījāṃkuranirodhotpādanyāyenaikasminn eva kṣaṇe bījaṃ
+nirudhyate 'ṃkuraś cotpadyate. tulādaṇḍanāmonnāmavan nāśotpādayoḥ samakālatvāt. yat tat kalalam ity
+ākhyāyata iti. kalalaṃ prathamaṃ bhavati. kalalāj jāyate 'rbudam ityādivacanāt. evaṃ ca kṛtvā sūtrapadam
+iti. valmīka iti bhikṣo asya kāyasyaitad adhivacanaṃ rūpiṇaḥ audārikasya cāturmahābhūtasya
+odanakulmāṣopacitasya mātāpitraśucikalalasaṃbhūtasyeti vistaraḥ. mātāpitraśucy eva kalalaṃ. tataḥ
+saṃbhūtasyety arthaḥ. kaṭasir iti. śmaśānaṃ. rudhirabindur upātta iti. idam udāharaṇaṃ. asya
+kāyendriyabhāvāpattitaḥ. bhūtāntarāṇy va śuklaśoṇitavyatiriktāni. tadyathā parṇakrimer iti.
+```
+
+**한국어 번역**
+
+‘생각이 전도되어’라고 하였다. 애착을 수반하는 마음이나 진을 수반하는 마음에 의해 어떻게 생각이 전도되는지를 보이기 위하여, ‘그곳에서 그의 부모가’ 이하를 말한다.
+
+어머니와 아버지의 그 교접은 두 성근이 결합하는 것을 특징으로 한다. 남성인 경우, 곧 남성인 중유에게는 남성에게 속하는 탐이 어머니를 향해 생긴다. 자기 아내에 대해서처럼 생기는 것이다. 여성에게 속하는 탐은 아버지를 향해 생긴다. 자기 남편에 대해서처럼 생기는 것이다.
+
+‘반대편 대상에 대해서는 진이 생긴다’라고 하였다. 남성인 경우에는 남성에게 속하는 진이 아버지를 향해 생긴다. 그 진은 질투를 일으키는 바탕이 되며, 경쟁 상대인 다른 남자에 대해서처럼 생긴다. 여성인 경우에는 여성에게 속하는 진이 어머니를 향해 생긴다. 경쟁 상대인 다른 여자에 대해서처럼 생긴다.
+
+그 중유는 바로 그 두 전도된 마음에 의해 전도된다. 즐기고 싶어 하는 마음, 곧 성교 행위를 하고 싶어 하는 마음으로 그 장소, 곧 두 성근이 있는 장소에 달라붙고, 그 상태, 곧 교접하는 상태를 자기의 상태라고 확신한다. ‘내가 이 행위를 하고 있다’라고 여기는 것이다.
+
+또한 그 부정물, 곧 정액과 혈액이 태의 처소, 곧 생장(生藏)과 숙장(熟藏) 사이의 처소에 이르렀을 때 그 안으로 들어가 자리 잡는다. ‘깊이 들어간다’는 것은 그곳에 자리 잡는다는 뜻이다.
+
+‘등을 향하여 웅크리고 앉는다’라고 하였다. 성교 행위를 자기의 행위라고 여기는 작용과 결부되기 때문이다. ‘충실해져 간다’는 것은 자라난다는 뜻이다.
+
+‘바로 이것들’은 정액과 혈액의 대종들이다. ‘별개의 대종들’은 정액과 혈액과는 다른 대종들이다.
+
+‘종자가 소멸하고 싹이 생겨나는 이치에 따라’라고 하였다. 바로 한 찰나에 종자가 소멸하고 싹이 생겨난다. 저울대의 한쪽이 내려가고 다른 쪽이 올라가는 것처럼, 소멸과 발생이 동시에 일어나기 때문이다.
+
+‘그것을 갈랄람이라고 부른다’라고 하였다. ‘처음에는 갈랄람이 있으며, 갈랄람에서 알부담이 생겨난다’ 등으로 말했기 때문이다.
+
+‘이와 같이 이해하면 경의 문구가’라고 하였다. 경에서는 ‘비구여, 개미집이라는 것은 이 몸을 가리키는 명칭이다. 그것은 색으로 이루어지고 거칠며 사대종으로 이루어진 몸이고, 밥과 콩죽으로 자라나며, 부모의 부정물인 갈랄람에서 생겨난 몸이다’ 이하와 같이 말한다. 부모의 부정물이 바로 갈랄람이며, 그것에서 생겨났다는 뜻이다.
+
+‘카타시(kaṭasi)’는 묘지이다. ‘피 한 방울을 집수하였다’라고 하였다. 이것은 예증이다. 그것이 신근의 성질을 갖게 되기 때문이다.
+
+‘바로 별개의 대종들이다’라고 하였다. 정액과 혈액과는 다른 대종들이라는 뜻이다. ‘예컨대 잎에서 생겨나는 벌레의 경우와 같다’라고 하였다.
+
+<a id="unit-iii-02-025"></a>
+
+### 02.5.4 별개의 대종이 생긴다는 해석과 습생·화생이 생처로 향하는 방식[^n-iii-02-025]
+
+**범어 원문**
+
+```original
+yathā parṇakrimeḥ parṇamahābhūtāny upaniśritya bhūtāntarāṇi karmabhir jāyante. yānīndriyasvabhāvam
+āpadyaṃte. na parṇamahābhūtāni. bahutvāt tatkrimīṇāṃ. khaṇḍaśaḥ pattrasyādarśanāc ca. sūtrapadaṃ kathaṃ
+tarhi nīyate mātāpitraśucikalalasaṃbhūtasyety ata āha. aśucisaṃniśrayotpattyabhisaṃdhivacanāt te
+kalalasya sūtrāvirodha iti. aśucisaṃniśrayeṇotpattir bhūtāntarāṇāṃ. tatrābhisaṃdhir abhiprāyaḥ. tena
+vacanaṃ kalalasya. tasmān mātāpitraśucikalalasaṃbhūtasyety asya sūtrasyāvirodhaḥ. etad uktaṃ bhavati.
+śuklaśoṇitasaṃniśrayeṇa kalalākhyāni bhūtāṃtarāṇi śuklaśoṇitasamakālāny utpadyanto sendriyāṇi. yathā
+parṇasaṃniśrayeṇa parṇasamānakālāni sendriyāṇi krimimahābhūtāny utpadyanta iti. anyatra tu yathāyogaṃ
+vaktavyam ity āhur iti. anyatra saṃsvedajaupapādukayor yonyor yathāyogaṃ vyākhyeyam ity āhur
+abhidharmācāryāḥ. tatra cāyaṃ yogo dṛśyeta iti. ācāryo bhavīti. śaityaṃ ca narakeṣv iti
+śītanarakopapattikāle. yadavastha iti. aurabhrikādyavasthaḥ. yathā bhūtena tadvedyaṃ kṛtaṃ prāk karma
+tādṛśān sattvān svapna iva prekṣya narake sa dhāvati pārvācāryāḥ yogācārā āryāsaṃgaprabhṛtayaḥ. āsanād
+ivottiṣṭhann iti. ūrdhvopapattisthānagamanāt. manuṣyādivad iti. yathā manuṣyas tiryak pretaś ca gacchati.
+tadvat. ṛṣīṇām ativaktāra iti. adhikṣeptāro 'pavaditāra ity arthaḥ.
+```
+
+**한국어 번역**
+
+잎에서 생겨나는 벌레의 경우, 잎의 대종들을 의지하여 업에 의해 별개의 대종들이 생겨난다. 그 대종들이 근을 자성으로 하는 상태에 이른다. 잎의 대종들 자체가 그렇게 되는 것은 아니다. 그 벌레들이 많고, 잎이 조각조각 나뉘는 것도 보이지 않기 때문이다.
+
+[문] 그렇다면 ‘부모의 부정물인 갈랄람에서 생겨난 몸’이라는 경의 문구는 어떻게 해석하는가?
+
+[답] 그러므로 ‘부정물에 의지하여 생겨난다는 뜻을 의도하여 갈랄람을 말했기 때문에, 경과 어긋나지 않는다’라고 한다. 별개의 대종들이 부정물에 의지하여 생겨난다. 이 점을 의도한다는 것은 이 점을 뜻한다는 말이다. 그러한 의도에서 갈랄람을 말한 것이다. 그러므로 ‘부모의 부정물인 갈랄람에서 생겨난 몸’이라는 이 경문과 어긋나지 않는다.
+
+말하자면 정액과 혈액을 의지하여, 갈랄람이라는 이름의 별개의 대종들이 근을 갖추고 생겨나며, 그것들은 정액·혈액과 같은 때에 존재한다. 잎을 의지하여 잎과 같은 때에 근을 갖춘 벌레의 대종들이 생겨나는 것과 같다.
+
+‘그 밖의 경우에는 해당하는 바에 따라 말해야 한다고 한다’라고 하였다. 그 밖의 경우, 곧 습생과 화생이라는 두 생류에서는 해당하는 바에 따라 설명해야 한다고 아비달마 논사들이 말한다.
+
+‘그 경우에는 다음과 같은 설명이 타당하다고 생각된다’라고 하였다. 이것은 [세친] 논사가 말한 것이다.
+
+‘또한 지옥에서 차가움을 보고’라고 하였다. 한지옥에 태어나려는 때를 말한다.
+
+‘어떠한 상태에 있었는가에 따라’라고 하였다. 양을 도살하는 이 등의 상태를 말한다.
+
+‘과거에 어떠한 상태에서 그 결과를 받을 업을 지었는가에 따라,  
+그에 맞는 유정들을 꿈에서처럼 보고,  
+그는 지옥으로 달려간다.’
+
+‘옛 논사들’은 성 무착 등을 비롯한 유가사들이다.
+
+‘자리에서 일어서는 것처럼’이라고 하였다. 위쪽의 생처로 가기 때문이다. ‘인간 등의 경우처럼’이라고 하였다. 인간과 방생과 아귀가 가는 것과 같다는 뜻이다.
+
+‘선인들을 헐뜯는 이들’이라고 하였다. 모욕하는 이들, 비방하는 이들이라는 뜻이다.
+
+---
+
+<a id="section-02-6"></a>
+
+## 02.6 네 입태와 난생이라는 명칭의 시제 및 전도된 앎의 두 설명 — III.16, 17
+
+<a id="unit-iii-02-026"></a>
+
+### 02.6.1 네 입태와 난생이라는 명칭의 시제 및 전도된 앎의 두 설명[^n-iii-02-026]
+
+**범어 원문**
+
+```original
+(III.16, 17) nityam aṇḍaja iti nityagrahaṇāt sarvāṇi mūḍha ity atra nāsti niyamaḥ. bhavati tu
+saṃprajānann api. pratilomaṃ nirdiṣṭā iti. sūtre hi yaḥ sarvāṇy asaṃprajānan karoti. eṣā prathamā
+garbhāvakrāntir uktā. tisras tu yathā nirdiṣṭānupūrvikā eveti. yo 'pi janiṣyate. so 'py aṇḍaja iti. aṇḍāj
+janiṣyate 'ṇḍaja ity abhiprāyaḥ. āvaśyako hy abhūtārtho bhūtavad ucyate. tadyathā vartamānasāmīpye
+vartamānavad vā. āśaṃsāyāṃ bhūtavac ceti. {yathābhūtena tadvedyaṃ kṛtaṃ prāk karma tādṛśān sattvān svapna
+iva prekṣya narake sa dhāvati.} kaścit kasmaicid vaktā bhavet. āgacchaṃtam evāgatam māṃ viddhīti. tasmād
+adośa eṣaḥ. aṇḍāj jāto janiṣyate jāyate cety aṇḍajaḥ. anyebhyo 'pi ḍrśyata iti vacanāt. tasmād aduṣṭam
+etad ity ācāryasaṃghabhadraḥ. atha vā bhāvinyāpi saṃjñayeti. bhaviṣyaṃtyāpi saṃjñayā nirdeśaḥ kriyate.
+tadyathā saṃskṛtam abhisaṃskarotīti. janitāvasthāyāṃ saṃskṛtaṃ bhavati. na janyamānāvasthāyāṃ. na hi
+saṃskṛtasya punaḥ saṃskāro yujyate. bhaviṣyantyā tu saṃjñayā tathā nirdeśaḥ kriyate. evam odanaṃ
+pacatītyādiyojyaṃ. kathaṃ punar asaṃprajānan mātuḥ kukṣiṃ praviśatīti vistaraḥ saṃnikṛṣṭāvasthā
+upapattideśasya viparyastamatir yātīti. viprakṛṣṭāvasthā adhimokṣo 'dhimuktiḥ tathā tiṣṭhāmi niryāmīti.
+kathaṃ. tathā tiṣṭhato 'py eṣu tiṣṭhāmīti. niṣkrāmato 'py ebhyo niryāmīti. ayam anayor viparyāsayor
+viśeṣa iti. apare punar āhuḥ. na kevalaṃ rāgadveṣābhyām eva viparyastamatir utpattideśaṃ gacchati. kiṃ
+tarhi. anyathāpi. katham iti. vāto vāti devo varṣatītyadi. tathārāmaṃ praviśāmy udyānaṃ
+cetyādi.saṃprajānaṃs tu samyak prajānāti. mātuḥ kukṣiṃ praviśāmīty evamādi. yadi samyak prajānāti kathaṃ
+kliṣṭenaiva cittena pratisaṃdhibandho vyavasthāpyate.
+```
+
+**한국어 번역**
+
+‘난생은 항상 [미혹한다]’라고 하였다. ‘항상’이라는 말을 취했으므로, ‘모든 것을 미혹하여 행한다’라는 [태생에 관한] 구절에는 그러한 고정적 한정이 없다. 바르게 아는 경우도 있기 때문이다.
+
+‘거꾸로 설명하였다’라고 하였다. 경에서는 모든 것을 바르게 알지 못하면서 행하는 경우를 첫 번째 입태라고 말한다. 그러나 나머지 세 입태는 여기에서 설명한 순서 그대로이다.
+
+‘장차 태어날 자도 난생이다’라고 하였다. 알에서 장차 태어날 것이므로 난생이라는 뜻이다. 아직 일어나지 않았더라도 반드시 일어날 일은 이미 일어난 것처럼 말한다. 예컨대 ‘현재에 가까운 때에는 선택적으로 현재처럼 말한다’, ‘기대하는 경우에는 과거처럼 말하기도 한다’라고 한다.
+
+{과거에 어떠한 상태에서 그 결과를 받을 업을 지었는가에 따라,  
+그에 맞는 유정들을 꿈에서처럼 보고,  
+그는 지옥으로 달려간다.}
+
+어떤 사람이 다른 사람에게 ‘지금 오고 있는 나를 이미 온 것으로 알아라’라고 말할 수 있다. 그러므로 이러한 잘못은 없다.
+
+[중현] 알에서 태어났거나, 장차 태어나거나, 지금 태어나므로 난생이다. ‘다른 것들에서도 보인다’라고 말했기 때문이다. 그러므로 이 표현에는 잘못이 없다. 중현 논사는 이렇게 말한다.
+
+‘또는 미래에 성립할 명칭에 의해서도’라고 하였다. 장차 성립할 명칭에 의해서도 설명한다. 예컨대 ‘유위법을 조작한다’라고 하는 경우이다. 이미 생겨난 상태에서 유위법이지, 생겨나는 중인 상태에서 유위법인 것은 아니다. 유위법을 다시 조작한다는 것은 타당하지 않기 때문이다. 그러나 장차 성립할 명칭에 의하여 그처럼 설명한다. ‘밥을 짓는다’ 등에도 이와 같이 적용해야 한다.
+
+‘그러면 어떻게 바르게 알지 못하면서 어머니의 태에 들어가는가?’ 이하를 [풀이한다]. 이것은 생처에 가까이 이른 상태이다. ‘생각이 전도되어 [생처로] 간다’라는 말은 멀리 떨어져 있는 상태이다. 승해(adhimokṣa)는 확신(adhimukti)이다.
+
+‘그곳에 머무르며 그곳에서 나온다고 여긴다’라고 하였다.
+
+[문] 어떻게 그러한가?
+
+[답] 그처럼 실제로 머무를 때에도 ‘나는 이러한 곳들에 머무른다’라고 여기며, 나올 때에도 ‘나는 이러한 곳들에서 나온다’라고 여긴다. 이것이 이 두 전도의 차이이다.
+
+그러나 다른 이들은 말한다. 탐과 진에 의해서만 생각이 전도되어 생처로 가는 것은 아니다. 그 밖의 방식으로도 그러하다.
+
+[문] 어떻게 그러한가?
+
+[답] ‘바람이 분다. 비가 내린다’ 등의 경우와, 또한 ‘나는 동산에 들어가며 원림에 들어간다’ 등의 경우이다.
+
+‘바르게 아는 이는 제대로 안다’라고 하였다. ‘나는 어머니의 태에 들어간다’라는 등의 방식으로 안다.
+
+[문] 만일 바르게 안다면, 어떻게 오직 염오심에 의하여 결생이 이루어진다고 설정하는가?
+
+<a id="unit-iii-02-027"></a>
+
+### 02.6.2 정지와 염오심의 양립 및 전륜왕·독각·불타의 입태[^n-iii-02-027]
+
+**범어 원문**
+
+```original
+mātṛsnehādiyogāt kliṣṭaṃ cittaṃ bhavati. apara āha. mātuḥ kukṣiṃ praviśala evaṃ viparītau saṃjñādhimokṣāv
+iti. upapannamātrāvasthāyām etad bhavati vāto vāti yāvad vṛkṣamūlaṃ copasarpāmi kuḍyamūlaṃ ceti. tiṣṭhato
+'py eṣu tiṣṭhāmīti. niṣkrāmato 'py ebhyo niryāmīty evamādi. tatra prathameti vistaraḥ. prathamā
+cakravartinaḥ. yeyaṃ. saṃprajānan viśaty eka iti. dvitīyā pratyekabuddhasya. yeyaṃ tiṣṭhaty apy apara
+iti. tṛtīyā buddhasya. yeyam aparaḥ niṣkrāmaty apīti. atrāpi bhāvinyeti. te na cakravartyādayas tadānīm
+iti kṛtvā. ta evaṃ tv ete cakravartyādaya iti paryāyamātram etad uktam. arthas tu sa evety abhiprāyaḥ.
+```
+
+**한국어 번역**
+
+[답] 어머니에 대한 애착 등을 수반하기 때문에 염오심이 된다.
+
+다른 이는 말한다. ‘어머니의 태에 들어가는 이에게 이처럼 상과 승해가 전도된다’라는 말은 막 결생한 상태에 관한 것이다. ‘바람이 분다’에서 ‘나무 밑으로, 담장 밑으로 다가간다’에 이르기까지의 일이 그 상태에서 일어난다. 실제로 머무를 때에도 ‘나는 이러한 곳들에 머무른다’라고 여기며, 나올 때에도 ‘나는 이러한 곳들에서 나온다’라고 여기는 등의 경우이다.
+
+‘그 가운데 첫 번째는’ 이하를 [풀이한다]. 첫 번째 입태는 전륜왕의 것이다. 곧 ‘어떤 이는 바르게 알면서 들어간다’라고 한 입태이다. 두 번째 입태는 독각의 것이다. 곧 ‘다른 이는 머무를 때에도 [바르게 안다]’라고 한 입태이다. 세 번째 입태는 불타의 것이다. 곧 ‘또 다른 이는 나올 때에도 [바르게 안다]’라고 한 입태이다.
+
+‘여기에서도 장차 성립할 명칭에 의하여’라고 하였다. 그때에는 아직 전륜왕 등이 아니기 때문이다.
+
+‘그런데 이와 같은 이들은 바로 전륜왕 등이다’라고 한 것은 표현만 바꾸어 말한 것이다. 뜻은 바로 같다는 취지이다.
+
+---
+
+<a id="section-02-7"></a>
+
+## 02.7 온의 상속과 태내 성장·출산의 비유 및 시작 없는 인과의 논거 — III.18, 19
+
+<a id="unit-iii-02-028"></a>
+
+### 02.7.1 온의 상속과 태내 성장·출산의 비유 및 시작 없는 인과의 논거[^n-iii-02-028]
+
+**범어 원문**
+
+```original
+(III.18, 19) saṃketā hetuphalasambandhavyavasthāḥ. kleśakarmābhisaṃskṛtam iti. kleśakarmaparibhāvitam ity
+arthaḥ. pradīpavad iti. saṃtatinyāyasaṃcāri skaṃdhapaṃcakaṃ. kṣaṇikatvāt. pradīpavad iti darśayati.
+yathākṣepam iti. ākṣepas tāvatkālaprabandhaḥ. etac ca viśeṣaṇam āyuṣyasyāyuḥsamvartanīyasya karmaṇo
+bhedāt. vyaṃjanāny anupūrvaśa iti. vyaṃjanāni cakṣurādyadhiṣṭhānāni. tair hi cakṣurādīny abhivyajyante.
+tasmin varcaḥkūpa iveti. mahākāyanāḍīvraṇa iti. nindāvacanam etat. nāḍī vraṇa iva nāḍīvraṇa iti. ugro
+durgandha ugradurgandhiḥ. andhakāraś cāsāv ālokarahitatvāt. samalānāṃ ca palvalo 'sau palvala iveti
+kṛtvā. tasmin satatapratikriye nityakartavyaśauce. śukreṇa pauṃsnena. śoṇitena straiṇena. lasīkayā
+dravaviśeṣalakṣaṇayā. malena ca saṃklinne samantāt klinne. viklinne viśeṣeṇa klinne. kvathite pūtau
+picchile ca. tasmiṃ hastau saṃpraveśyāṃgam angaṃ hastapādādikaṃ nikṛtya cchittvā pratyāharanti
+pratyākarṣayaṃti. taruṇaṃ vraṇaṃ sarujaṃ. taruṇavraṇam ivātmānam ācaraṃs taruṇavraṇāyamānaṃ.
+taruṇavraṇāyamāna ātmāsyeti taruṇavraṇāyamānātmānam bālakaṃ. śastraṃ ca kṣāraṃ ca śastrakṣāraṃ. tad
+ivātmānam ācaraṃ śastrakṣārāyamāṇaḥ. śastrakṣārāyamāṇaḥ saṃsparśo 'nayor iti śastrakṣārāyamāṇasaṃsparśau
+pāṇī. tābhyāṃ parigṛhya snāpayaṃti. tasya vṛddher anvayād anugamāt. tasyāhetukatvam iti. āder
+ahetukatvaṃ. sati cāsyāhetukatve. tadvad eva sarvam ahetukaṃ prāduḥ syāt. dṛṣṭaṃ cāṃkuraādiṣu bījādīnāṃ
+sāmarthyaṃ. aṃkuranālakāṇḍapattrādiṣu bījāṃkuranālakāṇḍādīnāṃ sāmarthyam utpādanāya. kasmāt.
+deśakālapratiniyamāt. deśakālayos tu pratiniyamāt. tatra deśapratiniyamo bījādisaṃbaddha eva deśa
+utpatteḥ. kālapratiniyamo bījānantaram utpatteḥ.
+```
+
+**한국어 번역**
+
+가설(saṃketa)이란 인과의 관계를 설정한 것이다.
+
+‘번뇌와 업에 의해 조작된’이라고 하였다. 번뇌와 업에 의해 훈습되었다는 뜻이다.
+
+‘등불처럼’이라고 하였다. 다섯 온은 상속의 이치에 따라 옮겨 간다. 그것들은 찰나성이므로 ‘등불처럼’이라고 하여 이를 보인다.
+
+‘이끄는 바에 따라’라고 하였다. 여기서 이끈다는 것은 그만큼의 시간 동안 이어지게 한다는 뜻이다. 이러한 한정은 수명업, 곧 수명을 초래하는 업에 차이가 있기 때문에 붙였다.
+
+‘형상들이 차례로’라고 하였다. 형상들은 안근 등의 의처(依處)이다. 그것들에 의해 안근 등이 드러나기 때문이다.
+
+‘그 똥구덩이 같은 곳에’라고 하였다. ‘몸의 큰 관 모양의 상처에’라고 한 것은 비난하는 표현이다. 관 모양의 상처와 같으므로 관 모양의 상처라고 한다. 악취가 심하므로 ‘심한 악취가 나는’이라고 한다. 또한 빛이 없으므로 그것은 어둡다. 오물의 못이기도 하다. 그러한 못과 같기 때문이다.
+
+‘그곳은 언제나 처치를 해야 한다’라고 하였다. 늘 청결하게 해야 한다는 뜻이다. ‘정액’은 남성의 것이고, ‘혈액’은 여성의 것이다. ‘진액’은 특정한 액체를 특징으로 한다. 그것들과 오물에 ‘흠뻑 젖었다’는 것은 사방으로 젖었다는 뜻이며, ‘푹 젖었다’는 것은 유달리 젖었다는 뜻이다. ‘문드러졌다’는 것은 썩었다는 뜻이며, 또한 끈적거린다.
+
+그곳에 두 손을 집어넣어 각 지체, 곧 손·발 등의 지체를 잘라 낸다. ‘잘라 낸다’는 것은 끊는다는 뜻이다. ‘끄집어낸다’는 것은 잡아당겨 밖으로 낸다는 뜻이다.
+
+‘갓 난 상처’는 통증이 있는 상처이다. 자기 몸이 갓 난 상처처럼 되어 있으므로 ‘갓 난 상처처럼 된’이라고 한다. 자기 몸이 갓 난 상처처럼 되어 있는 이, 곧 그 아이를 ‘몸이 갓 난 상처처럼 된 아이’라고 한다.
+
+‘칼·잿물’은 칼과 잿물이다. 자기 몸체가 그와 같이 작용하므로 ‘칼·잿물처럼 된’이라고 한다. 그 두 손의 접촉이 칼·잿물처럼 되어 있으므로 ‘칼·잿물 같은 접촉을 지닌 두 손’이라고 한다. 그 두 손으로 붙잡고 씻긴다.
+
+‘그가 성장함에 따라’라는 것은 그 성장을 따라간다는 뜻이다.
+
+‘그것이 원인이 없게 된다’라고 하였다. 최초의 것이 원인이 없게 된다는 뜻이다. 만일 그것이 원인 없이 생겨난다면, 그것과 마찬가지로 모든 것이 원인 없이 나타나야 할 것이다.
+
+‘싹 등에서 종자 등의 능력을 볼 수 있다’라고 하였다. 싹·줄기·대·잎 등을 생겨나게 하는 데 종자·싹·줄기·대 등의 능력이 있다는 뜻이다.
+
+[문] 왜 그러한가?
+
+[답] 장소와 시간이 한정되기 때문이다. 장소와 시간에 일정한 한정이 있다는 뜻이다. 이 가운데 장소의 한정은 종자 등과 관련된 바로 그 장소에서 생겨나기 때문이다. 시간의 한정은 종자 바로 다음에 생겨나기 때문이다.
+
+<a id="unit-iii-02-029"></a>
+
+### 02.7.2 불 등의 인과 작용과 무인 발생·상주 원인설의 배제[^n-iii-02-029]
+
+**범어 원문**
+
+```original
+agnyādīnāṃ vāgniśītoṣṇābhighātacakṣurādīnāṃ pākajādiṣa pākajasukhaduḥkhaśabdacakṣurvijñānādiṣu ḍṛṣṭam
+sāmarthyaṃ deśakālapratiniyamāt. yadi hi nirhetukaḥ prādurbhāvaḥ syāt. bījādīnām aṃkurādiṣu agnyādīnāṃ ca
+pākajādiṣu deśakālapratiniyamenotpattiṃ prati sāmarthyaṃ na syāt. sarvaṃ sarvatra sarvadotpadyeta. na
+caivaṃ dṛṣṭam ity ato nāsti nirhetukaḥ prādurbhāvaḥ. nityakāraṇāstitvavādaḥ prāg eva paryudastaḥ.
+neśvarādeḥ kramādibhir iti vacanāt.
+```
+
+**한국어 번역**
+
+또한 불 등, 곧 불·차가움·더움·충격·안근 등에서도, 숙변 등, 곧 숙변·낙·고·소리·안식 등에 대한 능력을 볼 수 있다. 장소와 시간이 한정되기 때문이다.
+
+만일 원인 없이 나타나는 것이라면, 종자 등이 싹 등에 대해, 또한 불 등이 숙변 등에 대해, 장소와 시간의 한정에 따라 그것들을 발생시키는 능력을 지닐 수 없을 것이다. 모든 것이 모든 곳에서 언제나 생겨나야 할 것이다. 그러나 그와 같이 관찰되지는 않는다. 그러므로 원인 없이 나타나는 것은 없다.
+
+상주하는 원인이 존재한다는 주장은 앞에서 이미 배제하였다. ‘자재천 등에서 생겨나는 것이 아니다. 순서 등이 있기 때문이다’라고 말했기 때문이다.
+
+---
+
+## 각주
+
+[^edition]: 대본: 사용자가 제공한 GRETIL 「Yasomitra-Sphutartha-Wogihara-GRETIL.xml」. Unrai Wogihara 편, *Sphuṭārthā Abhidharmakośavyākhyā by Yaśomitra*, Tokyo, 1932–1936. 입력 Seishi Karashima; 교정 Siglinde Dietz(pp.1–440)·Klaus Wille(pp.441–723). [GRETIL 원문](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/yabhkvyu.htm) · [TEI 기반 열람본](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yazomitra-sphuTArthA-abhidharmakozavyAkhyA.htm). 제공 XML·HTML은 같은 전자본 계열이며 독립된 두 판본으로 세지 않는다. 전자본의 이용 조건은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)이다.
+
+    제1·2품 대역의 용어와 문체를 이어 사용하며, 필요한 병행문은 제공된 세친 범한대조와 현장역(T1558)을 확인하였다. 현장역에서는 [제8권](https://cbetaonline.dila.edu.tw/zh/T1558_008)부터 제12권까지가 분별세품에 해당한다. 세친의 본송·자주에 대한 야쇼미뜨라의 범어 주석을 새로 번역한 것이며, 현장역 자체를 한국어로 옮긴 문서가 아니다.
+
+
+[^method]: 각 단위는 범어 원문과 한국어 번역문의 순서로 배열하였다. 상세목차는 별도 문서에 둔다. 세친의 인용문·야쇼미뜨라의 설명·논쟁 상대의 발언을 번역과 각주에서 구별한다. [문]·[답]은 문답 기능을 표시하며, 불명확한 화자의 학파를 임의로 특정하지 않았다. 추가 연구해설은 본문에 두지 않는다.
+
+    범어란은 제공본의 어휘·철자·구두점을 보존하고 공백과 줄바꿈만 정돈하였다. [Tib. …] 대조 위치 표지는 덜고 Abhidh-k-vy 쪽수는 각주에 반영하였다. 대본의 vistaraḥ·pūrvavat·yāvat 등은 인용 생략이나 전후 참조를 뜻하므로 그 지시를 그대로 옮겼다. 번역에서 보충한 말은 대괄호로 표시하고, 의심 독법은 해당 각주에서 밝혔다. 대본에 인용되지 않은 세친의 문장을 새로 끼워 넣지 않았다.
+
+    게송 범위는 이 전자본의 주석 표제를 따른다. 별도 번호 없이 이어지는 주석은 직전 표제 아래에 배열하였으며, 모든 문장이 그 표제에 표시된 게송에만 해당한다는 뜻은 아니다. 마지막 명시적 표제 III.98, 99 이하의 긴 주석부터 제3품 품말까지 모두 포함하며, 다른 판본과의 대조 없이 추가 게송 번호를 부여하지 않는다. 이 대역은 제공된 범어 전자본 전체를 대상으로 한 번역 초고로서, 모든 필사본의 이문을 수집한 비판교정본은 아니다.
+
+
+[^n-iii-02-001]: 대본 위치: Wogihara p.265. 화자: 야쇼미뜨라; 세친의 자주와 전승 설화 인용; 문답.
+
+    인간의 여러 출생 방식은 이 주석이 인용하는 전승의 사례로 옮겼다. 태내 단계 kalala는 제2품의 기본 표기인 갈랄람을 따랐다. 암라팔리의 출생 장소는 제공 범어가 kadalīstaṃbha, 곧 파초 줄기라고 명시하므로, 이름의 āmra를 근거로 망고나무로 바꾸지 않았다. 전자본의 문구를 보존하는 것과 각 설화를 역사적 사실로 확인하는 것은 구별된다.
+
+
+[^n-iii-02-002]: 대본 위치: Wogihara pp.265–266. 화자: 야쇼미뜨라; 태생·화생에 관한 문답; 다른 종교의 비판 인용.
+
+    원문의 karmabalātkārayogaṃ은 앞의 “태어남의 자재력을 이미 얻었는데도”와 긴장되므로, 문맥상 karmabalātkārāyogaṃ, 곧 업의 강제와 결합하지 않음으로 잠정적으로 읽었다. 제공 본론도 보살이 자재력을 얻고서 태생을 택하는 이유를 묻는다. 장모음의 복원은 독립 판면으로 확정한 교감이 아니다. ādhiṣṭhānikī ṛddhi는 현장역의 지원통(持願通)에 대응한다. śarīradhātu는 여기서 화생의 사후 신체가 남는가를 논하는 사리이며, 신근의 신계라는 뜻이 아니다.
+
+
+[^n-iii-02-003]: 대본 위치: Wogihara p.266. 화자: 야쇼미뜨라; 금시조의 먹이에 관한 설명과 문법 풀이.
+
+    태생·난생 등 아래 종류를 어디까지 먹을 수 있는지를 원문의 순서대로 보존하였다. mṛtasya라는 제6격을 mṛtena라는 도구격의 뜻으로 푸는 문법 주석도 번역하였다. 마지막의 ‘그것’은 앞에서 논하는 화생을 가리킨다.
+
+
+[^n-iii-02-004]: 대본 위치: Wogihara pp.266–267. 화자: 야쇼미뜨라; 중유의 명칭에 관한 문답과 두 해석.
+
+    ‘생유는 염오하다’는 진술과 그 찰나에 무부무기의 중동분·명근 등이 함께 존재한다는 진술을 구별하였다. 생유의 결생심만을 곧 취의 전체 자성으로 취급하면 질문의 모순을 해소할 수 없다. ākṣepaka는 제2품의 견인업 표기를 이어 썼고, paripūraka는 생의 세부를 원만하게 하는 업으로 옮겼다.
+
+
+[^n-iii-02-005]: 대본 위치: Wogihara pp.267–268. 화자: 야쇼미뜨라; 중유를 인정하는 논증과 반대자의 반례; 덕혜·세우에 대한 평가.
+
+    bimba는 본질(本質), pratibimba는 영상(影像)으로 옮긴다. 여기의 본질은 거울에 비치는 얼굴 등 원래의 형상을 뜻하며, 사물의 본성이나 본체 일반을 뜻하지 않는다. upādāna는 이 색 상속 논증에서 후속 색의 직접적인 재료가 되는 원인의 뜻이므로 질료인으로 옮겼다. 덕혜와 그 제자 세우에 대한 평가는 야쇼미뜨라 자신의 서술이며, 이 대목이 두 논사의 학파 이름을 명시하는 것은 아니다. ‘불정’은 반례 때문에 인이 결론을 확정하지 못한다는 논증상의 허물이다.
+
+
+[^n-iii-02-006]: 대본 위치: Wogihara pp.267–269. 화자: 야쇼미뜨라; 세친의 논증에 대한 두 해석.
+
+    dharmyasiddhi는 여기서 비유로 내세운 대상 자체의 불성립을 뜻한다. dārṣṭāntika는 이 문장에서는 비유와 대조되는 ‘논증하려는 대상’을 뜻하며, 비유자라는 학파 명칭이 아니다. 첫 풀이의 거울 표면과 영상의 배타적 관찰, 둘째 풀이의 서로 다른 방향에서 보는 관찰자를 구별하였다. 둘째 풀이는 다음 단위의 연못 비유로 이어진다.
+
+
+[^n-iii-02-007]: 대본 위치: Wogihara pp.268–269. 화자: 야쇼미뜨라의 영상 비유 비판과 익명 문답.
+
+    본질(bimba)은 거울 등에 비치는 본래 형상이며, 본성 일반을 뜻하지 않는다. 제공본 vastuphalo의 어형은 불명확하다. 우물의 물처럼 깊이 보인다는 앞 문장과 거울 아래에 영상이 인식된다는 뒤 문장에 따라 ‘그만한 공간적 깊이’로 잠정적으로 옮겼으며, 확정 교감으로 제시하지 않는다.
+
+
+[^n-iii-02-008]: 대본 위치: Wogihara pp.268–272. 화자: 야쇼미뜨라의 중유 성립 논증과 익명 문답.
+
+    칼의 위치에 따라 영상이 달라지는 예는 거울 역할을 하는 반사면이 주요한 원인이라는 설명이다. ‘두 가지에서 생겨난 것이 아닌’이라는 한정은 앞의 벼 상속 논증에 추가된다. 제공본 uktālitaviśeṣaṇe는 어형을 확정하지 못하여, 뒤의 advayotpanna라는 한정을 붙이는 문맥에 따라 옮겼다. 월광석의 예는 원문에 제시된 예증을 그대로 번역하였다.
+
+
+[^n-iii-02-009]: 대본 위치: Wogihara pp.270–272. 화자: 야쇼미뜨라의 전승·불환 분류 해설과 세존의 경전 인용.
+
+    다른 부파 사람들이 경을 인정하지 않는 이유를 설명한 것이며, 그 경이 실제로 후대에 삽입되었다고 야쇼미뜨라가 확정하는 문장이 아니다. pudgalanirdeśa는 원문에 제6품으로 명시된 보특가라·도 분별의 품을 가리킨다. 인용의 syām·syāt는 희구법, bhaviṣyāmi·bhaviṣyati는 미래형을 구별하여 옮겼다. 경전 인용은 다음 단위에서 이어진다.
+
+
+[^n-iii-02-010]: 대본 위치: Wogihara pp.270–272. 화자: 세존의 경전 인용 계속.
+
+    pūrvavat·yāvat에 의한 원문의 반복 생략은 ‘앞과 같으며, 나아가’로 보존하였다. nirupādāna는 불꽃 비유에서 땔감이 없어짐을 뜻한다. 여섯째 선사취에 대한 결론은 다음 단위의 첫 문장으로 이어진다.
+
+
+[^n-iii-02-011]: 대본 위치: Wogihara pp.270–272. 화자: 세존의 경전 인용 계속; 이어 야쇼미뜨라가 다른 이들의 해석을 풀이.
+
+    niśchāyaṃ은 ‘그림자 없이’로 옮겼다. 제공된 세친 본론의 다른 경문 인용에도 niśchāyo nirvṛtaḥ가 있으며, 그 현장역은 ‘無影寂滅’, 진제역은 ‘無影般涅槃’이다(project_sources/11-md의 해당 병행문). 뒤의 계·상·심의 단계에 의한 해석은 중유를 인정하지 않고 중반열반을 설명하려는 타설의 소개이며, 야쇼미뜨라 자신의 확정설로 읽지 않는다.
+
+
+[^n-iii-02-012]: 대본 위치: Wogihara pp.270–272. 화자: 다른 부파의 해석과 그에 대한 문답; 야쇼미뜨라의 주석.
+
+    dharmasaṃgīti는 본문이 dharmasāṃkathya로 다시 풀이하므로 ‘법을 함께 송독하는 모임’, 이어 ‘법을 논의하는 모임’으로 옮겼다. prakarṣayuktāṃ saṃgītim은 제공 본론의 현장역 ‘入法會已復經多時’와 진제역 ‘入多時相應誦法藏堂’에 따라 시간의 길이를 뜻하는 것으로 읽었다. 전자본의 daśagativiśeṣo는 바로 앞에서 반복되는 deśagativiśeṣa와 논증의 문맥에 따라 ‘장소를 옮겨 가는 차이’로 옮겼으며, 판면에 의한 확정 교감은 아니다.
+
+
+[^n-iii-02-013]: 대본 위치: Wogihara pp.272–276. 화자: 야쇼미뜨라의 문답과 경전 인용.
+
+    무색정의 일곱 항목은 정려의 열 항목에서 중반열반 한 항목이 빠지고, 세 가지 천의 동분에 태어나는 구별이 하나로 줄어 두 항목이 더 빠지는 수이다(10−1−2=7). 비상비비상처에는 상류자도 없어 여섯 항목이 된다. 인용 뒤 숫자는 그 앞 경문의 순번이며, 수행의 기본 경문이 1번이고 누진의 경문이 2번이다. sarvopadhipratinisarga의 upadhi는 ‘의(依)’로 옮겨, 앞의 anupādāya에 쓰인 upādāna의 취착과 구별하였다.
+
+
+[^n-iii-02-014]: 대본 위치: Wogihara pp.273–276. 화자: 세존의 경전 인용 계속; 반복 생략을 지시하는 야쇼미뜨라.
+
+    제1정려의 3–7번은 다섯 불환자의 구별이며, 8–10번은 대범천·범보천·범중천의 동분에 태어나는 세 경우이다. 이어 제2정려의 경문이 1번부터 다시 시작한다. adhyātmasaṃprasāda와 cetasa ekotībhāva는 각각 ‘안으로 청정해짐’과 ‘마음이 하나로 모임’으로 풀어 옮겼다. 원문이 반복을 생략한 부분은 그 생략 지시를 그대로 보존하였다.
+
+
+[^n-iii-02-015]: 대본 위치: Wogihara pp.273–276. 화자: 야쇼미뜨라가 인용·배열하는 경문.
+
+    괄호 안 숫자는 대본에서 해당 문구 뒤에 붙인 경문의 순번이다. ‘앞에서와 같다’와 ‘나아가’는 대본 자체의 생략 지시이며, 제3정려의 중동분만 바꾸어 반복하라는 지시도 그대로 옮겼다. 상(相, nimitta)은 뒤의 식·상 분류에서 사용하는 상(想, saṃjñā)과 구별된다.
+
+
+[^n-iii-02-016]: 대본 위치: Wogihara pp.273–276. 화자: 야쇼미뜨라가 인용·배열하는 경문.
+
+    무색계의 일곱 경문에서는 중반열반자가 빠지며, 같은 지에 있는 세 천의 동분을 열거하던 부분이 한 처의 동분으로 줄어든다. 이는 다음 단위에서 원문 자체가 총괄하는 계산이다. rūpagatam을 읽지 말라는 지시도 무색계 경문에서 색의 항목만 제외하라는 대본의 명시적 지시이다.
+
+
+[^n-iii-02-017]: 대본 위치: Wogihara pp.273–276. 화자: 야쇼미뜨라의 경문 인용·주석; 중유 부정자의 이의와 중유를 인정하는 응답.
+
+    도사마라는 본론 현장역의 ‘度使魔羅’에 맞춘 이름이며, 범어 주석은 Dūṣin이 Krakucchanda 여래의 성문 Vidura를 때린 사건을 덧붙인다. tenāṅgīkṛtaḥ는 ‘그에게 인지되었다’고 옮겼으나 대명사 tena의 지시 대상과 aṅgīkṛta의 구체적 뉘앙스는 이 문구만으로 확정하기 어려워 유보한다. 전자본 narakopapattibhavṝāvasthāṃ은 문맥상 narakopapattibhavāvasthāṃ으로 읽었으며, 죽은 뒤 중유를 거쳐 무간지옥에 이른다는 해석은 제공 본론의 kālaṃ kṛtvāntarābhavenāvīciṃ prāpta와 직접 대응한다. 각 정려 10종씩 네 묶음, 처음 세 무색정 7종씩 세 묶음, 비상비비상처 6종으로 총 67경문이다. 10종에서 7종으로 줄어드는 것은 중반열반 한 유형과 세 생처 중 여분의 둘을 제외하기 때문이고, 7종에서 6종으로 줄어드는 것은 상류자를 제외하기 때문이다.
+
+
+[^n-iii-02-018]: 대본 위치: Wogihara pp.276–277. 화자: 야쇼미뜨라의 주석; 중유를 부정하는 논사와 인정하는 논사 사이의 문답.
+
+    upapadyamāna는 태어남을 향해 진행 중인 상태, upapanna는 이미 태어난 상태로 구별한다. 전자본 gamanaviṣṭhānād·gamanavirāmāt는 그대로 읽으면 ‘감이 멎기 때문’이 되어 중유가 멈추지 않고 생처로 간다는 설명과 충돌하므로, 본론의 upapattideśasamprāptigamanādhiṣṭhānāt 및 현장역 ‘亦無暫停。行無礙故’에 따라 부정의 뜻으로 옮겼다. 이어지는 yathoktasūtravirodhād도 본론 yathoktasūtrāvirodhāt와 주석 자체의 dūṣīmārasūtrādyavirodhāt에 따라 ‘모순되지 않음’으로 읽었으며, 주석 판면의 독법은 미확인이다.
+
+
+[^n-iii-02-019]: 대본 위치: Wogihara pp.277–278. 화자: 야쇼미뜨라의 주석; 중유의 형상에 관한 문답; 율장의 꿈 이야기 인용.
+
+    흘리기왕은 본론 현장역의 訖栗枳王이며, 범어는 Kṛki/Kṛkī로 나타난다. pradīpo는 앞뒤의 prajvalita 및 본론의 불타오름에 관한 논박에 따라 ‘불타오른다’고 읽었다. prastha는 원문의 용량 단위로 보존했으며, 현대의 특정 용량으로 환산하지 않았다.
+
+
+[^n-iii-02-020]: 대본 위치: Wogihara pp.277–278. 화자: 야쇼미뜨라가 인용하는 율장 이야기; 꿈을 풀이하는 가섭여래.
+
+    sāmantikābhiṣeka의 정확한 어형·어의는 확정하지 못했다. 다만 같은 꿈을 풀이하는 한역 주석 세 종은 파계 비구를 추대하여 ‘무리의 우두머리[眾首]’로 세우는 일이라고 설명한다([T1821](https://cbetaonline.dila.edu.tw/zh/T1821), T41, 160c11–14; [T1822](https://cbetaonline.dila.edu.tw/zh/T1822), T41, 594b01–04; [T1823](https://cbetaonline.dila.edu.tw/zh/T1823), T41, 869a02–04). 이에 따라 정사 문맥의 ‘우두머리를 세우는 관정’으로 옮겼으며, 이는 범어 어형에 대한 확정적 사전 풀이가 아니라 병행 해몽에 근거한 문맥 번역이다. 열 번째 꿈까지의 해몽은 다음 단위로 이어진다. 이 대목은 가섭여래의 예언 형식으로 인용된 이야기이므로 번역자의 현재 승가에 대한 평가와 구별된다.
+
+
+[^n-iii-02-021]: 대본 위치: Wogihara pp.277–279. 화자: 꿈을 풀이하는 가섭여래의 인용을 마치는 야쇼미뜨라; 본론 주석.
+
+    간추린 게송의 열거 순서는 앞의 산문과 일부 다르므로 게송의 실제 순서를 그대로 보존했다. apatrāpya는 괴(愧)로 옮겼다. 본유에 관한 이 짧은 주석은 본론의 ‘사유 이전이고 결생찰나 이후’라는 한정을 전제로 하며, 본론은 사유의 찰나를 본유에서 명시적으로 제외한다.
+
+
+[^n-iii-02-022]: 대본 위치: Wogihara pp.279–280. 화자: 야쇼미뜨라의 주석; 중유의 시야에 대한 다른 논사들의 견해.
+
+    천안의 때는 styāna·middha를 한 항목으로 묶어 모두 열한 항목을 보존했다. abhyārabhyavīryam은 철자가 이례적이므로 원형을 병기하고 장애라는 문맥에 따라 ‘지나치게 일으킨 정진’으로 잠정 해석했으며, 독립 판면의 확정 독법은 확인하지 못했다. 건달박(gandharva)의 설명은 ‘먹다’와 ‘가다’라는 어근의 다의성과 모음 결합의 예외 규정을 이용한 전통적 어원 풀이이다.
+
+
+[^n-iii-02-023]: 대본 위치: Wogihara pp.279–280. 화자: 야쇼미뜨라; 대덕의 설명; 『구사론』 본문 인용과 비판; 중현의 반론.
+
+    중유와 본유의 수명을 별도의 인업이 이끄는 것으로 보지 않는 설명과, 중유가 유사한 종류로 바꾸어 태어날 수 있다는 중현의 반론을 구별하였다. gavyākṛtisaṃsthānāntaraparityāgāc ca는 복합어의 분절과 독법이 불확실하다. 본문에서는 -antara-parityāga를 ‘다른 것을 배제함’으로 잠정 읽었으며, ‘소의 외모·형상을 버리지 않음’이라는 뜻의 부정형을 원문에 임의로 보충하지 않았다. 칼마샤파다는 원문에 제시된 예증의 인명이다.
+
+
+[^n-iii-02-024]: 대본 위치: Wogihara pp.280–281. 화자: 야쇼미뜨라; 『구사론』 본문 인용; 익명 논사들의 두 견해.
+
+    정액·혈액, 생장·숙장, 태의 위치에 관한 설명은 이 문헌의 설명을 그대로 옮겼다. ‘정혈 자체가 근의 소의가 된다’는 첫 견해와 ‘정혈에 의지하여 별개의 대종들이 생겨난다’는 다음 견해의 전환을 보존하였다. 갈랄람(kalala, 羯剌藍)과 알부담(arbuda, 頞部曇)은 문헌에 제시된 태내 단계명이다. 신근의 집수에 관한 예증에서는 피 자체와 그 뒤에 성립하는 신근의 지위를 구별해야 한다.
+
+
+[^n-iii-02-025]: 대본 위치: Wogihara p.281. 화자: 야쇼미뜨라; 익명 논사의 해석; 아비달마 논사들; 세친; 옛 논사들에 대한 인물 식별.
+
+    kalala의 별도 대종들이 정혈과 ‘동시에’ 존재한다는 설명을 앞 단위의 종자 소멸·싹 발생의 설명과 합치지 않았다. 인용문의 te kalalasya는 제공 본론의 tu kalalasya와 대조하여 접속적 뜻으로 읽었다. ācāryo bhavīti는 ‘논사가 말한다’는 문맥으로 옮겼으나 범어 표기를 확정 교정하지 않았다. ‘옛 논사들’을 성 무착 등의 유가사라고 식별하는 것은 야쇼미뜨라의 본문 자체이며, pārvācāryāḥ는 문맥상 pūrvācāryāḥ에 대응한다.
+
+
+[^n-iii-02-026]: 대본 위치: Wogihara p.282. 화자: 야쇼미뜨라; 중현의 문법적 설명; 익명 논사들의 다른 해석; 문답.
+
+    ‘항상’이라는 한정은 난생에 붙으며, 나머지 태생의 입태 모두가 언제나 무지하다는 뜻으로 확장하지 않았다. ‘바람·비 등을 피하여 들어간다’는 전도와 앞에서 말한 탐·진의 전도를 풀이하는 첫 설명은 생처에 가까운 단계와 먼 단계를 구별한다. 대본은 앞 단위의 지옥 게송을 문법 설명 사이의 중괄호 안에 다시 싣고 있으므로, 본문에서도 중복을 보존하였다. 이 반복의 전승·편집상 원인은 확정하지 않았다. anyebhyo ’pi dṛśyate는 문법 규칙의 인용으로 옮겼으며, 범어 대본의 ḍrśyata 등 철자는 원문란에 남긴다.
+
+
+[^n-iii-02-027]: 대본 위치: Wogihara pp.282–283. 화자: 야쇼미뜨라의 답변; 익명 논사의 대안; 『구사론』 본문 인용.
+
+    바르게 알고 입태한다는 것과 결생심이 염오라는 것은 구별된다. 첫 답변은 어머니에 대한 애착 등을 그 근거로 든다. 이어지는 익명 논사는 전도된 상·승해의 설명을 ‘막 결생한 상태’에 배치한다. 대본 praviśala는 문맥과 인용 대상에 따라 ‘들어가는 이’로 읽었으나, 독립 판본에 의한 교정은 아니다. 전륜왕·독각·불타라는 이름은 입태 당시 이미 그 지위에 있다는 뜻이 아니라 미래의 지위에 따라 붙인 명칭이다.
+
+
+[^n-iii-02-028]: 대본 위치: Wogihara pp.283–284. 화자: 야쇼미뜨라; 『구사론』 본문과 경문 인용의 어구 해설; 문답.
+
+    이 단위의 출산·태내 사망에 관한 표현은 본론의 해당 어구를 풀이한 것으로, 비난하는 표현이라는 야쇼미뜨라의 설명까지 옮겼다. nāḍīvraṇa는 ‘관 모양의 상처’로 옮겼다. 전자본 nāḍī vraṇa iva는 nāḍīvraṇa iva로 이어 읽었다. 바로 뒤 palvala iva와 마찬가지로 몸을 상처에 빗댄 명칭을 설명하는 것으로 해석했으며, 판본 대조로 분절을 확정한 것은 아니다. taruṇavraṇāyamāna와 śastrakṣārāyamāṇa에 관한 설명은 각각 ‘상처처럼 됨’, ‘칼·잿물처럼 됨’이라는 파생어와 복합어의 해설이다. 마지막 인과 논증은 윤회의 최초를 원인 없이 설정할 경우의 귀결을 다루며, 종자와 싹의 예에서는 장소·시간의 한정을 근거로 삼는다.
+
+
+[^n-iii-02-029]: 대본 위치: Wogihara pp.283–284. 화자: 야쇼미뜨라; 『구사론』 앞선 게송 인용.
+
+    pākaja는 본론 현장역의 熟變에 따라 ‘숙변’으로 옮겼다. 불·한랭·열·충격·안근과 그 결과들의 열거를 보존하였으며, 모든 열거항을 언제나 일대일로 대응시키는 설명은 덧붙이지 않았다. nityakāraṇa는 상주하는 원인이므로, 원인 일반의 존재를 부정하는 것으로 읽지 않는다.

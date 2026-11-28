@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "mode": "full",
+  "generated_at_utc": "2026-11-28T10:46:46.439348+00:00",
+  "errors": [],
+  "warnings": [],
+  "chapters": [
+    {
+      "chapter": 1,
+      "expected_units": 177,
+      "source_units": 177,
+      "translation_records": 177,
+      "markdown_units": 177,
+      "markdown_files": 5,
+      "original_fences": 177,
+      "footnote_definitions": 189
+    },
+    {
+      "chapter": 2,
+      "expected_units": 247,
+      "source_units": 247,
+      "translation_records": 247,
+      "markdown_units": 247,
+      "markdown_files": 8,
+      "original_fences": 247,
+      "footnote_definitions": 261
+    },
+    {
+      "chapter": 3,
+      "expected_units": 150,
+      "source_units": 150,
+      "translation_records": 150,
+      "markdown_units": 150,
+      "markdown_files": 7,
+      "original_fences": 150,
+      "footnote_definitions": 162
+    }
+  ],
+  "checks": {
+    "manifest_files_checked": 213,
+    "manifest_excluded_paths": [
+      "references/PACKAGE_MANIFEST.json",
+      "reports/unit_tests.txt",
+      "reports/verification.json"
+    ],
+    "source_xml": "sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.xml",
+    "relative_links_checked": 789
+  },
+  "limitations": [
+    "A pass certifies the checks described here against the supplied files; it does not judge translation meaning, speaker attribution, doctrinal correctness, or textual emendations.",
+    "Source coverage means the observed title-to-colophon range in this electronic XML, not completeness against manuscripts or independent editions.",
+    "Markdown validation supports the generated document format: explicit HTML anchors, inline links, footnotes, blockquotes, and fenced original blocks. External URLs are not contacted.",
+    "The manifest is a local inventory, not a digital signature. Updating both a file and its recorded hash changes the baseline."
+  ],
+  "ok": true,
+  "status": "checks_passed"
+}

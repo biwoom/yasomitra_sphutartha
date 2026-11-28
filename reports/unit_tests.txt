@@ -1,0 +1,19 @@
+test_duplicate_translation_id_is_rejected (test_build_document.BuildDocumentTests.test_duplicate_translation_id_is_rejected) ... ok
+test_missing_unit_is_rejected (test_build_document.BuildDocumentTests.test_missing_unit_is_rejected) ... ok
+test_original_and_korean_negations_survive_rendering (test_build_document.BuildDocumentTests.test_original_and_korean_negations_survive_rendering) ... ok
+test_broken_toc_fragment (test_validation.ValidationTests.test_broken_toc_fragment) ... ok
+test_changed_bytes_fail_original_manifest (test_validation.ValidationTests.test_changed_bytes_fail_original_manifest) ... ok
+test_complete_fixture_passes (test_validation.ValidationTests.test_complete_fixture_passes) ... ok
+test_duplicate_toc_link_is_rejected (test_validation.ValidationTests.test_duplicate_toc_link_is_rejected) ... ok
+test_duplicate_translation_record (test_validation.ValidationTests.test_duplicate_translation_record) ... ok
+test_dynamic_boundaries_and_input_protection (test_validation.ValidationTests.test_dynamic_boundaries_and_input_protection) ... ok
+test_korean_negation_loss_is_text_mismatch (test_validation.ValidationTests.test_korean_negation_loss_is_text_mismatch) ... ok
+test_mac_filenames_and_finder_metadata (test_validation.ValidationTests.test_mac_filenames_and_finder_metadata) ... ok
+test_missing_footnote_definition (test_validation.ValidationTests.test_missing_footnote_definition) ... ok
+test_missing_translation_record (test_validation.ValidationTests.test_missing_translation_record) ... ok
+test_sanskrit_negation_loss_is_text_mismatch_not_semantic_analysis (test_validation.ValidationTests.test_sanskrit_negation_loss_is_text_mismatch_not_semantic_analysis) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.287s
+
+OK
