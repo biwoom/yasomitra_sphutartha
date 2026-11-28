@@ -1,0 +1,616 @@
+# 야쇼미뜨라 『명료한 뜻풀이』 제5 분별수면품
+
+## 02. 오견·전도·만의 해설
+
+원문·한국어 대역 | V.7–11 | Wogihara pp.450–458.[^edition]
+
+원문 뒤에 한국어 번역을 배치하였다.[^method]
+
+---
+
+<a id="section-02-1"></a>
+
+## 02.1 오견의 뜻과 견취·계금취의 명칭 풀이 — V.7
+
+<a id="unit-v-02-001"></a>
+
+### 02.1.1 오견의 뜻과 견취·계금취의 명칭 풀이[^n-v-02-001]
+
+**원문**
+
+```original
+(V.7) etatpūrvako hi teṣv ātmagrāha iti. nityapiṇḍasaṃjñāpūrvakaḥ. sarvaiveti. paṃcaprakārāpi. satkāya
+iti. paṃcasūpādānaskandheṣu. sarvaiva hi viparītadṛṣṭisvabhāvapravṛttā dṛṣṭiḥ mithyādṛṣṭiḥ
+satkāyadṛṣṭyādikā mithyopanidhyānāt. anyās tu samāropikā iti. katham ucchedadṛṣṭiḥ samāropikā. bāhulika
+eṣa nirdeṣaḥ. āryaḥ prahīṇatvād iti. tyaktatvāt. ohāk tyāga ity etasya dhātor grahaṇāt. ādiśabdalopaḥ
+kṛta iti. dṛṣṭyādīnām upādānaskaṃdhānāṃ paratvena pradhānatvenāmarśo dṛṣṭiparāmarśa iti.
+paraśabdaprayogeṇa cāyam atiśayārtho [Tib. 111a] labhyata ity ācāryasaṃghabhadraḥ. ahetau hetudṛṣṭir iti.
+duḥkhadarśanaprahātavya ucyate. amārge ca mārgadṛṣṭir iti. mārgadarśanaprahātavyaḥ. śīlavratamātrakam
+iti. śīlavratam api bauddhānāṃ mokṣaprāptaye bhavati. na tu tanmātrakam ity atas tadanyeṣāṃ dṛṣṭiḥ.
+atrāpi kila ādiśabda iti. śīlavratādiparāmarśaḥ. śīlavrataparāmarśaḥ. kiṃ kāraṇaṃ. śīlavrataṃ hi
+rūpaskaṃdhasaṃgṛhītam. ato 'nyaskandhagrahaṇārtham ādiśabda iti.
+```
+
+**한국어 번역**
+
+‘그것들에서 자아를 취하는 데에는 이것이 선행하기 때문이다’라고 하였다. 상주한다는 생각과 하나의 덩어리라는 생각이 선행한다는 뜻이다.
+
+‘모든 것’이라고 하였다. 다섯 종류 모두이다. ‘유신에서’라고 하였다. 오취온에서라는 뜻이다. 전도된 견해의 자성으로 일어나는 모든 견해, 곧 유신견 등은 사견이다. 그릇되게 살피기 때문이다.
+
+‘그러나 다른 것들은 증익하는 견해이다’라고 하였다. [문] 단견이 어떻게 증익하는 견해인가? [답] 이것은 대다수의 경우에 따라 한 설명이다.
+
+‘성자들에 의해 끊어졌기 때문에’라고 하였다. 버려졌기 때문이라는 뜻이다. ‘ohāk tyāga’, 곧 버림을 뜻하는 이 어근을 취한 것이기 때문이다.
+
+‘등이라는 말을 생략하였다’라고 하였다. 견 등을 비롯한 취온을 최상으로, 가장 뛰어난 것으로 집착하는 것이 견취이다. 논사 중현은 para라는 말을 사용함으로써 이와 같은 탁월함의 뜻을 얻는다고 한다.
+
+‘인이 아닌 것에 대해 인이라는 견해를 갖는 것’이라고 하였다. 이것은 견고소단이라고 한다. ‘도가 아닌 것에 대해 도라는 견해를 갖는 것’이라고 하였다. 이것은 견도소단이다.
+
+‘계금만을’이라고 하였다. 불교도들의 계금도 해탈을 얻기 위한 것이다. 그러나 그것만으로 [해탈을 얻는 것은] 아니므로, [계금만으로 해탈한다는 것은] 그들과 다른 이들의 견해이다.
+
+‘여기서도 등이라는 말이 [생략되었다]고 한다’라고 하였다. 계금 등에 대한 집착이 계금취이다. 무슨 이유인가? 계금은 색온에 포함되므로, 다른 온들도 취하기 위해 등이라는 말을 [두는 것]이다.
+
+---
+
+<a id="section-02-2"></a>
+
+## 02.2 계금취를 견고소단·견도소단으로 나누는 근거에 대한 문답 — V.8
+
+<a id="unit-v-02-002"></a>
+
+### 02.2.1 계금취를 견고소단·견도소단으로 나누는 근거에 대한 문답[^n-v-02-002]
+
+**원문**
+
+```original
+(V.8) kasmād ayaṃ na samudayadarśanaprahātavya iti. hetau vipratipannatvād ity abhiprāyaḥ. tatkṛto 'pi
+kāraṇābhiniveśa iti. nityaikātmakartṛgrāhakṛto 'pīty arthaḥ. tata eva prahīyata iti. duḥkhadarśanād eva
+prahīyate. yas tarhi jalāgnipraveśādibhiḥ svargopapattiṃ paśyati. śīlavratena vā śuddhim iti. nāyaṃ
+tatkṛtaḥ kāraṇābhiniveśaḥ. kathaṃ duḥkhadarśanāt prahīyate. tasmāt samudayadarśanaprahātavyaḥ evāyaṃ
+bhaviṣyatīty abhiprāyāḥ. vaibhāṣika āha. so 'pi duḥkhadarśanaprahātavya iti vistaraḥ duḥkhe
+vipratipannatvād iti vaibhāṣikāḥ. kathaṃ ca punar duḥkhe vipratipannaḥ. [Tib. 111b] tena svargagamanāc
+chuddhidarśanād vā. atiprasaṃga iti vistareṇācāryaḥ. sarveṣāṃ sāsravālaṃbanānāṃ adṛṣṭisvabhāvānāṃ ca
+duḥkhādidarśanaprahātavyānāṃ (Abhidh-k-vy 451) duḥkhe vipratipannatvāt. sarvaṃ hi sāsravaṃ vastu duḥkham
+iti duḥkhadarśanaprahātavyaprasaṃgaḥ. tathā ca sati na kaścit samudayādidarśanaprahātavyaḥ syāt. idaṃ
+cāparaṃ vaktavyaṃ. kīdṛśo vānyaḥ śīlavrataparāmarśo mārgadarśanaprahātavyaḥ sa vaktavyaḥ. yo 'pi hi
+gośīlādinā śudhyati yāvat sukhaduḥkhavyatikramaṃ cānuprāpnotīti paśyati. tasyāpy ayam akāraṇaṃ kāraṇataḥ
+pratyetīti duḥkhadarśanaprahātavyaḥ śīlavrataparāmarśa iti paṭhyeta. vaibhāṣika āha. yo
+mārgadarśanaprahātavyālaṃbana iti. yo mārgadarśanaheyān aṣṭau mithyādṛṣṭyādīn ālaṃbate. sa
+mārgadarśanaprahātavyaḥ śīlavataparāmarśa iti. so 'pi hi nāma duḥkhe vipratipanna ity ācāryaḥ.
+mithyādṛṣṭyādayo hi mārgadarśanaprahātavyā aṣṭāv anuśayaḥ śīlavrataparāmarśasyālambanaṃ. te ca
+sāsravatvād duḥkhasatyasaṃgṛhītāḥ. tatra ca sa vipratipanna iti. duḥkhadarśanaprahātavya eva syād [Tib.
+112a] ity abhiprāyaḥ. yasya ceti vistaraḥ. yasya ca pudgalasya nāsti mārga iti mārgālaṃbanā
+mithyādṛṣṭirasti vicikitsā vā. sa pudgalo nāsti mokṣamārga iti paśyan. vicikitsan vā. kim asti mārgaḥ.
+nāstīti saṃdihyan. kathaṃ tayā mithyādṛṣṭyā śuddhiṃ pratyeṣyati pratipatsyate etayā mithyādṛṣṭyā etayā vā
+vicikitsayeti. mithyādṛṣṭivicikitsāyogād eva hi tasya śuddhipratipattir nāsti. athānyam iti vistaraḥ.
+athānyaṃ sāṃkhyādiparikalpitaṃ mokṣamārgaṃ parāmṛśya gṛhītvā. eṣa mokṣamārgo bauddhīyo nāstīty āha. so
+'pīti. tīrthikaḥ. tenaivānyena sāṃkhyādiparikalpitena śuddhiṃ pratyeti. na tayā mithyādṛṣṭyeti kṛtvā.
+tasyāpy asau śīlavrataparāmarśo mārgadarśanaprahātavyālaṃbano na sidhyati. kiṃ tarhi.
+sāṃkhyādiparikalpitamārgālaṃbana eveti ayaṃ cānyo doṣaḥ. yaś cāpīti vistaraḥ. yaś cāpi mithyādṛṣṭikaḥ
+samudayanirodhadarśanaprahātavyayā mithyādṛṣṭyā śuddhiṃ pratyeti. sa kasmān na taddarśanaheyaḥ. sa
+śīlavrataparāmarśaḥ kasmān na samudayanirodhadarśanaheya ity arthaḥ. tasmāt parīkṣya eṣo 'rtha iti.
+yasmād ayaṃ duḥkhadarśanaprahātavyaḥ śīlavrataparāmarśo na saṃbhavati. mārgadarśanaprahātavyaś ca.
+atiprasaṃgādidoṣāt [Tib. 112b] tasmāt parīkṣya eṣo 'rthaḥ. śīlavrataparāmarśo duḥkhadarśanaprahātavyaḥ
+mārgadarśanaprahātavyaś ceti. tad idam ācāryeṇa saṃśayāvadyaṃ kṛtaṃ. na svamataṃ darśitaṃ.
+```
+
+**한국어 번역**
+
+‘이것은 왜 견집소단이 아닌가?’라고 하였다. 인에 대해 그릇되게 이해한 것이기 때문이라는 취지이다.
+
+‘그것에서 생긴 인에 대한 집착도’라고 하였다. 상주하고 하나인 자아이며 행위자라고 취하는 데서 생긴 집착이라는 뜻이다. ‘바로 그것에 의해 끊어진다’라고 하였다. 고제를 봄으로써만 끊어진다는 뜻이다.
+
+[문] ‘그렇다면 물이나 불에 들어가는 일 등에 의해 천상에 태어난다고 보거나, 계금으로 청정해진다고 보는 이는’이라고 하였다. 이러한 인에 대한 집착은 그것에서 생긴 것이 아니다. 어떻게 고제를 봄으로써 끊어지는가? 따라서 이것은 바로 견집소단일 것이라는 취지이다.
+
+[비바사사의 답] 비바사사는 ‘그것도 견고소단이다’ 이하를 말한다. 비바사사들은 ‘고제에 대해 그릇되게 이해했기 때문이다’라고 한다. 어떻게 고제에 대해 그릇되게 이해한 것인가? 그것으로 천상에 간다거나 청정해진다고 보기 때문이다.
+
+[세친의 반박] 논사는 ‘지나치게 확대되는 오류가 있다’ 이하를 말한다. 견을 자성으로 하지 않는 것들도 포함하여, 유루법을 소연으로 삼고 고제 등을 봄으로써 끊어지는 모든 [번뇌]가 고제에 대해 그릇되게 이해한 것이기 때문이다. 유루인 사(事)는 모두 고이므로, [그 번뇌들은 모두] 견고소단이라는 귀결이 생긴다. 그렇다면 견집소단 등인 것은 아무것도 없어야 한다.
+
+또한 다음을 말해야 한다. ‘그렇다면 어떤 다른 계금취가 견도소단인가?’ 바로 그것을 말해야 한다. 우계(牛戒) 등으로 청정해진다고 보고, 나아가 즐거움과 괴로움을 초월한 상태에 이른다고 보는 이에게도, ‘이 사람은 인이 아닌 것을 인이라고 이해한다. 이것은 견고소단인 계금취이다’라고 읽어야 할 것이다.
+
+[비바사사의 답] 비바사사는 ‘견도소단인 것을 소연으로 삼는 것이다’라고 한다. 견도소단인 사견 등 여덟 [수면]을 소연으로 삼는 계금취가 견도소단이라는 것이다.
+
+[세친의 반박] 논사는 ‘그것도 실로 고제에 대해 그릇되게 이해한 것이다’라고 한다. 견도소단인 사견 등 여덟 수면은 계금취의 소연이며, 그것들은 유루이므로 고제에 포함된다. 그런데 그 계금취는 그것들에 대해 그릇되게 이해한 것이다. 따라서 그것은 바로 견고소단이어야 한다는 취지이다.
+
+‘또한 어떤 이에게’ 이하를 말한다. 어떤 보특가라에게 ‘도는 없다’라는, 도를 소연으로 삼는 사견이나 의(疑)가 있다고 하자. 그 보특가라는 해탈도가 없다고 보거나, 또는 ‘도가 있는가, 없는가?’라고 의심하면서, 어떻게 그 사견을 통해 청정해진다고 이해하고 인정하겠는가? 어떻게 그 사견이나 그 의를 통해 [청정해진다고 하겠는가]? 사견과 의를 지니고 있기 때문에, 그에게는 바로 [그것들에 의한] 청정을 인정하는 일이 없다.
+
+‘그렇지 않고 다른 것을’ 이하를 말한다. 수론 등이 분별하여 세운 다른 해탈도를 취하여, ‘이 불교의 해탈도는 없다’라고 말한다고 하자. ‘그도’라는 것은 외도이다. 그는 바로 그 다른 것, 곧 수론 등이 분별하여 세운 [도]를 통해 청정해진다고 이해하는 것이지, 그 사견을 통해 [청정해진다고 이해하는 것]은 아니다. 그러므로 그에게도 그 계금취가 견도소단인 것을 소연으로 삼는다는 점은 성립하지 않는다. 무엇을 소연으로 삼는가? 수론 등이 분별하여 세운 도를 소연으로 삼을 뿐이다. 이것이 또 다른 허물이다.
+
+‘또한 어떤 이가’ 이하를 말한다. 사견을 가진 이가 견집소단이나 견멸소단인 사견을 통해 청정해진다고 이해한다면, 그 [계금취]는 왜 그 [제]를 봄으로써 끊어지는 것이 아닌가? 그 계금취가 왜 견집소단이나 견멸소단이 아닌가라는 뜻이다.
+
+‘따라서 이 뜻은 검토해야 한다’라고 하였다. 지나치게 확대되는 오류 등 때문에, 이 계금취를 견고소단으로 설정하는 것도 견도소단으로 설정하는 것도 [앞의 설명대로는] 성립하지 않는다. 따라서 계금취가 견고소단이며 견도소단이라는 이 뜻은 검토해야 한다. 논사는 이처럼 [그 설명에] 의심할 만한 흠이 있음을 드러낸 것이며, 자기 견해를 제시한 것은 아니다.
+
+<a id="unit-v-02-003"></a>
+
+### 02.2.2 유가사의 백이십팔 번뇌설을 염두에 두었다는 별해[^n-v-02-003]
+
+**원문**
+
+```original
+anya āhur yogācāramatim apekṣyaivaṃ kṛtaṃ. yogācārā hy aṣṭāviṃśatyuttaraṃ kleśaśataṃ varṇayaṃti. yathaiva
+hi duḥkhadarśanaprahātavyā ime daśānuśayā bhavaṃti. satkāyadṛṣṭiḥ. aṃtagrāhadṛṣṭiḥ. mithyādṛṣṭiḥ.
+dṛṣṭiparāmarśaḥ. (Abhidh-k-vy 452) śīlavrataparāmarśaḥ. vicikitsā. rāgaḥ. pratighaḥ. mānaḥ. avidyā ceti.
+tathaiveme daśa samudayadarśanaprahātavyāḥ. tathaiva ca daśa nirodhadarśanaprahātavyāḥ. daśa
+mārgadarśanaprahātavyā iti. catvāriṃśat kāmāvacarā darśanaheyā bhavaṃti. bhāvanāheyās tu ṣaṭ. akalpikā
+satkāyadṛṣṭiḥ. ucchedadṛṣṭiḥ. sahajo rāgaḥ. pratighaḥ. mānaḥ. avidyā ceti. ṣaṭcatvāriṃśat kāmavācarā
+anuśayā bhavaṃti. rūpāvacarās tv ekacatvāriṃśad eta eva pratighavarjyāḥ. yathā rūpāvacarāḥ. evam
+ārūpyāvacarā iti.
+```
+
+**한국어 번역**
+
+다른 이는 유가사들의 견해를 염두에 두고 이와 같이 한 것이라고 말한다. 유가사들은 백이십팔 가지 번뇌를 설명하기 때문이다.
+
+견고소단에는 유신견·변집견·사견·견취·계금취·의·탐·진·만·무명이라는 이 열 가지 수면이 있다. 그와 똑같이 견집소단에도 이 열 가지가 있고, 견멸소단에도 열 가지가 있으며, 견도소단에도 열 가지가 있다. 따라서 욕계에 속하는 견소단은 마흔 가지이다.
+
+수소단은 여섯 가지이다. 분별에 의하지 않는 유신견, 단견, 구생의 탐, 진, 만, 무명이다. 따라서 욕계에 속하는 수면은 마흔여섯 가지이다.
+
+색계에 속하는 것은 바로 이 가운데 진을 제외한 마흔한 가지이다. 무색계에 속하는 것도 색계에 속하는 것과 같다.
+
+<a id="unit-v-02-004"></a>
+
+### 02.2.3 계금취를 견고·견도소단으로 한정하는 해명과 중현의 논증[^n-v-02-004]
+
+**원문**
+
+```original
+atra kaścit samādhim āha. yad uktam atiprasaṃgaḥ sarveṣāṃ sāsravālaṃbanānāṃ duḥkhe vipratipannatvād iti.
+atra brūmaḥ nātiprasaṃgaḥ. duḥkhādimukhena vipratipatteḥ. yady api sāsravālaṃbanā [Tib. 113a]
+duḥkhasatyavipratipannāḥ. tathāpi tu kecid duḥkhamukhena vipratipannāḥ. kecit samudayamukhena. kecin
+nirodhavipratipannavipratipannāḥ. kecin mārgavipratipannavipratipannāḥ. tatra ye duḥkhamukhena duḥkhe
+vipratipannāḥ. te duḥkhadarśanaprahātavyāḥ. śīlavrataparāmarśaś ca duḥkhamukhena duḥkhe vipratipanno
+nityātmagrahaṇāt. tasmād duḥkhadarśanaprahātavyaḥ. yas tu mārgavipratipannavipratipannaḥ. tadyathā
+sāṃkhyanirgraṃthādayaḥ svaparikalpitaṃ mārgaṃ gṛhītvā nāsti bauddhānāṃ mokṣamārga iti mithyādṛṣṭim
+utpādayaṃti. tāṃ ca mithyādṛṣṭiṃ śīlavrataparāmarśo 'grataḥ paśyati. ayam eṣāṃ śīlavrataparāmarśo
+mārgadarśanaprahātavyaḥ. mārgavipratipannavipratipannatvāt. nāsti tu sa śīlavrataparāmarśaḥ yaḥ
+samudayamukhena vipratipadyeta. nāpi yo nirodhamukhena vipratipannavipratipannaḥ syāt. tasmād
+duḥkhamārgadarśanaprahātavya eva śīlavrataparāmarśa iti. kathaṃ punaḥ samudayanirodhamukhena na
+vipratipadyate. atrācāryasaṃghabhadra āha. [Tib. 113b] śūlavrataparāmarśaḥ
+samudayanirodhadarśanaprahātavyaḥ. taccharīrānupapatteḥ. akāraṇe hi kāraṇabhiniveśaḥ. amārge ca
+mārgābhiniveśeḥ. śīlavrataparāmarśaśarīraṃ. samudayāpavādikāyāṃ mithyādṛṣṭyāṃ śuddhyabhiniveśe nanv
+ākasmikāj janmadarśanam asya syāt. kvacid api kāraṇabuddhyabhāvāt. duḥkhasamudayayor hi dravyato
+'vyatirekāt. īśvarādiskandhā api tenāpoditāḥ syuḥ. nirodhāpavādikāyāṃ tu mithyādṛṣṭau śuddhipratyāgamanān
+nirodhopāyakalpanaiva na saṃbhavati. kathaṃ nāsti nirodha iti taddarśanapṛṣṭhena tadupāyakalpanā vyarthā
+bhavet. evaṃ ca śīlavrataparāmarśaśarīrānupapattiḥ. mārgadarśanaprahātavyo 'pi śīlavrataparāmarśa evaṃ na
+saṃbhavet. nāsti (Abhidh-k-vy 453) mārga iti darśanapṛṣṭhena mārgaparikalpanānupapatteḥ. yasya hi
+mārgālaṃbanā mithyādṛṣṭir vicikitsā vāsti. sa nāsti mokṣamārga iti paśyan vicikitsan vā kathaṃ tayā
+śuddhiṃ pratyeṣyatīti. upapadyata evasyāryamārgāpavādikāyāṃ mithyādṛṣṭyāṃ śuddhyabhiniveśaḥ. nyāyatas
+tatgrahaṇāt. anyā hi tena mokṣamārgo hṛdi niveśito bhavati. yato 'sya sadbhūtamārgāpavādikāyāṃ
+mithyādṛṣṭau nyāyabuddhir utpadyate. eṣa nyāyo yad anyo mokṣamārgo nāsti. yac ca syān na vety anyaṃ
+mokṣamārgaṃ vicikitsatīti. nyāyato hi śuddhyupāyagrahaṇam upapadyate. yaś cāsāv anyo mokṣamārgas tena
+hṛdi niveśitaḥ. [Tib. 114a] sa naiva tasya mārgadarśanaheyasya śīlavrataparāmarśasya viṣayaḥ.
+svanaikāyikamātrālaṃbanatavāt. atha mataṃ nirodhadarśanaheyo 'pi prayujyate. tatkalpanāsāmarthyāt. anyad
+dhi tena mokṣasthānaṃ hṛdi niveśitaṃ bhavati. yato 'sya sadbhūtamokṣāpavādikāyāṃ mithyādṛṣṭau nyāyato
+grahaṇaṃ. ataḥ samānam etad iti. tan na. nityaśāṃtagrahaṇasāmānyena tadapavāde
+śuddhyabhiniveśānupapatteḥ. dravyādravyasaṃpratipattibhede hi kaścin mokṣopāyam anveṣate. dhruvaṃ
+tasyāsti mokṣa iti niścayaḥ. yasya cāsti mokṣaniścayo dhruvaṃ. tasya tatra nityaśāṃtagrahaṇam. anyathā
+tatra prārthanānupapatteḥ. tatra yathehadhārmikāṇāṃ nivāṇe dravyādravyasaṃpratipattibhedo 'pi
+nityaśāṃtagrahaṇasāmānyāt tadapavāde doṣo darśanam eva. yenapi kiṃcin mokṣasthānaṃ hṛdi niveśitaṃ syāt.
+tasyāpi nityaśāṃtagrahaṇasāmānyān mokṣāpavāde nyāyagrahaṇam upapadyate. bhinnā hi śīlavratādayaḥ
+svabhāvataś cākārataś cāryamārgāt. nāsti tu nityaśāṃtagrahaṇabheda iti. nāsti kalpanāsāmānyaṃ. ato
+mārgadarśanaprahātavya eva śīlavrataparāmarśaḥ saṃbhavati. na nirodhadarśanaprahātavya iti. iha [Tib.
+114b] sīlavrataparāmarśo dviprakāra iṣyate ābhidharmikaiḥ. tatra kīdṛśaḥ śīlavrataparāmarśo
+duḥkhadarśanaprahātavyo vyavasthāpyate. kīdṛo mārgadarśanaprahātavyaḥ. yo 'pihi gośīlādinā śudbhiṃ
+pratyeti. so 'py amārge mārgaṃ paśatīti. yaḥ śīlavratādiduḥkhālaṃbanaḥ śīlavrataparāmarśaḥ. sa
+duḥkhadarśanaprahātavyaḥ. yo mārgavipratipattyālaṃbanaḥ. sa mārgadarśanaprahātavyaḥ. yaḥ
+śīlavratādyālaṃbanaḥ. sa na mārgavipratipattiḥ. tathā na bādhate. yathā mārgavipratipattyālaṃbanaḥ.
+yasmāc chīlavratādyālaṃbana audārikaḥ. na dūragataḥ na dṛḍhāśayaḥ alpayatnaghātyaḥ. tadviparyayān
+mārgavipratipattyālaṃbana iti.
+```
+
+**한국어 번역**
+
+여기서 어떤 이는 다음과 같은 해명을 제시한다.
+
+‘과도한 귀결이다. 유루법을 소연으로 하는 모든 [번뇌]가 고를 잘못 이해하기 때문이다’라고 한 데 대해 우리는 다음과 같이 말한다. 과도한 귀결은 없다. 고 등의 측면에서 잘못 이해하기 때문이다. 유루법을 소연으로 하는 [번뇌]들이 고제를 잘못 이해하더라도, 어떤 것은 고의 측면에서 잘못 이해하고, 어떤 것은 집의 측면에서 잘못 이해하며, 어떤 것은 멸을 잘못 이해하는 [번뇌]에 대해 잘못 이해하고, 어떤 것은 도를 잘못 이해하는 [번뇌]에 대해 잘못 이해한다.
+
+그 가운데 고의 측면에서 고를 잘못 이해하는 것들은 견고소단이다. 계금취는 상(常)·아(我)로 취하기 때문에 고의 측면에서 고를 잘못 이해한다. 그러므로 견고소단이다.
+
+한편 도를 잘못 이해하는 [견해]에 대해 잘못 이해하는 [계금취]는 다음과 같다. 이를테면 수론파·니르그란타 등은 자신들이 설정한 도를 취한 뒤 ‘불교도들의 해탈도는 없다’는 사견을 일으킨다. 계금취는 그 사견을 최상이라고 본다. 이것이 그들의 견도소단인 계금취이다. 도를 잘못 이해하는 [견해]에 대해 잘못 이해하기 때문이다. 그러나 집의 측면에서 잘못 이해하는 계금취는 없고, 멸의 측면에서 잘못 이해하는 [견해]에 대해 잘못 이해하는 계금취도 없다. 그러므로 계금취는 오직 견고소단·견도소단이다.
+
+[문] 그런데 어째서 집과 멸의 측면에서는 잘못 이해하지 않는가?
+
+이에 대해 논사 중현은 말한다.
+
+[중현] 계금취는 견집소단·견멸소단이 아니다. 그 자체가 성립하지 않기 때문이다. 원인이 아닌 것에 원인이라고 집착하고, 도가 아닌 것에 도라고 집착하는 것이 계금취의 자체이다. 집을 부정하는 사견에 청정하다고 집착한다면, 그에게는 [모든 것이] 원인 없이 생겨난다는 견해가 있게 되지 않겠는가? 어디에서도 원인이라는 인식이 없기 때문이다. 고와 집은 실체상 별개가 아니므로, 자재천 등의 온들 역시 그에 의하여 부정되고 말 것이다.
+
+멸을 부정하는 사견에서 청정을 인정한다면, 멸의 방편이라는 구상 자체가 성립하지 않는다. 어째서인가? ‘멸은 없다’는 그 견해에 뒤이어 그 멸의 방편을 구상하는 것은 무익해지고 말 것이기 때문이다. 이와 같이 계금취의 자체가 성립하지 않는다.
+
+[문] 그렇다면 견도소단인 계금취도 이와 같이 성립하지 않을 것이다. ‘도는 없다’는 견해에 뒤이어 도를 구상하는 것은 성립하지 않기 때문이다. 도를 소연으로 하는 사견이나 의(疑)가 있는 이는 ‘해탈도는 없다’고 보거나 의심하는데, 어떻게 그것에 의하여 청정해진다고 인정하겠는가?
+
+[답] 그에게 성도를 부정하는 사견에 대한 청정의 집착이 성립하는 것은 타당하다. 그것을 이치에 맞는다고 취하기 때문이다. 그는 다른 해탈도를 마음에 두고 있다. 그 때문에 참된 도를 부정하는 사견에 대해 이치에 맞는다는 인식을 일으킨다. ‘다른 해탈도는 없다는 것이 이치에 맞다’는 것이다. 또한 ‘있을까, 없을까’ 하며 다른 해탈도를 의심한다. 이치에 맞는다고 보아 청정의 방편으로 취하는 것은 성립하기 때문이다.
+
+그런데 그가 마음에 두고 있는 바로 그 다른 해탈도는 견도소단인 그 계금취의 대상이 결코 아니다. [그 계금취는] 오직 자신과 같은 부(部)에 속하는 것만을 소연으로 하기 때문이다.
+
+[문] 견멸소단인 [계금취]에도 적용할 수 있다고 생각한다면 어떠한가? 그와 같이 구상할 수 있기 때문이다. 그는 다른 해탈처를 마음에 두고 있다. 그 때문에 참된 해탈을 부정하는 사견을 이치에 맞는다고 취한다. 그러므로 이 경우도 동일하다.
+
+[답] 그렇지 않다. 영원하고 고요한 것으로 취한다는 점이 공통되므로, 그것을 부정하는 [견해]에 청정하다고 집착하는 것은 성립하지 않기 때문이다. 실체로 인정하는가 실체가 아닌 것으로 인정하는가 하는 차이가 있더라도, 누군가 해탈의 방편을 찾는다면 그는 반드시 ‘해탈이 있다’는 확신을 지닌다. 해탈에 대한 확신을 지닌 이는 반드시 그것을 영원하고 고요한 것으로 취한다. 그렇지 않으면 그것을 바라는 일이 성립하지 않기 때문이다.
+
+이를테면 이 [불교의] 법을 따르는 이들은 열반을 실체로 인정하는가 실체가 아닌 것으로 인정하는가 하는 차이가 있어도, 영원하고 고요한 것으로 취한다는 점은 공통되므로 그것을 부정하는 데 허물이 있다고 본다. 어떤 해탈처든 마음에 둔 이 역시 영원하고 고요한 것으로 취한다는 점이 공통되므로, 해탈을 부정하는 [견해]를 이치에 맞는다고 취하는 것은 성립하지 않는다. 계·금행 등은 자성과 행상 모두에서 성도와 다르지만, 영원하고 고요한 것으로 취하는 데에는 차이가 없기 때문이다. 그러므로 두 구상이 같지는 않다. 따라서 견도소단인 계금취는 성립하지만 견멸소단인 계금취는 성립하지 않는다.
+
+[문] 여기서 아비달마논사들은 계금취를 두 종류로 인정한다. 그 가운데 어떤 계금취를 견고소단으로 설정하고, 어떤 계금취를 견도소단으로 설정하는가? 소의 계행(牛戒) 등으로 청정해진다고 인정하는 이 역시 도가 아닌 것을 도라고 보기 때문이다.
+
+[답] 계·금행 등 고를 소연으로 하는 계금취는 견고소단이고, 도를 잘못 이해하는 [견해]를 소연으로 하는 것은 견도소단이다. 계·금행 등을 소연으로 하는 것은 도를 [직접] 잘못 이해하는 것이 아니다. 도를 잘못 이해하는 [견해]를 소연으로 하는 것만큼 [도에 대한 바른 이해를] 방해하지 않는다. 계·금행 등을 소연으로 하는 것은 거칠고, 멀리까지 나아가지 않았으며, 의요가 견고하지 않고, 적은 노력으로 제거할 수 있기 때문이다. 도를 잘못 이해하는 [견해]를 소연으로 하는 것은 그 반대이다.
+
+---
+
+<a id="section-02-3"></a>
+
+## 02.3 네 전도의 자성과 아견·아소견의 관계 — V.9
+
+<a id="unit-v-02-005"></a>
+
+### 02.3.1 네 전도의 자성과 아견·아소견의 관계[^n-v-02-005]
+
+**원문**
+
+```original
+(V.9) dṛṣṭitrayād viparyāsacatuṣkam iti. dṛṣṭitrayasvabhāvā viparyāsā iti darśayati. satkāyadṛṣṭer
+ātmadṛṣṭir ātmaviparyāsa (Abhidh-k-vy 454) iti. nātmīyadṛṣṭir ity abhiprāyaḥ. sakalety apara iti. sakalā
+satkāyadṛṣṭiḥ ātmadṛṣṭir ātmīyadṛṣṭiś cātmaviparyāsa ity arthaḥ. vaibhāṣika āha. katham ātmīyadṛṣṭir
+viparyāsa iti. na hy ātmīyaviparyāsa ity ucyate. kathaṃ ca na bhavitavyam iti paraḥ. viparyāsasūtrād iti
+vaibhāṣikaḥ. [Tib. 115a] anātmani ātmeti viparyāsa iti sūtravacanāt. na punar ātmīya iti. asty evaṃ
+sūtranirdeśaḥ. na punar asāv ātmadṛṣṭer arthāṃtarabhūtā. kathaṃ kṛtvā. ātmānam eva tatra
+paṃcopādānaskaṃdheṣu vāśinaṃ paśyann ātmīyaṃ paśyatīti. na kevalam ātmānaṃ paśyaty ātmīyam api paśyatīty
+arthaḥ. ātmadṛṣṭir evāsau dvimukhīti. ātmātmīyamukhī ekā dravyato 'stīti ahaṃkāramamakāramukhadvayavatīty
+arthaḥ. athāham ity etasmāt prathamanirdiṣṭān mameti ṣāṣṭhīnirdiṣṭaṃ dṛṣṭyaṃtaraṃ syāt. mayā mahyam ity
+etad api syāt. dṛṣṭyaṃtaram iti prakṛtaṃ. mayeti tṛtīyānirdeśān mahyam ity ca caturthīnirdeśāt. aniṣṭaṃ
+caitat. tasmāt sakaleti siddhaṃ. kasmād anye kleśā na viparyāsā iti.
+satkāyadṛṣṭyaṃtagrāhadṛṣṭiparāmarśebhyo 'nye ucchedamithyādṛṣṭiśīlavrataparāmarśarāgādayaḥ. tribhiḥ
+kāraṇair iti. viparītanitīraṇasamāropair viparyāsānāṃ vyavasthānaṃ. yatraitāni samastāni kāraṇāni saṃti.
+te viparyāsāḥ sthāpitāḥ. yatra tu na samastāni. te na viparyāsā ity uktaṃ bhavati.
+tanmātraśuddhyālaṃbanād [Tib. 115b] iti. yasmāc chīlavratamātreṇa śuddhir ity ālaṃbate nitīrayati. tasmān
+naikāntaviparyastaḥ śīlavrataparāmarśaḥ. na hi śīlavrataṃ śuddhikāraṇaṃ na bhavati. kevalaṃ tu na
+bhavatīti. katham asya samāropakatvaṃ. tanmātreṇa śuddhikāraṇabhāvasamāropāt.
+```
+
+**한국어 번역**
+
+‘세 견으로부터 네 전도가 [성립한다]’고 하였다. 전도들이 세 견을 자성으로 한다는 것을 나타낸다.
+
+‘유신견 가운데 아견이 아전도이다’라고 하였다. 아소견은 아니라는 뜻이다. ‘전부이다’라고 다른 이는 말한다. 유신견 전부, 곧 아견과 아소견이 아전도라는 뜻이다.
+
+[비바사사] 어떻게 아소견이 전도인가? 아소전도라고는 말하지 않기 때문이다.
+
+[상대 논사] 어찌하여 전도가 아니어야 하는가?
+
+[비바사사] 전도를 설하는 경 때문이다. 경에서 ‘무아인 것을 자아라고 하는 전도’라고 말했으며, 다시 ‘자아의 것이라고 하는 [전도]’라고는 말하지 않았기 때문이다.
+
+[상대 논사] 경에서 그렇게 설한 것은 맞다. 그러나 그 [아소견]이 아견과 별개의 것은 아니다.
+
+[문] 어떻게 그러한가?
+
+[답] 바로 자아가 그곳, 곧 오취온에서 지배력을 갖는다고 보면서 자아의 것을 본다. 자아만 보는 것이 아니라 자아의 것도 본다는 뜻이다.
+
+‘바로 그 아견이 두 방면을 지닌다’고 하였다. 자아와 자아의 것이라는 두 방면을 지니면서 실체로는 하나만 존재한다. ‘나’라고 하는 것과 ‘내 것’이라고 하는 두 방면을 지닌다는 뜻이다.
+
+만일 제1격으로 나타낸 ‘나’와 제6격으로 나타낸 ‘나의 것’이 서로 다른 견이라면, ‘나에 의하여’와 ‘나에게’도 그러해야 한다. ‘서로 다른 견이어야 한다’는 말이 이어진다. ‘나에 의하여’는 제3격의 표현이고, ‘나에게’는 제4격의 표현이기 때문이다. 그러나 이러한 결론은 인정되지 않는다. 따라서 ‘전부이다’라는 것이 성립한다.
+
+‘어째서 다른 번뇌들은 전도가 아닌가?’라고 하였다. 유신견·변집견·견취에서 [전도로 설정된 것들] 이외의 단견·사견·계금취·탐 등을 말한다.
+
+‘세 가지 이유에 의해서이다’라고 하였다. 전도됨·추탁함·증익함에 의하여 전도를 설정한다. 이 이유들을 모두 갖춘 것들은 전도로 설정하지만, 모두 갖추지 않은 것들은 전도가 아니라는 뜻이다.
+
+‘오직 그것에 의한 청정을 소연으로 하기 때문이다’라고 하였다. 오직 계와 금계만으로 청정해진다고 소연으로 삼아 추탁하기 때문이다. 따라서 계금취는 전적으로 전도된 것은 아니다. 계와 금계가 청정의 원인이 되지 않는 것은 아니기 때문이다. 다만 그것만으로는 [청정의 원인이] 되지 않는다.
+
+[문] 그렇다면 어떻게 그것이 증익하는 것인가?
+
+[답] 그것만으로 청정의 원인이 된다고 증익하기 때문이다.
+
+<a id="unit-v-02-006"></a>
+
+### 02.3.2 열두 전도의 견소단·수소단 분류와 일시적 착각의 구별[^n-v-02-006]
+
+**원문**
+
+```original
+yady asaṃtīrako na viparyāsaḥ yat tarhi sūtra uktaṃ. tat kathaṃ. na hi saṃjñā saṃtīrikā nāpi cittaṃ.
+dvādaśa viparyāsā iti. caturṣu viparyāseṣu pratyekaṃ saṃjñācittadṛṣṭiviparyāsā iti. katham ity ucyate.
+anitye nityam iti vistaraḥ evaṃ yāvad anātmany ātmeti. duḥkhe sukham iti saṃjñādṛṣṭacittaviparyāsās
+trayaḥ. aśucau śucīty eta eva trayaḥ. yāvad anātmany ātmeti eta eva traya iti. tatrāṣṭau
+darśanaprahātavyā iti. anitye nityam iti saṃjñācittadṛṣṭiviparyāsās trayaḥ. anātmany ātmeti punas trayaḥ.
+duḥkhe sukham iti dṛṣṭiviparyāsaḥ. aśucau śucīti dṛṣṭiviparyāsa iti. catvāro bhāvanāprahātavyāḥ. katama
+ity āha. daḥkhe ca (Abhidh-k-vy 455) saṃjñācittaviparyāsāv aśucau ceti. duḥkhe sukham iti
+saṃjñācittaviparyāsau dvau. aśucau śucīti saṃjñācittaviparyāsāv aparau dvāv iti catvāraḥ.
+avītarāgasyāryasyeti. [Tib. 116a] srotaāpannasya sakṛdāgāminaś ca. tadviparyāsāv apīti.
+sattvasaṃjñāsamudācārāt sattvacittasamudācārāc ca. tadviparyāsāv api kiṃ neṣyete.
+sattvālaṃbanasaṃjñācittaviparyāsāv api kiṃ neṣyete. ātmaviparyāsāv api kiṃ neṣyete ity abhiprāyaḥ. kiṃ
+kāraṇam ity āhuḥ. na hi striyām ātmani ca vinā sattvasāṃjñayā kāmarāgo yukta iti. tasmād etāv apy
+anātmany ātmeti saṃjñācittaviparyāsau bhāvanāprahātavyāv iti prāptaṃ. vistara iti vacanād evaṃ neyaṃ.
+duḥkhe sukham iti aśucau śucīti yāvad anātmany ātmeti saṃjñāviparyāsaś cittaviparyāso dṛṣṭiviparyāsaḥ
+prahīyata iti. tāsmād dṛṣṭisamutthe eva dṛṣṭisaṃprayukte eva saṃjñācitte viparyāsau nānye.
+nādṛṣṭisaṃprayukte ity arthaḥ. etad uktaṃ bhavati. asty asau saṃjñācittavibhramaḥ. na tu viparyāsaḥ.
+yasmād asau dṛṣṭisamuttho na bhavati. kasmād ity āha. tatkālabhrāṃtimātratvād iti. strīdarśanakāle
+bhrāṃtimātratvād ity abhiprāyaḥ. yasmāt tatkālam eva darśanakālam evāryāṇāṃ bhrāṃtiḥ. tathā mithyājñānaṃ
+bhavati. alātacakracitrayakṣabhrāṃtivat. [Tib. 116b] yathā alāta āśu bhramyamāṇe tatkālamātraṃ cakram iti
+bhrāṃtir utpadyate. na paścāt. citralikhitaṃ ca yakṣaṃ dṛṣṭvā tatkālaṃ bhrāṃtir utpadyate yakṣa iti.
+tadvat. āryasyātra paridhyānān muhūrtaṃ sukhaśucibhrāṃtiḥ sattvabhrāṃtir vā. na tv asau viparyāsaḥ. uktaṃ
+hi bhagavatā dhandhāḥ khalu bhikṣavaḥ śrutavata āryaśrāvakasya smṛtisaṃpramoṣā utpadyaṃte. atha ca punaḥ
+kṣipram evāstaṃ parikṣayaṃ paryādānaṃ gacchaṃtīti.
+```
+
+**한국어 번역**
+
+[문] 추탁하지 않는 것이 전도가 아니라면, 그렇다면 경에서 말한 것은 어떻게 되는가? 상은 추탁하는 것이 아니며 마음도 그러하기 때문이다.
+
+‘열두 전도이다’라고 하였다. 네 전도 각각에 상전도·심전도·견전도가 있다는 것이다.
+
+[문] 어떻게 말하는가?
+
+[답] ‘무상한 것을 항상하다고 함’ 이하를 말하여, 이와 같이 나아가 ‘무아인 것을 자아라고 함’에 이른다. 괴로움을 즐거움이라고 하는 상전도·견전도·심전도라는 세 가지가 있다. 깨끗하지 않은 것을 깨끗하다고 하는 경우에도 바로 이 세 가지가 있다. 나아가 무아인 것을 자아라고 하는 경우에도 바로 이 세 가지가 있다.
+
+[다른 부파의 설명] ‘그 가운데 여덟은 견소단이다’라고 하였다. 무상한 것을 항상하다고 하는 상전도·심전도·견전도의 세 가지, 무아인 것을 자아라고 하는 다시 세 가지, 괴로움을 즐거움이라고 하는 견전도, 깨끗하지 않은 것을 깨끗하다고 하는 견전도이다.
+
+네 가지는 수소단이다.
+
+[문] 어떤 것들인가?
+
+[답] ‘괴로움과 깨끗하지 않은 것에 관한 상전도·심전도이다’라고 말한다. 괴로움을 즐거움이라고 하는 상전도·심전도의 두 가지와, 깨끗하지 않은 것을 깨끗하다고 하는 다른 두 상전도·심전도를 합하여 네 가지이다.
+
+‘아직 이욕하지 않은 성자에게’라고 하였다. 예류자와 일래자를 말한다.
+
+[비바사사의 반박] ‘그것에 관한 두 전도도’라고 하였다. 유정(有情)이라는 상이 현행하고 유정에 관한 마음이 현행하기 때문이다. 그렇다면 그것에 관한 두 전도도 어째서 인정하지 않는가? 유정을 소연으로 하는 상전도·심전도도 어째서 인정하지 않는가? 아전도에 속하는 그 둘도 어째서 인정하지 않는가라는 뜻이다.
+
+어떤 이유인가? 이에 ‘여인과 자기 자신에 대하여 유정이라는 상이 없이 욕탐이 일어난다는 것은 타당하지 않기 때문이다’라고 말한다. 따라서 무아인 것을 자아라고 하는 이 상전도·심전도도 수소단이라는 결론에 이른다.
+
+‘이하를 자세히 설한다’고 하였으므로, 다음과 같이 이어서 이해해야 한다. ‘괴로움을 즐거움이라고 하고, 깨끗하지 않은 것을 깨끗하다고 하며, 나아가 무아인 것을 자아라고 하는 상전도·심전도·견전도가 끊어진다.’
+
+따라서 오직 견에서 생긴 상과 마음, 곧 오직 견과 상응한 상과 마음이 전도이며 그 밖의 것은 아니다. 견과 상응하지 않은 상과 마음을 [전도라고 하는 것은] 아니라는 뜻이다.
+
+이는 다음과 같은 뜻이다. 그와 같은 상과 마음의 미란은 있지만 전도는 아니다. 그것은 견에서 생긴 것이 아니기 때문이다.
+
+[문] 어째서인가?
+
+[답] ‘그때의 착각일 뿐이기 때문이다’라고 말한다. 여인을 보는 때의 착각일 뿐이라는 뜻이다. 성자들에게는 바로 그때, 곧 보는 때에만 착각이 있기 때문이다. 그와 같이 그릇된 인식이 생기니, 불바퀴와 그림 속 야차에 대한 착각과 같다.
+
+이를테면 불붙은 나무를 빠르게 돌리면 바로 그 순간에만 바퀴라고 하는 착각이 생기며, 그 뒤에는 그렇지 않다. 또한 그림으로 그린 야차를 보고 그 순간에 야차라고 하는 착각이 생긴다. 이와 같다는 것이다. 성자는 여기에서 주의가 [그 대상에] 쏠려 잠시 즐겁고 깨끗하다는 착각이나 유정이라는 착각을 일으킨다. 그러나 그것은 전도가 아니다.
+
+실제로 세존께서 다음과 같이 말씀하셨다. ‘비구들이여, 많이 배운 성스러운 성문에게 둔약한 실념들이 생겨나지만, 그것들은 곧 사라지고 다하고 소진된다.’
+
+<a id="unit-v-02-007"></a>
+
+### 02.3.3 아난다와 변자재의 문답 및 유학에게 남는 여덟 상·심전도설[^n-v-02-007]
+
+**원문**
+
+```original
+yady asau saṃjñācittabhramo na viparyāso yat tarhi sthavirānandeneti vistaraḥ. āryeṇa vāgīśena
+sthavirānanda uktaḥ. kāmarāgābhibhūtatvāc cittaṃ me paridahyate. aṃga me gautama brūhi śāṃtitvam
+anukampayeti. āryānandas taṃ pratyāha. viparyāsena saṃjñānāṃ cittaṃ te paridahyate nimittaṃ varjyatāṃ
+tasmāc chubhaṃ rāgopasaṃhitam iti. sa hi srotaāpannaḥ. tasya cānayā gāthayā viparyāsāstitvaṃ paridīpitam
+iti. tasmād iti vistaraḥ. yasmān nikāyāṃtarīyamataṃ vaibhāṣikair āgamena virudhyate. vaibhāṣikamataṃ ca
+nikāyāṃtarīyaiḥ. tasmāt sarva evāṣṭau saṃjñācittaviparyāsāḥ (Abhidh-k-vy 456) śaikṣasyāprahīṇā ity apare.
+kecit tṛtīyapākṣikāḥ. sūtravirodhaṃ ca pariharaṃti. katarasya sūtrasya. yad idaṃ vaibhāṣikaiḥ sūtram
+[Tib. 117a] ānītaṃ. yaś ca śrutavān āryaśrāvaka iti vistareṇa yāvat prahīyata iti. te 'pi cāryasatyānām
+iti vistaraḥ. te 'pi cāṣṭau saṃjñācittaviparyāsā āryasatyānāṃ duḥkhādīnāṃ yathābhūtajñānāt prahīyaṃte. na
+vinā tena yathābhūtajñānena. ity upāyasamākhyānād upāyapravartanān nāsti tasya sūtrasya virodhaḥ. yad
+idam uktam idaṃ duḥkham āryasatyam ayaṃ duḥkhasamudayo 'yaṃ duḥkhanirodhaḥ iyaṃ duḥkhanirodhagāminī
+pratipad āryasatyam iti. tan na darśanamārgam evādhikṛtya. kiṃ tarhi. bhāvanāmārgam apīti. bhāvanāmārgo
+'pi hy anāsravaś caturāryasatyālaṃbana eveti.
+```
+
+**한국어 번역**
+
+[문] 만일 그 상과 마음의 착각이 전도가 아니라면, 그렇다면 ‘상좌 아난다가’ 이하에서 말한 것은 어떻게 되는가?
+
+성자 변자재가 상좌 아난다에게 말하였다.
+
+‘욕탐에 압도되어  
+내 마음이 타오른다.  
+고타마여, 자비를 베풀어  
+내게 고요해지는 법을 말해 주오.’
+
+성자 아난다가 그에게 답하였다.
+
+‘상들의 전도에 의해  
+그대의 마음이 타오른다.  
+그러므로 탐과 결부된  
+아름다운 상(相)을 피하라.’
+
+그는 예류자이다. 그런데 이 게송은 그에게 전도가 있음을 밝혔다.
+
+‘그러므로’ 이하를 [풀이한다]. 다른 부파의 견해를 비바사사들이 성교에 의거하여 반박하고, 비바사사의 견해를 다른 부파의 논사들이 [그와 같이] 반박하기 때문이다. 그러므로 ‘상전도와 심전도 여덟 가지 모두가 유학에게 아직 끊어지지 않았다’고 다른 이들은 말한다. 제3의 입장에 선 어떤 이들이다.
+
+또한 그들은 경과 어긋난다는 문제를 해명한다.
+
+[문] 어떤 경인가?
+
+[답] 비바사사들이 인용한 다음 경이다. ‘많이 배운 성스러운 성문이’ 이하를 자세히 설하여 나아가 ‘끊어진다’고 한 경이다.
+
+‘그것들도 성제들을’ 이하를 [풀이한다]. 그 여덟 상전도와 심전도 역시 고 등의 성제들을 여실히 앎으로써 끊어지며, 그 여실히 앎이 없이는 끊어지지 않는다. 이처럼 방편을 일러 주고 방편을 실천하게 한 것이므로, 그 경과 어긋나지 않는다.
+
+‘이것은 고성제이고, 이것은 고집성제이며, 이것은 고멸성제이고, 이것은 고멸에 이르는 길이라는 성제이다’라고 말한 것은 오직 견도에 관해서만 한 말이 아니다.
+
+[문] 그렇다면 무엇에 관해서인가?
+
+[답] 수도에 관해서도 한 말이다. 무루의 수도 역시 네 성제를 소연으로 하기 때문이다.
+
+---
+
+<a id="section-02-4"></a>
+
+## 02.4 증상만·사만의 차이와 아홉 만류의 두 가지 배대 — V.10
+
+<a id="unit-v-02-008"></a>
+
+### 02.4.1 증상만·사만의 차이와 아홉 만류의 두 가지 배대[^n-v-02-008]
+
+**원문**
+
+```original
+(V.10) pravṛttibhedād iti. ākārabhedād ity arthaḥ. aprāpte viśeṣādhigama iti. samādhisaṃniśritāḥ sāsravāś
+cānāsravāś ca dharmā viśeṣās tasyādhigamaḥ sākṣātkaraṇaṃ viśeṣādhigamaḥ. tasminn aprāpte asaṃmukhīkṛte.
+sa viśeṣādhigamaḥ prāpto mayety abhimānaḥ. aguṇavato guṇavān aham iti. aguṇānvitasya guṇavān aham asmīti
+viparītaviṣayo māno mithyāmānaḥ. mithyāmānābhimānayoḥ kaḥ prativiśeṣaḥ. [Tib. 117b]
+pratilabdhaviśeṣādhigamapratirūpakaguṇasyābhiprāya iti savastuko 'bhimānaḥ. mithyāmānas tu nirguṇasya
+sato guṇavān aham asmīti nirvastukaḥ. mānavidhā iti. mānaprakārāḥ. sadṛśo hīno 'stīti mānavidhā saḍṛśo
+'smīti mānavidhā hīno 'smīti mānavidheti vaktavyaṃ. dṛṣṭisaṃniśritās traya iti. pṛthagjanam adhikṛtya
+dṛṣṭisaṃniśritā ity ucyaṃte. ātmadṛṣṭiḥ pūrvam aham iti. paścād anaṃtaram ime mānāḥ. atimānamānonamānā
+yathākramaṃ ete bhavaṃti. kathaṃ śreyān aham asmīti mānavidhā dṛṣṭisaṃniśrito 'timānaḥ. 'sadṛśo 'smīti
+mānavidhā dṛṣṭisaṃniśrito mānaḥ hīno 'smīti mānavidhā dṛṣṭisaṃniśrita ūnamānaḥ. dvitīyaṃ trayam
+etatprātilaumyena yathākramaṃ neyaṃ. asti me śreyān asti me sadṛśaḥ asti me hīna iti dṛṣṭisaṃniśritā
+ūnamānamānātimānāḥ. tṛtīyaṃ nāsti me śreyān nāsti me sadṛśo nāsti me hīna iti. yathākramaṃ
+dṛṣṭisaṃniśritā mānātimānonamānāḥ. prākaraṇaṃ tu nirdeśaṃ parigṛhyeti. prakaraṇapādanirdeśaḥ. ko 'sau. yo
+'sau pūrvam uktaḥ. hīnād viśiṣṭo 'smi [Tib. 118a] samena vetyādinirdeśaḥ. śreyān asmīti māno 'pi syāt
+hīnāpekṣayā. hīnād viśiṣṭo 'smi samena veti mānalakṣaṇanirdeśāt. atimāno 'py ayaṃ syāt samāpekṣayā. samād
+viśiṣṭo 'smīty atimānalakṣaṇanirdeśāt. mānātimāno 'py ayaṃ syāt visiṣṭāpekṣayā. viśiṣṭād (Abhidh-k-vy
+457) viśiṣṭo 'smīti mānātimānalakṣaṇanirdeśāt.
+```
+
+**한국어 번역**
+
+‘일어나는 방식의 차별 때문에’라고 하였다. 행상의 차별 때문이라는 뜻이다.
+
+‘뛰어난 증득을 얻지 못하였는데’라고 하였다. 삼매에 의지하는 유루·무루의 법들이 뛰어난 법들이다. 그것을 얻음, 곧 현증함이 ‘뛰어난 증득’이다. 그것을 얻지 못하고 현전시키지 못하였는데도 ‘나는 그 뛰어난 증득을 얻었다’라고 생각하는 것이 증상만이다.
+
+‘공덕이 없으면서 나는 공덕을 갖추었다고’라고 하였다. 공덕을 갖추지 못한 이가 ‘나는 공덕을 갖추었다’라고 생각하는, 그릇된 대상을 향한 만이 사만이다.
+
+[문] 사만과 증상만에는 어떤 차이가 있는가?
+
+[답] 증상만은 뛰어난 증득과 비슷한 공덕을 이미 얻은 이의 생각이므로 근거가 있다. 그러나 사만은 공덕이 없으면서 ‘나는 공덕을 갖추었다’라고 생각하므로 근거가 없다.
+
+‘만류’라고 하였다. 만의 종류들이다. ‘동등한 이, 열등한 이가 있다’라는 만류라고 한 부분은 ‘나는 동등하다’라는 만류, ‘나는 열등하다’라는 만류라고 말해야 한다.
+
+‘견에 의지하는 세 가지이다’라고 하였다. 범부를 대상으로 하여 견에 의지한다고 말한다. 먼저 ‘나’라는 아견이 있고, 그 바로 뒤에 이 만들이 있다. 이것들은 순서대로 과만·만·비만이다.
+
+어떻게 그러한가? ‘나는 더 뛰어나다’라는 만류는 견에 의지하는 과만이다. ‘나는 동등하다’라는 만류는 견에 의지하는 만이다. ‘나는 열등하다’라는 만류는 견에 의지하는 비만이다.
+
+둘째의 세 가지는 이 순서를 거꾸로 하여 알아야 한다. ‘나보다 뛰어난 이가 있다’, ‘나와 동등한 이가 있다’, ‘나보다 열등한 이가 있다’라는 것은 견에 의지하는 비만·만·과만이다.
+
+셋째의 세 가지인 ‘나보다 뛰어난 이가 없다’, ‘나와 동등한 이가 없다’, ‘나보다 열등한 이가 없다’라는 것은 순서대로 견에 의지하는 만·과만·비만이다.
+
+‘그러나 『품류』의 설명을 취하면’이라고 하였다. 『품류족론』의 설명이다. 어떤 설명인가? 앞에서 말한 ‘나는 열등한 이보다 뛰어나거나, 동등한 이와 [동등하다]’라는 등의 설명이다.
+
+‘나는 더 뛰어나다’라는 것은 열등한 이를 기준으로 한다면 만일 수도 있다. ‘나는 열등한 이보다 뛰어나거나, 동등한 이와 [동등하다]’라고 만의 특성을 설명했기 때문이다. 동등한 이를 기준으로 한다면 이것은 과만일 수도 있다. ‘나는 동등한 이보다 뛰어나다’라고 과만의 특성을 설명했기 때문이다. 뛰어난 이를 기준으로 한다면 이것은 만과만일 수도 있다. ‘나는 뛰어난 이보다 더 뛰어나다’라고 만과만의 특성을 설명했기 때문이다.
+
+<a id="unit-v-02-009"></a>
+
+### 02.4.2 끊어짐과 현행의 구별 및 성자에게 현행하지 않는 수소단[^n-v-02-009]
+
+**원문**
+
+```original
+sarva iti grahaṇam asmimāno 'pi bhāvanāprahātavyaḥ. na kevalaṃ śeṣāḥ. śeṣā api darśanaprahātavyāḥ. na
+kevalam asmimāna iti pradarśānārthaṃ. nāvaśyam iti. prahīṇaṃ na samudācaratīti niyamaḥ. tathā hi
+śraddhādimiddhaduḥkhendriyacakṣur ādayaḥ prahīṇā api saṃudācaraṃti. darśanaheyānām antarmukhatvāt.
+bhāvanāheyālaṃbanaiva rāgadveṣamohair vijñaptir utthāpyata iti. bhāvanāheyam eva vadhādiparyavasthānaṃ.
+vadhādiparyavasthānam iti. ādiśabdenādattādānakāmamithyācāramṛṣāvādagrahaṇaṃ. tad bhāvanāheyaṃ
+bhāvanāheyadharmālaṃbanatvād iti. bhāvanāheyā vadhādikasattvādayaḥ eva dharmā asyālaṃbanam iti kṛtvā.
+satkāyadṛṣṭyādayo 'pi hi yady api bhāvanāheyān dharmān ālaṃbaṃte na tu kevalaṃ bhāvanāheyā ity ato na te
+bhāvanāheyāḥ. tatra prārthaneti. tatra traidhātukyām anityatāyāṃ prārthanā. kiṃ tatrāpi prārthanā
+bhavati. [Tib. 118a] bhavatīty āha. yathoktaṃ sūtre. yāvad ayam ātmā jīvati tiṣṭhati dhriyate yāpayati.
+tāvat sarogaḥ sagaṇḍaḥ saśalyaḥ sajvaraḥ saparidāhakaḥ. yataś cāyam ātmā ucchidyate vinaśyati na bhavati.
+iyatāyam ātmā samyak samucchinno bhavatīti. bhavatṛṣṇāyāḥ pradeśo gṛhyata iti. aho batāham airāvaṇo
+nāgarājaḥ syām ity evamādikā bhavatṛṣṇā na samudācarati. ādiśabdena kuveraḥ syāṃ strī syām ity evamādikā
+gṛhyate. prādeśagrahaṇād indraḥ syām ity evamādikā samudācaratīti darśitaṃ bhavati.
+```
+
+**한국어 번역**
+
+‘모두’라는 말은 아만도 수소단이며 나머지만 수소단인 것은 아니고, 나머지도 견소단이며 아만만 견소단인 것은 아니라는 점을 보여 주기 위한 것이다.
+
+‘반드시 그러는 것은 아니다’라고 하였다. 끊어진 것은 현행하지 않는다는 규칙은 [성립하지 않는다]. 실제로 신(信) 등과 수면(睡眠)·고근·안근 등은 끊어졌더라도 현행하기 때문이다.
+
+견소단은 안으로 향하기 때문에, 오직 수소단을 소연으로 하는 탐·진·치에 의해 표가 일어난다. 따라서 살생 등의 전은 수소단일 뿐이다.
+
+‘살생 등의 전’이라고 하였다. ‘등’이라는 말은 불여취·욕사행·허광어를 포함한다. ‘그것은 수소단이다. 수소단의 법을 소연으로 하기 때문이다’라고 하였다. 죽임 등의 대상인 유정 등, 수소단에 속하는 법들이 그것의 소연이기 때문이다.
+
+유신견 등도 비록 수소단의 법을 소연으로 삼지만, 오직 수소단만을 [소연으로 삼는 것]은 아니므로 수소단이 아니다.
+
+‘그것을 바람’이라고 하였다. 삼계에 걸친 무상성을 바란다는 뜻이다.
+
+[문] 그것에 대해서도 바람이 생기는가?
+
+[답] 생긴다고 하였다. 경에서 말한 것과 같다. ‘이 자아가 살아 있고 머물고 존속하고 생명을 이어 가는 동안에는 병을 지니고, 종기를 지니고, 화살을 지니고, 열병을 지니고, 타는 괴로움을 지닌다. 그러나 이 자아가 끊어지고 파괴되어 존재하지 않게 되면, 이로써 이 자아는 올바르게 완전히 끊어진 것이다.’
+
+‘유애의 일부분을 취한다’라고 하였다. ‘아, 내가 아이라바나 용왕이 되면 좋겠다’라는 등의 유애는 현행하지 않는다. ‘등’이라는 말은 ‘쿠베라가 되면 좋겠다’, ‘여자가 되면 좋겠다’라는 등의 바람을 포함한다. ‘일부분’이라는 말로는 ‘제석이 되면 좋겠다’라는 등의 바람은 현행한다는 점을 보여 준다.
+
+---
+
+<a id="section-02-5"></a>
+
+## 02.5 견에 의해 길러지는 만류 등이 성자에게 현행하지 않는 이유 — V.11
+
+<a id="unit-v-02-010"></a>
+
+### 02.5.1 견에 의해 길러지는 만류 등이 성자에게 현행하지 않는 이유[^n-v-02-010]
+
+**원문**
+
+```original
+(V.11) mānavidhā api bhāvanāprahātavyāḥ santīty uktam iti. dṛgbhāvanākṣayā iti vacanāt. na cāryasya
+saṃbhavaṃti vidhādayo nāsmiteti. pūrvaṃ bhāvanāheyaparigrahaṇaṃ kṛtaṃ. dṛgbhāvanākṣayāḥ
+vadhādiparyavasthānaṃ heyaṃ bhāvanayā tathā vibhavecchā ity anena granthena. saṃprati teṣāṃ vidhādīnāṃ
+āryasyāsamudācāra ucyate. na cāryasya saṃbhavaṃti vidhādayo nāsmiteti. Abhidh-k-vy 458 ādigrahaṇena yāvad
+bhavatṛṣṇāyā grahaṇam iti. vadhādiparyavasthānasya vibhavatṛṣṇāyāḥ pradeśasya bhavatṛṣṇāyāś ca grahaṇam
+ity arthaḥ. na saṃbhavaṃti na samudācaraṃti. dṛṣṭipuṣṭatvād iti. tatpūrvakatvena tadupabṛṃhitatvāt.
+vadhādiparyavasthānaṃ mithyādṛṣṭipuṣṭaṃ tadabhyāsena karmaphalāpavāditvāt. bhagnapṛṣṭhatvāt
+tatpoṣakābhāvena bhaganpṛṣṭhatvād [Tib. 119a] ity arthaḥ. kaukṛtyaṃ bhāvanāprahātavyaṃ.
+bhāvanāheyadharmālaṃbanatvāt.
+```
+
+**한국어 번역**
+
+‘만류에도 수소단인 것들이 있다고 말하였다’라고 하였다. ‘견과 수에 의해 소멸한다’라고 말했기 때문이다.
+
+‘만류 등은 성자에게 생겨나지 않는다. 아만도 [생겨나지 않는다]’라고 하였다. 앞에서는 ‘견과 수에 의해 소멸한다. 살생 등의 전은 수에 의해 끊어지며, 무유에 대한 바람도 그와 같다’라는 문장으로 수소단에 포함됨을 밝혔다. 이제 그러한 만류 등이 성자에게 현행하지 않는다고 말한다. 곧 ‘만류 등은 성자에게 생겨나지 않는다. 아만도 [생겨나지 않는다]’라는 것이다.
+
+‘등이라는 말로 나아가 유애까지 포함한다’라고 하였다. 살생 등의 전, 무유애, 유애의 일부분을 포함한다는 뜻이다. ‘생겨나지 않는다’는 것은 현행하지 않는다는 뜻이다.
+
+‘견에 의해 길러지기 때문이다’라고 하였다. 견을 먼저 가지고, 그 견에 의해 증장되기 때문이다. 살생 등의 전은 사견에 의해 길러진다. 그것을 거듭 익혀 업의 과보를 부정하기 때문이다.
+
+‘등뼈가 부러졌기 때문이다’라고 하였다. 그것을 길러 주는 것이 없어서 등뼈가 부러졌기 때문이라는 뜻이다.
+
+악작은 수소단이다. 수소단의 법을 소연으로 하기 때문이다.
+
+---
+
+## 각주
+
+[^edition]: 대본: 사용자가 제공한 GRETIL 「Yasomitra-Sphutartha-Wogihara-GRETIL.xml」. Unrai Wogihara 편, *Sphuṭārthā Abhidharmakośavyākhyā by Yaśomitra*, Tokyo, 1932–1936의 전자 전사본. 제5 분별수면품의 품명부터 품말까지는 대본의 쪽수 표지로 pp.441–511이다. [GRETIL 열람본](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yazomitra-sphuTArthA-abhidharmakozavyAkhyA.htm). 제공 XML과 같은 계열의 HTML을 독립된 두 판본으로 세지 않는다.
+
+    제1·2·3·4품 대역의 용어와 문체를 이어 사용하였다. 세친의 본송·자주에 대한 야쇼미뜨라의 주석을 한국어로 옮기는 작업이며, 본론의 한역 자체를 번역하는 작업과 구별한다. 이 품의 제공본에는 일부 티베트어 전사문도 수록되어 있으므로 그 부분 역시 원문란에 보존하고 해당 단위의 제목·각주에서 언어를 밝힌다. 개별 병행문을 대조한 경우에는 해당 단위의 각주에 근거를 적는다.
+
+[^method]: 원문 뒤에 한국어 번역을 배치하며 상세목차는 별도 문서에 둔다. 본문에 추가 연구해설을 삽입하지 않고, 필요한 화자·독해·교학·서지 설명은 각주에 둔다. [문]·[답]은 문답 기능을 나타내며, 익명 논자의 학파를 근거 없이 특정하지 않는다.
+
+    원문란은 범어와 제공본에 수록된 티베트어 전사문의 어휘·철자·구두점 및 [Tib. …]·Abhidh-k-vy 위치 표지를 보존하고 공백·줄바꿈만 정돈하였다. 위치 표지와 실제 티베트어 전사문을 구별한다. vistaraḥ·pūrvavat·yāvat 등의 인용 생략·참조 지시는 그대로 옮기며, 원문에 인용되지 않은 본론 전체를 새로 삽입하지 않는다. 번역에서 다른 독법을 채택하거나 보충한 경우에는 그 근거와 한계를 각주에 적는다.
+
+    게송 범위는 제공 전자본의 주석 표제를 따른다. 별도 번호 없이 이어지는 주석은 직전 표제 아래에 배열한다. 편집 소제목과 대역 단위 번호는 독서와 대조를 위한 것이며 범어 대본의 독립된 본송 번호가 아니다. 이 문서는 제공된 범어 전자본에 대한 번역 초고이고, 모든 필사본의 이문을 수집한 비판교정본은 아니다.
+
+[^n-v-02-001]: 대본 위치: Wogihara p.450. 단위: V-02-001. 화자: 야쇼미뜨라 — 세친의 오견 해설을 풀이하며 중현의 어원 해석을 병기.
+
+    본론 V.7과 현장역의 직접 병행은 project_sources/11-md 38508–38618행에서 확인했다. satkāya라는 표제는 뒤의 paṃcasūpādānaskandheṣu 및 본론 satkāye에 따라 처격 ‘유신에서’로 옮겼다. 제공본 āryaḥ prahīṇatvād는 본론 āryaiḥ prahīṇatvāt와 대조하여 성자들에 의한 버림으로 읽었다. 원문란은 수정하지 않았다. ohāk tyāga는 주석이 제시한 어근 표현을 그대로 남겼다. 중현의 para 해석은 이 주석이 중현에게 귀속시킨 설명이며, 별도 중현 원문을 추가 대조한 것은 아니다. 현장역의 見等取·戒禁等取에 대응하는 ādi의 생략을 두 군데 모두 보존하였다. [현장역 열람](https://cbetaonline.dila.edu.tw/zh/T1558_019).
+
+[^n-v-02-002]: 대본 위치: Wogihara pp.450–451. 단위: V-02-002. 화자: 야쇼미뜨라 — 비바사사의 답과 세친의 재반론을 구별하여 해설.
+
+    직접 대조한 본론 범문·현장역은 project_sources/11-md 38620–38720행의 kasmād ayaṃ na samudayadarśanaprahātavyaḥ부터 tasmāt parīkṣya eṣo’rthaḥ까지이다. 원문이 vaibhāṣika와 ācārya를 명시한 지점에 따라 화자를 나누었다. ‘상주하고 하나인 자아이며 행위자라고 취함에서 생기지 않는 인 집착’은 물·불에 들어감과 계금의 사례를 가리키며, 그것이 인과 무관하다는 뜻이 아니다. 견도소단인 사견을 계금취가 소연으로 삼는다는 설명과, 사견의 소연인 도 자체를 계금취가 소연으로 삼는다는 설명을 구별하였다. 마지막에 야쇼미뜨라는 세친이 이 분류의 난점을 제기했을 뿐 자신의 대안을 제시하지 않았다고 명시한다. 다음 단위의 유가사설은 이에 관한 다른 논사의 해석이다. 본론에 있는 상세 우계·녹계·구계 열거를 주석의 yāvat 안에 새로 보충하지 않았다. 제공본 śīlavataparāmarśa는 문맥상 śīlavrataparāmarśa로 이해했으며 원문 표기는 보존하였다.
+
+[^n-v-02-003]: 대본 위치: Wogihara pp.451–452. 단위: V-02-003. 화자: 야쇼미뜨라가 소개하는 다른 논사의 해석 — 유가사들의 번뇌 분류.
+
+    유가사(yogācāra)의 견해를 세친이 염두에 두었다고 보는 것은 anya āhuḥ가 이끄는 별해이다. 바로 앞 단위의 ‘세친은 자기 견해를 제시하지 않았다’라는 설명과 합치거나 세친 자신의 명시적 선언으로 바꾸지 않았다. 수량은 욕계 46, 색계 41, 무색계 41로 합계 128이다. akalpikā는 본문의 유신견에 붙은 표현대로 ‘분별에 의하지 않는’으로 옮겼고, ucchedadṛṣṭi는 제공본의 ‘단견’을 그대로 보존하였다. 이를 익숙한 분류명에 맞춰 변집견 전체로 확장하지 않았다. sahajo rāgaḥ의 ‘구생’ 역시 원문의 해당 어구에 붙여 옮겼다. 이 단위는 제공 주석의 서술을 번역한 것이며, 별도 유가행파 문헌에 대한 독립 대조를 완료했다는 뜻은 아니다.
+
+[^n-v-02-004]: 대본 위치: Wogihara pp.452–453. 단위: V-02-004. 화자: 익명 논사의 해명, 익명 문난, 중현의 해명과 그 내부 문답을 전하는 야쇼미뜨라.
+
+    첫 해명자는 kaścit로만 지시되므로 특정 학파·인물로 확정하지 않았다. 중현의 이름은 atrācāryasaṃghabhadra āha에서 명시된다. 이어지는 문난을 모두 중현 자신의 주장으로 읽지 않고 답변과 구별하였다. 직접 본론의 해당 논쟁과 현장역을 제공 범한 대조본에서 확인했으며, 중현의 구체적 논증은 『순정리론』 T1562, T29,606c03–607b19와 직접 대조하였다. 두 곳에서 부정어 탈락을 의심하여 부정으로 번역하였다. 첫째, 대본 śūlavrataparāmarśaḥ samudayanirodhadarśanaprahātavyaḥ는 문자대로라면 견집·견멸소단이라는 긍정이지만, 바로 뒤의 taccharīrānupapatteḥ와 『순정리론』 606c03–10의 體不成故 및 주석의 최종 결론을 따라 ‘계금취는 견집·견멸소단이 아니다’로 읽었다. 둘째, 대본 tasyāpi…mokṣāpavāde nyāyagrahaṇam upapadyate도 문자대로는 긍정이지만, 직전의 동일한 常寂 논증과 『순정리론』 607a05–12의 不執謗解脫見為如理解에 따라 성립하지 않는다는 부정으로 읽었다. 두 독법 모두 제공 범어 전사를 원문란에 보존하며, 독립 범어 판면으로 부정어의 위치·교정형을 확정한 것은 아니다. śūla-는 문맥의 śīla-에 따라 계로 읽었고, tadapavāde doṣo darśanam eva는 그 부정을 허물로 본다는 문맥에 따라 옮겼다. 첫 익명 해명의 agrataḥ paśyati는 뒤의 청정 집착 논의에 맞추어 임의로 고치지 않고 ‘최상이라고 본다’로 보존하였다. nyāyato grahaṇa는 논쟁 상대가 이치에 맞는다고 간주한다는 뜻이며 주석자가 그 사견을 정당하다고 승인하는 서술이 아니다. 자신이 인정하는 다른 해탈도와, 참된 도를 부정하는 사견을 소연으로 삼는 계금취를 구별하였다. 마지막 ‘직접’이라는 보충은 『순정리론』 607b14–17의 親迷道와 원문의 비교 구문을 함께 고려한 것이다. 원문 대조 과정에서 확인하지 않은 교정본·문법서·권오민역을 대조했다고 주장하지 않는다.
+
+[^n-v-02-005]: 대본 위치: Wogihara pp.453–454. 단위: V-02-005. 화자: 야쇼미뜨라의 풀이; 비바사사와 상대 논사의 문답.
+
+    아전도는 아전도(我顛倒), 아견·아소견은 我見·我所見을 뜻한다. 아소견의 포함 여부에 관한 첫 문답은 주석이 비바사사와 상대를 명시하므로 그 구별을 유지했다. ‘vāśinaṃ’은 여기서 오취온에 대한 지배력을 가진다는 뜻으로 읽었다. 직접 확인한 본론 병행문의 현장역도 ‘於彼事中有自在力’이라고 풀이한다(project_sources/11-md, 38748–38775행). 독립 판본에 의한 어형 교정은 아니다. ‘세 견’에서 네 전도를 설정하더라도 변집견의 단견까지 포함하는 것은 아니므로, 다른 번뇌를 열거하는 문장에 최소한의 대괄호 보충을 두었다. 계금취의 ‘tanmātraśuddhyālambana’를 주석은 ‘계와 금계만으로 청정해진다고 소연으로 삼음’으로 명시적으로 풀이한다. 본론의 현장역 ‘緣少淨故’(같은 파일 38802–38805행)만을 따라 ‘적은 청정’으로 바꾸지 않았다. 세 조건과 이 계금취 논증은 주석의 실제 풀이를 따른다.
+
+[^n-v-02-006]: 대본 위치: Wogihara pp.454–455. 단위: V-02-006. 화자: 야쇼미뜨라의 문답 풀이; 다른 부파의 열두 전도설과 비바사사의 반박·경증.
+
+    saṃjñā·citta·dṛṣṭi의 전도는 각각 상전도(想顛倒)·심전도(心顛倒)·견전도(見顛倒)이다. 열두 전도 중 여덟 견소단·네 수소단이라는 분류는 다른 부파의 설이며, 뒤의 유정상 논증과 일시적 착각의 구별은 비바사사의 반박이다. 이 귀속은 직접 확인한 본론의 ‘iti nikāyāntarīyāḥ’, ‘tad etan na icchanti vaibhāṣikāḥ’와 대응한다(project_sources/11-md, 38844–38883행). 주석은 네 가지를 ‘bhāvanāprahātavyāḥ’라고만 하므로 그대로 수소단으로 옮겼다. 현장 병행문의 ‘四通見修斷’과 범위가 다른 점을 숨기거나 현장 문구를 주석에 삽입하지 않았다. ‘따라서 … 수소단이라는 결론에 이른다’는 상대의 기준을 적용한 귀류이며 비바사사의 독립된 정설이 아니다. ‘vistara’ 이후 경문은 본론에서 이미 제시한 성제의 여실지에 의한 전도 단절을 이어 푼다(같은 파일 38884–38898행). 미란·착각은 vibhrama·bhrānti, 기술적으로 설정된 전도는 viparyāsa로 구별했다. 원문의 ‘daḥkhe’와 ‘saṃjñādṛṣṭacitta-’는 문맥상 각각 duḥkhe와 상·견·심의 열거로 읽었으며 원문형을 보존한다. 마지막 경문의 dhandhāḥ는 여기서 둔약함으로 옮겼다. 해당 인용의 독립 경전 판본은 대조하지 않았다. paridhyānāt는 주의가 해당 대상에 쏠린다는 뜻으로 잠정 옮겼다. 뒤의 실념 인용과 관련되지만, 이를 바른 선정 수습이나 부주의의 확정된 사전적 동의어로 단정하지 않는다. 이 어휘의 독립 판면·어의 확인은 미결로 남긴다. dhandha의 둔약함은 Edgerton, Buddhist Hybrid Sanskrit Dictionary, p.275의 slow·weak·dull이라는 어의와 부합함을 공식 전자 검색에서 확인하였다. [BHSD dhandha](https://www.sanskrit-lexicon.uni-koeln.de/scans/BHSScan/2020/web/webtc/getword.php?key=DanDa&input=slp1&output=iast).
+
+[^n-v-02-007]: 대본 위치: Wogihara pp.455–456. 단위: V-02-007. 화자: 야쇼미뜨라의 반론 풀이; 변자재·아난다의 게송; 비바사사·다른 부파와 구별되는 제3의 논사들.
+
+    Vāgīśa는 제공 본론의 현장 병행문 ‘尊者辯自在’를 따라 변자재로 옮겼다(project_sources/11-md, 38901–38905행 직접 확인). 첫 게송은 주석이 인용한 변자재의 발언이고, 두 번째는 아난다의 답이다. 따라서 ‘고타마여’라고 불리는 상대는 여기서는 상좌 아난다이며 세존으로 바꾸지 않았다. ‘그는 예류자’의 지시 대상도 게송의 청자인 변자재이다. 상들의 전도에서 상은 想이고, 탐과 결부된 아름다운 상은 nimitta(相)이므로 구별했다. 마지막 견해를 내는 이들은 원문이 명시한 ‘제3의 입장’의 익명 논사들이며 특정 부파로 동정하지 않았다. 네 성제의 여실지는 단절의 필수 방편이라는 해석이며, 경이 오직 견도에서 이미 모든 상·심전도가 끊어졌다고 말한다고 해석하는 것은 아니라는 논증이다. 본론 V.9의 마지막 문단도 직접 확인했다(같은 파일 38913–38927행). 주석의 ‘고멸에 이르는 길이라는 성제’라는 표현과 무루 수도라는 한정을 보존했다.
+
+[^n-v-02-008]: 대본 위치: Wogihara pp.456–457. 단위: V-02-008. 화자: 야쇼미뜨라의 만 분류·본론 표제·『품류족론』 해설.
+
+    증상만은 비슷한 증득의 공덕을 전혀 갖추지 않은 사만과 구별된다. savastuka를 실제 성자의 증득이 이미 성립했다는 뜻으로 옮기지 않았다. 아홉 만류의 세 묶음은 과만·만·비만 / 비만·만·과만 / 만·과만·비만이며, 마지막 『품류족론』식 배대는 비교 상대에 따라 ‘나는 더 뛰어나다’를 만·과만·만과만으로 달리 분류하는 설명이다. 직접 본론과 현장역 T1558, T29,101a22–101b06을 확인하였다. 전자본의 sadṛśo hīno ’stīti에는 뒤의 두 ’smīti와 다른 형태가 있으므로 그 차이를 남겨 옮겼다. 주석이 인용을 바로잡는 것인지 전사 오류가 섞였는지는 독립 판면으로 확정하지 않았다. saḍṛśo 역시 원문란에 유지하였다.
+
+[^n-v-02-009]: 대본 위치: Wogihara p.457. 단위: V-02-009. 화자: 야쇼미뜨라 — 만의 소단 분류, 살생 등의 전과 무유애·유애의 일부를 풀이.
+
+    첫 문장의 ‘모두’는 일곱 만이 견소단과 수소단 양쪽에 걸칠 수 있음을 밝힌다. 이어 끊어짐을 곧 비현행으로 간주하지 말라고 설명한다. 제공본은 prahīṇaṃ na samudācaratīti niyamaḥ라고 되어 있어 표면상 ‘끊어진 것은 현행하지 않는다는 규칙이 있다’이지만, 바로 다음에 이미 끊어진 신·안근 등이 현행한다는 반례를 든다. 번역에서는 문맥에 따라 규칙의 성립을 부정하고 대괄호로 표시하였다. na niyamaḥ 또는 aniyamaḥ 등의 정확한 판면 독법은 미확인이다. bhāvanāheyālaṃbanaiva rāgadveṣamohair vijñaptir utthāpyata의 첫 형태도 불규칙하다. 뒤의 구격 rāgadveṣamohaiḥ 및 바로 뒤의 소연 설명에 따라 ‘수소단을 소연으로 하는 탐·진·치에 의해’로 읽었다. 표 자체에 소연이 있다는 뜻으로 읽지 않았다. 유신견에 관한 kevalam의 부정은 소연의 범위에 걸린다. 삼계의 무상성을 바라는 경문 속 자아 소멸론은 무유애의 사례이며 주석자의 해탈론이 아니다. 인드라는 앞 품의 제석이라는 명칭으로 옮겼다. 본론과 현장역 T1558, T29,101b06–15을 직접 확인하였다.
+
+[^n-v-02-010]: 대본 위치: Wogihara pp.457–458. 단위: V-02-010. 화자: 야쇼미뜨라의 본론 표제와 견의 자양 작용에 대한 해설.
+
+    na … vidhādayaḥ, nāsmitā의 두 부정을 각각 ‘만류 등이 생기지 않음’과 ‘아만도 생기지 않음’에 배당하였다. 둘째 na를 ‘아만만은 예외’로 옮기지 않았다. 직접 확인한 현장역 T1558, T29,101b17–24 역시 만류·아만 등을 열거하고 견·의에 의해 증장되는 양태를 설명한다. 이 단위의 관심은 견에 의해 길러지는 수소단이 그 자양을 잃어 현행하지 않는 이유에 있다. 이를 수소단 전체가 견도에서 이미 끊어졌다는 명제로 확대하지 않았다. pradeśasya bhavatṛṣṇāyāḥ는 앞 단위의 명시적인 설명과 본론의 현장 병행에 따라 유애의 일부분으로 연결하였다. 마지막 악작의 문장은 현재 주석에 있는 짧은 소단 풀이만 옮겼다. bhaganpṛṣṭhatvād는 바로 앞 bhagnapṛṣṭhatvāt와 같은 뜻으로 읽되 원형을 보존하였다.
