@@ -2,7 +2,11 @@
 
 ## 07. 단선근·업도의 성취와 업과 과의 관계
 
-범어·한국어 대역 | IV.80–96 | Wogihara pp.411–425.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.80–96, 411–425쪽 · IV-07-001–IV-07-027
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -1203,3 +1207,20 @@ vṛkṣaprapāṭikā iva hi prāptayo bahiravasthāyino bhavaṃti.
 [^n-iv-07-027]: 대본 위치: Wogihara p.425. 단위: IV-07-027. 화자: 야쇼미뜨라의 업과 구유·동일한 과의 관계 해설.
 
     대본 karmasahabhūtvāt는 바로 뒤의 saha…na bhavataḥ와 직접 본론 karmāsahabhūtvāt에 따라 업과 구유하지 않는다는 부정으로 읽었다. karmaṇānekaphalatvāt는 업이 여러 과를 갖는다는 일반론이 아니라 득이 그 업과 하나의 과를 공유하지 않는다는 뜻이며, 뒤의 na tena sahaikaphalā가 이를 분명히 한다. 두 무심정은 무상정·멸진정을 가리킨다. prapāṭikā는 Edgerton, Buddhist Hybrid Sanskrit Dictionary, p.381, col.2의 shoot, creeper라는 풀이를 참고하여 덩굴로 옮겼으며, 여기의 요점은 bahiravasthāyin이라는 부수적 위치의 비유이다. 직접 읽은 사전 전사: https://rywiki.tsadra.org/index.php/Dictionaries/Edgerton_Buddhist_Hybrid_Sanskrit_Dictionary/prap%C4%81%E1%B9%ADik%C4%81_%2810372%29 . 이 어휘 확인을 대본의 독립 판면 교감으로 간주하지 않았다. 제공 본론 및 현장역 T1558, T29,92b14–23을 확인하였다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

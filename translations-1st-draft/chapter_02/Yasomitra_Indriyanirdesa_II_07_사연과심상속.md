@@ -1,5 +1,10 @@
 # 야쇼미뜨라 『명료한 뜻풀이』 제2 분별근품 — 07. 네 연과 마음의 연속
-원문서명: Sphuṭārthā Abhidharmakośavyākhyā (명료한 뜻풀이) | 저자: 야쇼미뜨라(Yaśomitra) | 출처: GRETIL 전자본, Wogihara 편(1932–1936), II.62cd–74·품말, pp.232–252.[^edition]
+
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** II.62cd–74·품말, 232–252쪽 · II-07-001–II-07-032
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다. 제1품의 주요 용어와 문체를 이어 쓰며, 화자·독해·교감 사항은 번역의 대괄호 및 각주에서 구별하였다.[^method]
 ---
@@ -1247,3 +1252,20 @@ ata eva madīyād vyākhyānāc cheṣam avagantavyaṃ. kliṣṭe citte navān
 [^n-ii-07-032]: 대본 위치: Wogihara p.252. 화자: 품말의 서술.
 
     indriyanirdeśa는 현장역의 「분별근품」에 해당한다. kośasthāna는 『구사론』의 품 구분을 나타내며, 여기서 제2품의 주석이 끝난다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 원문 대응과 구조 확인, 일부 단위 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

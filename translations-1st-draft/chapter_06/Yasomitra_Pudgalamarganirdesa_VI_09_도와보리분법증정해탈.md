@@ -2,7 +2,11 @@
 
 ## 09. 도의 분류·보리분법·증정·해탈
 
-원문·한국어 대역 | VI.68–83 및 품말 | Wogihara pp.597–609.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VI.68–83 및 품말, 597–609쪽 · VI-09-001–VI-09-015
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -966,3 +970,20 @@ prajahāti. [Tib. 275b] ke 'vaśiṣyaṃte. tadanya ānantaryamārgās taiḥ k
 [^n-vi-09-015]: 대본 위치: Wogihara p.609. 단위: VI-09-015. 화자: 주석서의 품말.
 
     현재 품말은 저자·주석서명·여섯 번째 구사처의 완료를 명시하지만, 분별현성품에 해당하는 범어 품명을 다시 적지는 않는다. 품명은 품머리의 pudgalamārganirdeśa와 연결되며, 제공 본론 품말의 mārgapudgalanirdeśa와 어순이 다르다. 이 품말 번역에 원문에 없는 품명을 새로 넣지 않았다. kośasthāna는 앞 품말의 ‘구사처’ 표기를 계승했다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Pudgalamarganirdesa_VI_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

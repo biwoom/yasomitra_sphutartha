@@ -2,7 +2,11 @@
 
 ## 05. 기세간의 구조와 크기·수명·시간의 척도
 
-범어·한국어 대역 | III.45–88 | Wogihara pp.324–333.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.45–88, 324–333쪽 · III-05-001–III-05-022
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -974,3 +978,20 @@ bhādrapadakṛṣṇacaturdaśyāṃ kārttikakṛṣṇacaturdaśyāṃ cāpar
 [^n-iii-05-022]: 대본 위치: Wogihara p.333. 화자: 세친의 본론 표제어와 인용 게송을 풀이하는 야쇼미뜨라.
 
     adhyardha는 기본량에 그 절반을 더한 ‘하나 반’이므로 adhyardho māsaḥ는 한 달 반이다. 열거된 절차는 각 계절의 둘째 달과 넷째 달에서 하룻밤씩, 세 계절을 합하여 여섯 밤을 감하는 계산이며, 본론의 ‘한 해에 여섯 밤을 감한다’는 설명과 일치한다. 원문이 아샤다월에서는 kṛṣṇa를 되풀이하지 않으므로 그 대목의 번역도 ‘제14일’로 두었다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

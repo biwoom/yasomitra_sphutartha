@@ -2,7 +2,11 @@
 
 ## 01. 업의 성격과 신·어표업
 
-범어·한국어 대역 | IV.1–4 | Wogihara pp.345–352.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.1–4, 345–352쪽 · IV-01-001–IV-01-016
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -648,3 +652,20 @@ tasmān na dravyato 'sti.
 [^n-iv-01-016]: 대본 위치: Wogihara p.352. 단위: IV-01-016. 화자: 야쇼미뜨라가 세친의 선행 정의를 환기하고 경량부의 무표 비판을 풀이함.
 
     대본의 rūpalakṣaṇabhāvāc ca는 문맥상 rūpalakṣaṇābhāvāc ca로 읽었다. 바로 뒤의 tac cāsyā apratighatvān nāsti(무대이므로 그 특징이 없다), 제공된 세친 본론의 rūpalakṣaṇābhāvāc ca, 현장역 T1558, T29,68c28의 無色相故가 이 독법을 지지한다. 원문 블록은 수정하지 않았다. 과거 대종의 부재 및 무표의 무대성을 근거로 한 결론은 여기서 해설되는 경량부의 논증이며, 야쇼미뜨라가 모든 색법이나 모든 과거법의 지위를 이 한 문장으로 확정하는 것으로 확대하지 않는다. 선행 무표 정의의 vikṣiptācittaka는 『구사론』 I.11의 문구를 가리킨다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

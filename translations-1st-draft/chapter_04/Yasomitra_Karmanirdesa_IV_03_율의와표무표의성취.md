@@ -2,7 +2,11 @@
 
 ## 03. 율의의 종류와 표·무표의 성취
 
-범어·한국어 대역 | IV.15–28 | Wogihara pp.367–375.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.15–28, 367–375쪽 · IV-03-001–IV-03-016
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -787,3 +791,20 @@ tasyābhisaṃdheḥ sānubandhasyānirākṛtatvāt. tadviruddhayā cetanayānu
 [^n-iv-03-016]: 대본 위치: Wogihara p.375. 단위: IV-03-016. 화자: 야쇼미뜨라가 경량부의 불율의설을 해설함.
 
     주석의 ‘실체로는 존재하지 않음’은 cetanāvyatirikta, 곧 사와 별개인 실체를 부정하는 한정 아래에서 읽었다. 후속을 동반함(sānubandha)을 습기를 지님(savāsana)으로 풀이하므로, 현재 악심이 중단되면 즉시 불율의도 소멸한다는 뜻이 아니다. 경량부 귀속은 제공 본론의 avijñaptivadasaṃvaro’pi nāsti dravyata iti sautrāntikāḥ에 명시되어 있다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

@@ -2,7 +2,11 @@
 
 ## 08. 업장·무간업과 보살의 수행
 
-범어·한국어 대역 | IV.97–115 | Wogihara pp.425–433.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.97–115, 425–433쪽 · IV-08-001–IV-08-017
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -740,3 +744,20 @@ kiṃ kāraṇaṃ. paripūrṇapāramito hi bodhim adhigacchati. nāparipūrṇ
 [^n-iv-08-017]: 대본 위치: Wogihara pp.432–433. 단위: IV-08-017. 화자: 야쇼미뜨라의 바라밀다 완성 시점 및 보살 찬불 게송 해설.
 
     이 주석은 게송의 일부를 vistaraḥ로 생략한 뒤 개별 어구를 풀이하므로, 번역도 그 인용 범위를 따랐다. marubhavana를 marudbhavana 및 trāyastriṃśabhavana로 풀이하는 세 표현을 보존하였다. 아홉 겁은 단축한 기간이고 아흔한 겁은 수행에 걸린 기간이므로, 앞 단위의 ekanavata라는 서수 풀이와 구별하였다. 대본의 ekanavatyāṃ kalpeṣv는 수사와 명사의 어형 연결이 불규칙하지만, 직접 본론의 ekanavatyā kalpair ākṣiptam 및 현장역의 九十一劫妙相業成(T29,95a08)에 따라 아흔한 겁 동안으로 읽었다. kṣayānutpādajñāna는 진지·무생지를 뜻한다. 마지막 설명의 대상은 직접 본론에서 정려·혜바라밀다가 원만해지는 보리 직전의 금강유정이며, 보리를 얻은 뒤 비로소 바라밀다가 완성된다는 뜻으로 옮기지 않았다. 제공 본론 및 현장역 T1558, T29,95b14–27을 확인하였다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

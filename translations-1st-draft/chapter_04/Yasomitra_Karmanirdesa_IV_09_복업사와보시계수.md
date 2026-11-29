@@ -2,7 +2,11 @@
 
 ## 09. 복업사와 보시·계·수의 공덕
 
-범어·한국어 대역 | IV.116–131 및 품말 | Wogihara pp.433–440.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.116–131 및 품말, 433–440쪽 · IV-09-001–IV-09-021
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -864,3 +868,20 @@ cāsaṃskṛtābhyām ākāśapratisaṃkhyānirodhābhyām [Tib. 102a] utkṛ�
 [^n-iv-09-021]: 대본 위치: Wogihara p.440. 단위: IV-09-021. 화자: 주석서의 품말 결구.
 
     저자명·주석서명·넷째 kośasthāna의 완결 및 마지막 숫자 4를 보존하였다. kośasthāna는 앞 품의 번역에 따라 구사처로 옮겼다. 이는 세친 본론의 품말이 아니라 야쇼미뜨라 주석서의 품말 결구이다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

@@ -2,7 +2,11 @@
 
 ## 01. 삼계·오취·식주와 유정의 분류
 
-범어·한국어 대역 | III.1–8ab | Wogihara pp.253–265.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.1–8ab, 253–265쪽 · III-01-001–III-01-019
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -1018,3 +1022,20 @@ anāsravāś ca dharmāḥ.
 [^n-iii-01-019]: 대본 위치: Wogihara pp.264–265. 화자: 야쇼미뜨라; 『구사론』 본문 인용; 사구의 해설.
 
     사구의 제1구는 일곱 식주에만 포섭되는 식, 제2구는 악취 등의 식을 제외한 온들, 제3구는 일곱 식주 가운데 식을 제외한 네 온, 제4구는 악취·제4정려·유정(有頂)의 식 및 무루법들이다. 원문의 vijñānaparibheda는 악취 등에서 식이 손상되는 점을 지시한다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

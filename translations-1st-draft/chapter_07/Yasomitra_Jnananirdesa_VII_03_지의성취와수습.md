@@ -2,7 +2,11 @@
 
 ## 03. 지의 성취와 수습
 
-원문·한국어 대역 | VII.21–33 | Wogihara pp.631–640.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VII.21–33, 631–640쪽 · VII-03-001–VII-03-011
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -659,3 +663,20 @@ api na virudhyate.
 [^n-vii-03-011]: 대본 위치: Wogihara p.640. 단위: VII-03-011. 화자: 세친의 본론을 풀이하는 야쇼미뜨라; 경의 전승 인용과 분류 문답.
 
     현재 대본 p.640. 직접 병행은 범한대조 `project_sources/11-md` 53680–53725행, 현장역 T1558,T29,140a03–16, 중현 『순정리론』 T1562,T29,745b28–745c08이다(E2). 득수·습수·대치수·제견수 및 방수·관수는 COMMON_BASIS의 확정 용어를 계승했다. 미래와 현재의 구별은 법 자체의 시점과 득·현전의 차이에 따른다. `kliṣṭāvyākṛta`는 이 대목에서 ‘염오법과 무기법’이라는 병렬 복합어로 읽으며, 염오무기라는 한 범주로 한정하지 않는다. 직접 병행 진제역의 ‘染污及無記法’과 현장역의 ‘餘有漏法’이 이 독법을 뒷받침한다. 유루선법에 네 수습이 있는 까닭도 ‘선이므로 득수·습수, 유루이므로 대치수·제견수’라는 두 근거를 모두 보존했다. 인용 경의 `vigataniyaṃtiḥ`는 어형이 낯설다는 이유로 `nikānti`로 고치지 않았다. BHSD, p.298b, s.v. niyanti가 중독·몰두에 해당하는 명사를 수록하고 `kāmaniyantiḥ`의 용례를 제시한다. 판면을 직접 확인했으며 원판 URL은 https://www.sanskrit-lexicon.uni-koeln.de/scans/BHSScan/BHSScanpdf/pg_298.pdf , 항목 전사는 https://rywiki.tsadra.org/index.php/Dictionaries/Edgerton_Buddhist_Hybrid_Sanskrit_Dictionary/niyanti_(8301) 이다. 현재 번역은 다섯 병렬어를 탐·갈망·갈증·애착·탐닉으로 구별했다. `atha vā yo 'sau rūparāgakṣayānantaryamārgaḥ. so 'nena vigatarāgo bhavati`는 관계절과 지시어의 연결이 불규칙하다. 직전의 무간도 자체가 ‘탐을 여읜 이’가 된다고 읽지 않고, `saḥ`의 주어를 앞의 비구, `anena`의 도구를 무간도로 잠정 연결하여 두 보충을 대괄호로 표시했다(E4). 문장의 관계절 연결에 대한 독립 판면 대조와 인용 경의 정확한 한역 대응은 미결이다. 본론은 추가 두 수습을 외국 아비달마 논사들의 설로, 앞 네 수습에 포섭하는 설명을 카슈미르 논사들의 설로 명시하지만, 주석의 이 단위는 그 표제를 모두 되풀이하지 않으므로 번역문에 본론 전체를 추가하지 않았다. 마지막 문장은 방수·관수를 각각 대치수·제견수에 배당하는 설명에 더하여, 두 가지가 양쪽 모두에 포함되어도 모순되지 않는다고 밝힌 것이므로 이 대안까지 보존했다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Jnananirdesa_VII_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

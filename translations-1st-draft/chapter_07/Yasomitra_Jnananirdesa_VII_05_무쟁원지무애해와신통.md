@@ -2,7 +2,11 @@
 
 ## 05. 무쟁·원지·무애해와 신통
 
-원문·한국어 대역 | VII.41–61 및 품말 | Wogihara pp.651–661.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VII.41–61 및 품말, 651–661쪽 · VII-05-001–VII-05-017
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -873,3 +877,20 @@ upapattipratilabdhā devādīnāṃ. karmajā yathā teṣāṃ bodhisattvānām
 [^n-vii-05-017]: 대본 위치: Wogihara p.661. 단위: VII-05-017. 화자: 품말의 저자·서명·품차 표지.
 
     현재 대본 p.661의 품말 전체이다. 원문에 실제로 있는 ācārya·Yaśomitra·Abhidharmakośavyākhyā·saptamaṃ kośasthānaṃ만 옮겼다. 원문에 없는 Sphuṭārthā라는 별칭, Jñānanirdeśa라는 품명 또는 samāptam이라는 완료어를 품말의 번역에 보충하지 않았다. 품 전체의 일반적인 제목과 이 품말 문구를 구별한다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Jnananirdesa_VII_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

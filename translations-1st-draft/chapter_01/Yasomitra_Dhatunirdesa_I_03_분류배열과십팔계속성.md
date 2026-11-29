@@ -1,5 +1,10 @@
 # 야쇼미뜨라 『명료한 뜻풀이』 제1 분별계품 — C. 분류의 배열과 십팔계의 여러 속성
-원문서명: Sphuṭārthā Abhidharmakośavyākhyā (명료한 뜻풀이) | 저자: 야쇼미뜨라(Yaśomitra) | 출처: GRETIL 전자본, Wogihara 편(1932–1936), I.20cd–35, pp.47–69.[^edition]
+
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** I.20cd–35, 47–69쪽 · I.C001–I.C042
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다. 소제목은 편의를 위한 편집 표제이다. 화자 구분은 번역의 대괄호와 각주에 표시하고, 주요 논점·선행 주석과의 차이·범어 독해·교감 및 서지 사항은 각주에 모았다.[^method] 주요 개념어는 현장역과 권오민역의 관용을 기본으로 하였다.[^terms]
 ---
@@ -1375,3 +1380,20 @@ yasmāt tat pratītya spraṣṭavyādikaṃ ca kāyādivijñānānupapattiḥ. 
 [^n-c042]: 대본 위치: Wogihara p.69. 화자: 야쇼미뜨라가 두 번째 견해의 근거를 해설함.
 
     앞 단위의 두 번째 견해, 곧 소칭을 중성(重性)으로 한정하는 설명의 마무리이다. 이 단원 전체에서 가벼움·무거움은 촉처에 속한 소조색의 범주로 다루어진다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 원문 대응과 구조 확인, 일부 중요 독법 판면 대조이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

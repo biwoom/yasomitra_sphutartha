@@ -2,7 +2,11 @@
 
 ## 04. 삼세실유에 관한 논쟁
 
-원문·한국어 대역 | V.25–28 | Wogihara pp.468–478.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** V.25–28, 468–478쪽 · V-04-001–V-04-012
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -684,3 +688,20 @@ visaṃyukto 'pi sa saṃyukta eva taiḥ śeṣair iti.
 [^n-v-04-012]: 대본 위치: Wogihara pp.477–478. 단위: V-04-012. 화자: 야쇼미뜨라의 V.28 표제·용어·잔여 수면 해설.
 
     단(prahāṇa)은 해당 법의 득이 없어짐이고, 이계(visaṃyoga)는 그 법을 소연으로 하는 번뇌의 단절이라는 구별을 원문대로 옮겼다. ‘이미 끊어졌다’와 ‘그 대상에 관하여 남은 계박도 없다’를 동일시하지 않는다. śeṣasarvaga는 모든 남은 변행을 막연히 말하는 것이 아니라 이 예에서는 견집소단의 변행이다. 뒤의 prakāra는 번뇌 강도의 상상품·상중품 등을 가리키므로 앞의 오부와 구별하였다. 이 단위는 삼세에 관한 방론에서 수면의 단과 계박이라는 본래 논제로 돌아오는 전환이며, 본론에 생략된 문답을 새로 보충하지 않았다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Anusayanirdesa_V_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

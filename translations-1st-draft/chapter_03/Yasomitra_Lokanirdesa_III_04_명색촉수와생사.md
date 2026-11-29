@@ -2,7 +2,11 @@
 
 ## 04. 명색·촉·수·사식과 생사의 과정
 
-범어·한국어 대역 | III.30–44 | Wogihara pp.303–323.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.30–44, 303–323쪽 · III-04-001–III-04-033
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -1710,3 +1714,20 @@ pratyayaṃ labhante. anubhayabhāktve 'pi.
 [^n-iii-04-033]: 대본 위치: Wogihara p.323. 화자: 야쇼미뜨라; 『구사론』 본문 인용; 문답.
 
     이계득은 visaṃyogaprāpti이며, 필경(ātyantika)이라는 한정을 보존하였다. samyaktva·mithyātva는 정성·사성으로 옮겼다. 순해탈분을 얻은 이에게도 무간업을 지을 가능성과 열반에 이르는 기한의 미결정이 남는다는 문맥을 성자의 결정성과 구별하였다. 극칠반유·가가·일간은 각각 saptakṛtvaḥparama·kulaṃkula·ekavīcika이다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

@@ -2,7 +2,11 @@
 
 ## 03. 순결택분과 순해탈분
 
-원문·한국어 대역 | VI.18–26 | Wogihara pp.532–541.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VI.18–26, 532–541쪽 · VI-03-001–VI-03-011
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -654,3 +658,20 @@ deveṣu prajñāsti nirvedo nāstīti. ato manuṣyeṣv eva triṣu dvīpeṣv
     praṇidhāna는 여기서 cetanāviśeṣa, 곧 특별한 사(思)로 직접 정의된다. 앞 단위에서 원지를 뜻한 praṇidhijñāna와 구별하였다. 하나의 학처를 받아 지님을 어업에 배당한 원문의 설명과, 신·어업이 의업에서 일어난다는 관계를 그대로 옮겼다. mokṣasya bhāgaḥ prāptiḥ의 어의 풀이에 따라 ‘해탈의 분’이 해탈의 획득을 뜻함을 명시하였다.
 
     nirveda는 여기서 혜와 짝을 이루는 염리이며, 순결택분의 nirvedha, 곧 결택과 다른 단어이다. 세 주에 관한 설명은 순해탈분을 처음 이끌어 내는 조건을 논하는 이 문맥의 분류이다. 이미 성취한 법의 유지나 모든 생처의 수행 가능성 전체에 관한 무제한적인 단정으로 넓히지 않았다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Pudgalamarganirdesa_VI_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

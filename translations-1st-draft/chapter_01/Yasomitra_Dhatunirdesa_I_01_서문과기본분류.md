@@ -1,5 +1,10 @@
 # 야쇼미뜨라 『명료한 뜻풀이』 제1 분별계품 — A. 서문과 아비달마의 기본 분류
-원문서명: Sphuṭārthā Abhidharmakośavyākhyā (명료한 뜻풀이) | 저자: 야쇼미뜨라(Yaśomitra) | 출처: GRETIL 전자본, Wogihara 편(1932–1936), 서문·I.1–8, pp.1–23.[^edition]
+
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** 서문·I.1–8, 1–23쪽 · I.A001–I.A038
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다. 소제목은 편의를 위한 편집 표제이다. 화자 구분은 번역의 대괄호와 각주에 표시하고, 주요 논점·선행 주석과의 차이·범어 독해·교감 및 서지 사항은 각주에 모았다.[^method] 주요 개념어는 현장역과 권오민역의 관용을 기본으로 하였다.[^terms]
 ---
@@ -1738,3 +1743,20 @@ teṣv evāmī duḥkhādaya āryaiḥ saṃketitā na mārgasatye. tasmāt sās
 [^n-a038]: 대본 위치: Wogihara p.23. 화자: 야쇼미뜨라.
 
     이 비유는 어원만으로 술어의 외연을 결정할 수 없다는 결론이다. 따라서 ‘유위이므로 모두 고제’라는 식으로 분류를 합치면 앞서 제시한 무루도의 자리가 사라진다. 본품의 유루·무루 분류는 이 구별을 유지한 채 5온·12처·18계 분석으로 이어진다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 원문 대응과 구조 확인, 일부 중요 독법 판면 대조이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

@@ -2,7 +2,11 @@
 
 ## 02. 사생·중유·입태와 생사의 상속
 
-범어·한국어 대역 | III.8cd–19 | Wogihara pp.265–284.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.8cd–19, 265–284쪽 · III-02-001–III-02-029
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -1549,3 +1553,20 @@ neśvarādeḥ kramādibhir iti vacanāt.
 [^n-iii-02-029]: 대본 위치: Wogihara pp.283–284. 화자: 야쇼미뜨라; 『구사론』 앞선 게송 인용.
 
     pākaja는 본론 현장역의 熟變에 따라 ‘숙변’으로 옮겼다. 불·한랭·열·충격·안근과 그 결과들의 열거를 보존하였으며, 모든 열거항을 언제나 일대일로 대응시키는 설명은 덧붙이지 않았다. nityakāraṇa는 상주하는 원인이므로, 원인 일반의 존재를 부정하는 것으로 읽지 않는다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

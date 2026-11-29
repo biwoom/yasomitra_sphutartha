@@ -2,7 +2,11 @@
 
 ## 07. 변지의 성립·성취·획득과 상실
 
-원문·한국어 대역 | V.63–69 및 품말 | Wogihara pp.503–511.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** V.63–69 및 품말, 503–511쪽 · V-07-001–V-07-013
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -662,3 +666,20 @@ paṃca labhate. vītarāgapūrviṇo hi yadi parihāṇir abhaviṣyat. sa eva 
 [^n-v-07-013]: 대본 위치: Wogihara p.511. 단위: V-07-013. 화자: 주석서의 저자·품말 표기.
 
     제공본의 품말을 옮겼다. 여기에는 제4품 품말과 달리 sphuṭārthā라는 서명이 별도로 들어 있지 않으므로, 원문에 없는 서명을 품말 번역에 삽입하지 않았다. abhidharmakośavyākyāyām은 표준 철자 vyākhyāyām에 대응하는 전사형으로 이해하되 원문 철자는 보존했다. 이 결구(Wogihara p.511) 뒤의 512쪽 공백 표지와 제6품 표제는 제5품 번역 범위에 포함하지 않았다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Anusayanirdesa_V_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

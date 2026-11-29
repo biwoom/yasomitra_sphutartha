@@ -2,7 +2,11 @@
 
 ## 02. 정려지와 낙수의 해석
 
-원문·한국어 대역 | VIII.7–13 | Wogihara pp.671–677.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VIII.7–13, 671–677쪽 · VIII-02-001–VIII-02-011
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -538,3 +542,20 @@ tadvipākena te 'rthina iti kuśalacittasaṃmukhīkaraṇe yatnaṃ na kurvanti
 [^n-viii-02-011]: 대본 위치: Wogihara p.677. 단위: VIII-02-011. 화자: 야쇼미뜨라의 본송·자주 해설.
 
     대본 p.677, VIII.13. 직접 대조: 범어 본론·진제·현장 병행 `11-md` 56722–56760행; T1558,T29,148a08–17. 본론의 주어는 제2정려 이상에 태어난 이들이다. 이들이 보고 듣고 접촉하며 표업을 일으키기 위해 초정려지의 식을 현전시키는 경우를 논한다. 초정려의 선을 세상 모든 상황에서 가치 없다고 평가하는 명제가 아니다. 주석은 하위 선심을 쓰지 않는 이유로 그 낮음, 필요에 따른 하위 식의 사용, 그 이숙을 구하지 않음을 따로 설명하므로 모두 남겼다. 변화심의 소속 지와 그것이 만드는 변화의 소속 지를 구별하였으며, 제7품의 변화심 표기를 계승했다. 현재 주석 전자본은 VIII.11 다음에 VIII.13을 표시한다. 본론의 VIII.12 전체를 이 주석의 누락된 번역인 것처럼 추가하지 않았다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Samapattinirdesa_VIII_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

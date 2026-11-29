@@ -1,5 +1,10 @@
 # 야쇼미뜨라 『명료한 뜻풀이』 제2 분별근품 — 03. 심불상응행의 정립과 득·비득
-원문서명: Sphuṭārthā Abhidharmakośavyākhyā (명료한 뜻풀이) | 저자: 야쇼미뜨라(Yaśomitra) | 출처: GRETIL 전자본, Wogihara 편(1932–1936), II.36–41, pp.142–157.[^edition]
+
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** II.36–41, 142–157쪽 · II-03-001–II-03-022
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다. 제1품의 주요 용어와 문체를 이어 쓰며, 화자·독해·교감 사항은 번역의 대괄호 및 각주에서 구별하였다.[^method]
 ---
@@ -812,3 +817,20 @@ dvitīyakṣaṇotpannābhir api ṣaḍbhiḥ prāptyanuprāptibhiḥ punaḥ p
 [^n-ii-03-022]: 대본 위치: Wogihara pp.156–157. 화자: 야쇼미뜨라; 『구사론』 본문의 계산과 풍자 해설.
 
     계산은 이전 찰나들에서 생긴 모든 법에 새 득과 득득을 각각 배당하는 방식이며, 제4찰나 54개와 제5찰나 162개를 명시한다. anāvaśyakatva는 이 문맥에서 현재의 번뇌 등이 반드시 현존하거나 모든 이가 가행의 공덕을 획득한 것은 아니라는 뜻으로 읽었다. 마지막 utsava는 야쇼미뜨라 자신이 parihāsavacana라고 규정하므로 풍자적 어조를 살렸다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 원문 대응과 구조 확인, 일부 단위 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

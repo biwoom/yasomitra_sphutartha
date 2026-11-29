@@ -2,7 +2,11 @@
 
 ## 03. 십이연기의 해석과 무명
 
-범어·한국어 대역 | III.20–29 | Wogihara pp.284–303.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.20–29, 284–303쪽 · III-03-001–III-03-029
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -1538,3 +1542,20 @@ uttarapratyuttaravacanena bahu vaktavyaṃ jāyate. tasmāt tiṣṭhatv etad al
 [^n-iii-03-029]: 대본 위치: Wogihara pp.302–303. 화자: 야쇼미뜨라의 주석; 세친과 대덕 법구의 문답; 경량부의 유성 해석.
 
     mayatā는 본론 현장역의 ‘類性’에 따라 유성으로 옮겼으며, 새로운 심소 명칭으로 확정하지 않았다. 야쇼미뜨라는 해당 표현의 뜻이 확정되지 않았다고 직접 지적한 뒤 법구의 해석과 세친의 재반론을 구별한다. 전자본 navidyeti는 아만 이외의 만과 무명을 구별하는 문맥 및 뒤의 na punar avidyeti에 따라 nāvidyeti의 뜻으로 읽었다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

@@ -2,7 +2,11 @@
 
 ## 04. 율의의 수득·상실과 성취 범위
 
-범어·한국어 대역 | IV.29–45 | Wogihara pp.375–389.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** IV.29–45, 375–389쪽 · IV-04-001–IV-04-030
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 품 전체 완료 · 기획 biwoom.github.io
 
 범어 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -1349,3 +1353,20 @@ tu hetukarmadharmabhāvanād yathāsaṃbhavaṃ.
 [^n-iv-04-030]: 대본 위치: Wogihara p.389. 단위: IV-04-030. 화자: 야쇼미뜨라가 본론의 소의별 율의 분류와 그 근거를 풀이함.
 
     이 단위는 본론에서 산다 등의 부류, 북구로주인, 악취의 유정, 인간과 천신을 차례로 다루는 문맥이다. ‘수지와 삼매가 없음’은 북구로주인에 대한 설명이며, 모든 인간이나 앞의 부류 전부를 무차별하게 지칭하지 않는다. 대본 strīpuruṣāśayasya는 표제 ubhayāśraya와 현장역 二所依를 따라 여성·남성을 소의로 하는 번뇌의 뜻으로 읽었다. pratidvaṃdvabhāvād는 상대됨을 긍정하는 형태로 읽고, 이어지는 tatraivasaṃvara는 tatraivāsaṃvara의 취지, 곧 불율의의 성립으로 옮겼다. samādānabhāvāt는 앞의 samādānasamādhyabhāvāt와 본론에 따라 수지의 부재라는 부정으로 읽었다. 원문은 모두 보존했으며 독립 판면 교감은 아니다. 산다 등의 고대 분류를 현대의 특정 성정체성이나 의학적 진단명과 동일시하지 않았다. 제공 본론과 현장역 T1558, T29,80b21–80c20을 확인하였다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Karmanirdesa_IV_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 단위별 원문 대응과 부정·문답·열거 점검이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

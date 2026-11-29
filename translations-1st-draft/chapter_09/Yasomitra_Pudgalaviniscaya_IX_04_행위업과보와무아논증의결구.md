@@ -2,7 +2,11 @@
 
 ## 04. 행위·업과보와 무아 논증의 결구
 
-원문·한국어 대역 | 아집·행위자·업의 종자와 이숙·결송·파집아 종결·전서 권말 | Wogihara pp.718–723.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** 아집·행위자·업의 종자와 이숙·결송·파집아 종결·전서 권말, 718–723쪽 · IX-04-001–IX-04-010
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -592,3 +596,20 @@ graṃthakārasaṃkhyā 25000. śubhaṃ
     전서 종결의 `aṣṭamaṃ kośasthānam`은 제8 구사처이다. 앞 단위와 마찬가지로 제9로 바꾸지 않았다. 이 대본의 마지막 말은 śubhaṃ이며 그 뒤에 새 품말이나 회향문을 창작하지 않았다.
 
     `graṃthakārasaṃkhyā 25000`은 현형의 분절·계수 단위가 불명하므로 ‘문헌 분량의 수’로 잠정 옮겼다(E4). [Monier-Williams의 grantha 표제](https://sanskrit.uohyd.ac.in/SKT/MW/82.html)는 문헌·글이라는 뜻과 함께 32음절의 계수 단위에 해당하는 용법을 싣는다. 이를 직접 확인했으므로 전통적인 grantha 분량 기록과 관련될 가능성은 말할 수 있으나, 이 대본의 25000이 바로 그 단위로 정확히 계산된 것이라고 확정하지 않는다. 현대적 단어 수·한국어 어절 수·현재 제9품만의 글자 수로 환산하지 않았다. 이 권말의 독립 판면이나 사본을 직접 확인한 E3 교감은 이루어지지 않았으며, 같은 전자본의 XML과 HTML은 독립 증거가 아니다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Pudgalaviniscaya_IX_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

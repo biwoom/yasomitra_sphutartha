@@ -2,7 +2,11 @@
 
 ## 06. 겁과 세계의 성괴 및 물질론 논쟁
 
-범어·한국어 대역 | III.89–99 표제 이하 품말 | Wogihara pp.333–344.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** III.89–99 표제 이하 품말, 333–344쪽 · III-06-001–III-06-018
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-28 초고 확인 · 기획 biwoom.github.io
 
 범어 원문은 `original` 코드블록에 두고, 그 아래에 한국어 번역을 배치하였다.[^method]
 
@@ -914,3 +918,20 @@ kṛtvā. iyatā hi kālena teṣām āyuṣah parisamāptir iti.
 [^n-iii-06-018]: 대본 위치: Wogihara p.344. 화자: 주석서의 품말.
 
     원문의 kośasthāna는 여기서 『구사론』의 품을 가리킨다. 마지막 숫자 3은 품의 차례이며 게송 번호가 아니다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [이관 현황](../../docs/02_ARTIFACT_STATUS.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-28까지 초고 존재 확인 · 개별 번역일 미상**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 범위 원문 대조와 지정 쟁점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

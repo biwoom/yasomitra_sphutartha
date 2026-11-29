@@ -2,7 +2,11 @@
 
 ## 04. 사무량·해탈·승처·변처와 정법의 전승
 
-원문·한국어 대역 | VIII.29–43 및 마지막 해설 | Wogihara pp.686–695.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** VIII.29–43 및 마지막 해설, 686–695쪽 · VIII-04-001–VIII-04-017
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -855,3 +859,20 @@ na pramādyaṃ mumukṣubhir iti bhāvasādhanam iti.
     `evaṃ kaṇṭhagataṃ prāṇaṃ`이라는 현재의 분절과 형태는 원문란에서 유지한다. 바로 이어지는 `kaṇṭhagataprāṇam iva`의 풀이 및 본론의 합성어에 따라 비유로 옮겼다(E1·E2). `dośāṇāṃ`도 원형을 보존하고 앞 단위의 doṣa와 같은 ‘허물들’로 읽었다. `na pramādyam`에 대한 마지막 bhāvasādhana 설명까지 번역했다. 이 문법 지시는 앞 단위 caryate의 풀이와 같은 층위이며, 방일의 대상이라는 별도 실체나 수행 성취를 설정하는 말이 아니다.
 
     현재 XML에서 이 단위의 마지막 글은 `iti bhāvasādhanam iti.`이다. 그 뒤에 p.696의 공백 표기와 p.697의 제9품 표제가 이어진다. 따라서 이 파일에는 현재 주석에 없는 ‘제8 분별정품을 마친다’ 등의 품말을 창작하여 덧붙이지 않았다. 본론의 별도 품말은 주석의 품말을 증명하는 자료로 사용하지 않는다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Samapattinirdesa_VIII_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>

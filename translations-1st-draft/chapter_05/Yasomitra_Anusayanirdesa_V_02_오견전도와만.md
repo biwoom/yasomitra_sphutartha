@@ -2,7 +2,11 @@
 
 ## 02. 오견·전도·만의 해설
 
-원문·한국어 대역 | V.7–11 | Wogihara pp.450–458.[^edition]
+**대본** 야쇼미뜨라, *Sphuṭārthā Abhidharmakośavyākhyā*. Wogihara 편(1932–1936), GRETIL 전자본.[^edition]
+
+**범위** V.7–11, 450–458쪽 · V-02-001–V-02-010
+
+**AI 초고 번역** OpenAI GPT-6 Astra Pro · 2026-11-29 품 전체 완료 · 기획 biwoom.github.io
 
 원문 뒤에 한국어 번역을 배치하였다.[^method]
 
@@ -614,3 +618,20 @@ bhāvanāheyadharmālaṃbanatvāt.
 [^n-v-02-010]: 대본 위치: Wogihara pp.457–458. 단위: V-02-010. 화자: 야쇼미뜨라의 본론 표제와 견의 자양 작용에 대한 해설.
 
     na … vidhādayaḥ, nāsmitā의 두 부정을 각각 ‘만류 등이 생기지 않음’과 ‘아만도 생기지 않음’에 배당하였다. 둘째 na를 ‘아만만은 예외’로 옮기지 않았다. 직접 확인한 현장역 T1558, T29,101b17–24 역시 만류·아만 등을 열거하고 견·의에 의해 증장되는 양태를 설명한다. 이 단위의 관심은 견에 의해 길러지는 수소단이 그 자양을 잃어 현행하지 않는 이유에 있다. 이를 수소단 전체가 견도에서 이미 끊어졌다는 명제로 확대하지 않았다. pradeśasya bhavatṛṣṇāyāḥ는 앞 단위의 명시적인 설명과 본론의 현장 병행에 따라 유애의 일부분으로 연결하였다. 마지막 악작의 문장은 현재 주석에 있는 짧은 소단 풀이만 옮겼다. bhaganpṛṣṭhatvād는 바로 앞 bhagnapṛṣṭhatvāt와 같은 뜻으로 읽되 원형을 보존하였다.
+
+<details class="document-changelog">
+<summary>수정 변경사항</summary>
+
+**2026-11-29 · 서지 이력판 v0.2**
+
+- 첫머리의 서지와 AI 번역 정보를 세 줄로 줄였다. 초고 검토 범위의 근거는 [품별 편집 안내](Yasomitra_Anusayanirdesa_V_README_%EB%8C%80%EB%B3%B8%EA%B3%BC%ED%8E%B8%EC%A7%91%EC%95%88%EB%82%B4.md)에 있다.
+
+**2026-11-29 · 서지 이력판 v0.1**
+
+- OpenAI Codex(GPT-6 계열)가 초고의 서지, AI 번역·검토 이력과 적용 범위를 기입했다.
+
+**초고 번역 · 2026-11-29 품 전체 초고 완료**
+
+- biwoom.github.io 기획. ChatGPT의 OpenAI GPT-6 Astra Pro로 번역했다. 품별 검토 기록은 전 단위 원문·번역 대조, 일부 난점 교차 검토이며 검토 모델의 세부 버전은 미확인이다.
+
+</details>
