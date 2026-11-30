@@ -13,7 +13,9 @@
 - 완료 단위: IX-01-001–IX-01-013
 - 원문 시작: `IX (pudgalaviniścayaḥ)`
 - 원문 끝: `pudgala evāvaktavya iti. ayaṃ bhidyate. saṃskṛtam apy avaktavyam iti kṛtvā. yadi cāyam iti vistaraḥ. yady evaṃ rūpāṇi no veti na vaktavyaḥ kiṃ tarhi etad bhagavatoktaṃ rūpam anātmeti. yāvad vijñānam anātmeti. evaṃ hi bruvato vaktavya eva pudgalo nāvaktavya iti darśitaṃ bhavati.`
-- 파일 SHA-256: `85ea62317ab8a79fc9b84d1ea5f128e8a6ecaf0ba6484dd40d99e5c1b2b9d739`
+- 초고 완료 당시 SHA-256: `85ea62317ab8a79fc9b84d1ea5f128e8a6ecaf0ba6484dd40d99e5c1b2b9d739`
+- 서지 이력판 v0.1 파일 SHA-256: `a3a38c1d315832ca6144e8ae0647817b0244667ff7f1e38f81d618b04ea51937`
+- 서지 이력판 v0.2 파일 SHA-256: `fc4652c3566da51856b0c873a240ba36376680a9ce55a64c93b9a2d3c13b81b1`
 
 ### 02. 경증과 무기 및 윤회의 상속
 
@@ -22,7 +24,9 @@
 - 완료 단위: IX-02-001–IX-02-012
 - 원문 시작: `Abhidh-k-vy 703 śabdādivad iti. na rūpavijñānenopalabhyate pudgalaḥ. tadanālambanapratyayabhūtatvāt. śabdavat. ādiśabdenātra gandhavad rasavad ityādi yojyam. evaṃ śrotrādivijñānānupalabhyamānatvam asya [Tib. 368b] vaktavyam. eṣā hi dik. anena copanyāsena dharmiviśeṣaviparyayapratijñādoṣa udbhāvyata ity avagantavyaṃ. dvayaṃ pratītyeti. dvayaṃ pratītya na tu trayaṃ pratītyeti. ata idam utsūtram`
 - 원문 끝: `āgata iti. saṃtānavrṭtyā sa evety ucyate. tadvat. saiṣāṃ syāt satkāyadṛṣṭir iti. saiṣāṃ tathāgatānām ātmātmīyākārā satkāyadṛṣṭiḥ syāt. dṛḍhatarātmātmīyasnehaparigāhitabaṃdhanānām iti. ātmadṛṣṭāv ātmīyadṛṣṭau ca satyām ātmasneha ātmīyasnehaś ca bhavati. ity ato rāgo bandhanam iti kṛtvā dṛḍhīkṛtabandhanānāṃ satāṃ mokṣo dūrībhavet. naiva bhaved ity abhiprāyaḥ.`
-- 파일 SHA-256: `5cb7509d7a70aeb6812b08d1eafea9774d40e202ea7d50cd61f083fa49301083`
+- 초고 완료 당시 SHA-256: `5cb7509d7a70aeb6812b08d1eafea9774d40e202ea7d50cd61f083fa49301083`
+- 서지 이력판 v0.1 파일 SHA-256: `c6437d10ed7b102d35374e46b67b5b2054cd0c69e7080a297431e988ee4b5d39`
+- 서지 이력판 v0.2 파일 SHA-256: `2c008b32010b0632708daf1726751d35ba80f541fc099293dceb9bb834b9b3c2`
 
 ### 03. 기억·인식과 승론의 자아 비판
 
@@ -31,7 +35,9 @@
 - 완료 단위: IX-03-001–IX-03-012
 - 원문 시작: `ya ekeṣāṃ pudgalagrāha iti vātsīputrīyāṇām. ekeṣāṃ sarvanāstigrāha iti. madhyamakacittānām ity abhiprāyaḥ. smṛtiviṣayasaṃjñānvayāc cittaviśeṣād (Abhidh-k-vy 711) iti. smṛter viṣayo 'nubhūto 'rthaḥ. tatra saṃjñā sānvayo hetur asyeti smṛtiviṣayasaṃjñānvayaś cittaviśeṣaḥ. kiṃcid eva cittaṃ. na sarvam ity arthaḥ. tasmāt smaraṇaṃ bhavati pratyabhijñānaṃ vā. evam`
 - 원문 끝: `vidyamānaṃ dravyam iti. yat svalakṣaṇato vidyamānaṃ. tad dravyaṃ. ṣaṭ dravyāṇi śrāmaṇyaphalānīti. rūpaskandhādīni paṃca skandhāni śrāmaṇyaphalāny asaṃskṛtaṃ ca ṣaṣṭham iti ṣaṭ dravyāṇi bhavanti. nāpy eṣām iti. smṛtyādinaṃ. parīkṣito hy āśrayārtha iti. yathā kaḥ kasyāśrayaḥ. na hi te citrabadarādivad ādhārya iti vistareṇa.`
-- 파일 SHA-256: `6429c0236aa7af6078174d543cd594abad0eaf3a2b637e8831d77090cffdbdf8`
+- 초고 완료 당시 SHA-256: `6429c0236aa7af6078174d543cd594abad0eaf3a2b637e8831d77090cffdbdf8`
+- 서지 이력판 v0.1 파일 SHA-256: `261e0dedf1a7934f1b4990f27a0ed5f0d1ed67eade9e9d832ff46aaa997a461c`
+- 서지 이력판 v0.2 파일 SHA-256: `819fe68abe6398160172c298e5a0f9ca75716872eafb069c85f4ef282039d373`
 
 ### 04. 행위·업과보와 무아 논증의 결구
 
@@ -40,7 +46,9 @@
 - 완료 단위: IX-04-001–IX-04-010
 - 원문 시작: `Abhidh-k-vy 718 ete prakārā iti. gaurādiprakārāḥ. skaṃdheṣv ayam ity ahaṃkarāḥ. na tv ahaṃkāra iti. na tv aham ity evam ākaraḥ pratyaya ity arthaḥ. idaṃ punas tad evāyātam iti. kimarthaiṣā ṣaṣṭhī. svāmyarthā. yathā kaḥ kasyo svāmī. yathā goś caitraḥ katham asau`
 - 원문 끝: `sphuṭitaṃ madīyaiḥ śāstrāmbujaṃ budhajanabhramarā bhajantāṃ || yo 'dhitya sarvaśāstrāṇi vidvadyaśā yaśomitraḥ. | sa imāṃ kṛtavān vyākhyāṃ vyākhyāsv anyāsv asaṃtuṣṭaḥ. || tena śrībhāratībhartaḥ paramārthāgamā vyākhyā | iyaṃ devarūpasya devakalpasya kalpitā || ācāryayaśomitrakṛtāyāṃ sphuṭārthāyām abhidharmakośavyākhyāyām aṣṭamaṃ kośasthānaṃ samāptam iti. graṃthakārasaṃkhyā 25000. śubhaṃ`
-- 파일 SHA-256: `46db5a5ae4b44c74f555641f1209b6bda03944d882417a3ff5cc036520deb783`
+- 초고 완료 당시 SHA-256: `46db5a5ae4b44c74f555641f1209b6bda03944d882417a3ff5cc036520deb783`
+- 서지 이력판 v0.1 파일 SHA-256: `9962cd00934239709b9ff94c1f61ea9b02e774e2ca0d5510414cbf195463e290`
+- 서지 이력판 v0.2 파일 SHA-256: `05d004f5d13a0525a4da27a17010e32fff064bba918950a09626a87cb7464693`
 
 ## 2. 전서 원문 끝과 후속 감수의 기준
 
