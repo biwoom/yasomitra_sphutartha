@@ -10,7 +10,7 @@
 2. **실제로 확보한 산출물:** 초기 A.2–A.5 범어 추출본, A.6 연구 문서, 제1품 전체 대역, 제2품의 일곱 대역 문서, 제3품의 여섯 대역 문서와 별도 상세목차이다. 초기 원문 추출본과 당시 채팅 연구해설 전문은 별개이다.
 3. **작업·검증 기록:** 품별 원문·번역 JSON, `manifest.json`, `final_validation.json`, 문서별 검증 기록을 읽고 실제 Markdown 및 원본 XML과 다시 대조하였다. 범위·구조 검증과 번역 내용의 최종 전문 감수는 구별한다.
 
-현재 산출물의 개별 파일, 수량과 검증 한계는 [02_ARTIFACT_STATUS.md](02_ARTIFACT_STATUS.md)에 정리하였다. 대본과 대조자료의 최종 경로·성격은 [SOURCE_INVENTORY.json](../references/SOURCE_INVENTORY.json)을 기준으로 한다.
+현재 산출물의 개별 파일, 수량과 검증 한계는 [02_ARTIFACT_STATUS.md](02_ARTIFACT_STATUS.md)에 정리하였다. 대본과 대조자료의 최종 경로·성격은 [SOURCE_INVENTORY.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/SOURCE_INVENTORY.json)을 기준으로 한다.
 
 ## 1. 처음 설정된 연구 목표
 
@@ -23,7 +23,7 @@
 - 개념어의 문법·어의와 교학적 쟁점을 자세히 분석할 것.
 - 단순히 통용되는 교학 설명을 덧씌우지 않고 해당 원문의 논증을 확인할 것.
 
-현재 대역본의 전문용어가 현장역·권오민역과 연결된다는 것은 **야쇼미뜨라 주석 전체에 현장역이나 권오민역이 존재한다는 뜻이 아니다.** 한국어 문장은 야쇼미뜨라의 범어 주석을 대상으로 새로 작성되었다. 이 구별은 [제1품 대역본의 용어 각주](../translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#notes)에도 명시되어 있다.
+현재 대역본의 전문용어가 현장역·권오민역과 연결된다는 것은 **야쇼미뜨라 주석 전체에 현장역이나 권오민역이 존재한다는 뜻이 아니다.** 한국어 문장은 야쇼미뜨라의 범어 주석을 대상으로 새로 작성되었다. 이 구별은 [제1품 대역본의 용어 각주](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_%EC%84%9C%EB%AC%B8%EA%B3%BC%EA%B8%B0%EB%B3%B8%EB%B6%84%EB%A5%98.md#notes)에도 명시되어 있다.
 
 ## 2. 확인되는 진행 순서
 
@@ -46,15 +46,15 @@
 | 13 | 완료 자료의 로컬 이관 | 원문·번역·검증 기록·초기 연구자료를 구별하여 이 꾸러미로 정리하는 단계이다. 제4품 이후를 새로 번역한 단계는 아니다. |
 | 14 | 로컬 편집 개정 | 제1품을 A–D 네 본문으로 나누고 제1·2품 목차를 각각 분리했다. 두 품 424단위의 범어를 original 코드블록으로 바꾸고 단위별 원문·번역·각주와 순서를 대조했다. |
 
-초기 A.2–A.5 파일은 [research/early_studies](../research/early_studies/)에 보관한다. 이 네 파일의 본문은 **범어 원문 추출본**이며, 짧은 범위·서지·교감 안내가 있을 뿐 당시 한국어 번역 및 상세 연구해설의 완전한 회수본은 아니다.
+초기 A.2–A.5 파일은 [research/early_studies](../agents/research/early_studies/)에 보관한다. 이 네 파일의 본문은 **범어 원문 추출본**이며, 짧은 범위·서지·교감 안내가 있을 뿐 당시 한국어 번역 및 상세 연구해설의 완전한 회수본은 아니다.
 
-초기 [연구용 세부목차](../research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md)는 A–G 체계이며, 유루·무루는 B에 배치되어 있다. 후속 연구의 ‘A.6’ 및 최종 전체 대역의 A–D 체계와 편집 번호가 같지 않다. 따라서 초기 목차 번호를 현재 단위 ID로 자동 치환하지 말고 주제와 범어 범위를 대조해야 한다.
+초기 [연구용 세부목차](../agents/research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md)는 A–G 체계이며, 유루·무루는 B에 배치되어 있다. 후속 연구의 ‘A.6’ 및 최종 전체 대역의 A–D 체계와 편집 번호가 같지 않다. 따라서 초기 목차 번호를 현재 단위 ID로 자동 치환하지 말고 주제와 범어 범위를 대조해야 한다.
 
 ## 3. 사용자 질문에서 출발한 핵심 교정 사항
 
 ### 3.1 ‘율비바사’는 이 대목에서 독립 학파명이 아니다
 
-사용자는 ‘율비바사’를 학파처럼 번역한 점을 문제 삼았다. 현재 대역본이 다루는 범어는 `vinayavibhāṣākāra`이다. [제1품 A.2.2](../translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a004)의 번역·각주는 이를 ‘율장에 관한 비바사의 저자·주석가’라는 문헌·직능상의 지칭으로 처리한다.
+사용자는 ‘율비바사’를 학파처럼 번역한 점을 문제 삼았다. 현재 대역본이 다루는 범어는 `vinayavibhāṣākāra`이다. [제1품 A.2.2](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_%EC%84%9C%EB%AC%B8%EA%B3%BC%EA%B8%B0%EB%B3%B8%EB%B6%84%EB%A5%98.md#unit-a004)의 번역·각주는 이를 ‘율장에 관한 비바사의 저자·주석가’라는 문헌·직능상의 지칭으로 처리한다.
 
 이 지칭과 뒤에 등장하는 비바사사(Vaibhāṣika)를 같은 수준의 학파명으로 나열하지 않는다는 원칙도 제1품 A.5의 각주에 반영되어 있다. 이관 후에는 초기 개관이나 과거 표현에 ‘율비바사파’가 남아 있더라도, 그것만으로 별개의 학파를 설정해서는 안 된다. 현재 대역본의 해당 범어와 문맥을 먼저 확인해야 한다.
 
@@ -62,7 +62,7 @@
 
 ### 3.2 ‘무표색의 기반이 멀리 있다’는 일반 명제가 아니다
 
-사용자가 인용한 이전 문장은 “무표색처럼 통상적인 현색을 드러내지 않는 법”이라는 표현과 “그것이 의지하는 기반이 극히 먼 곳에 있으므로”라는 이유를 결합하였다. 현재 [제1품 A.2.6](../translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a008)은 다음 두 점을 분명히 구별한다.
+사용자가 인용한 이전 문장은 “무표색처럼 통상적인 현색을 드러내지 않는 법”이라는 표현과 “그것이 의지하는 기반이 극히 먼 곳에 있으므로”라는 이유를 결합하였다. 현재 [제1품 A.2.6](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_%EC%84%9C%EB%AC%B8%EA%B3%BC%EA%B8%B0%EB%B3%B8%EB%B6%84%EB%A5%98.md#unit-a008)은 다음 두 점을 분명히 구별한다.
 
 - `avijñaptyarūpiṇaḥ`를 **무표색과 무색법들**로 읽는다. 무표색을 무색법의 한 사례로 분류하지 않는다.
 - 두 번의 `yadi`가 조건을 한정한다. 해당 법들이 극히 먼 장소의 의지처와 관련되어 있다면 그 대상에 관해서도 성문·독각에게 무지가 있다는 논증이다. 무표색 일반의 소의가 본질적으로 멀다는 주장이 아니다.
@@ -71,7 +71,7 @@
 
 ### 3.3 A.6에서 전자본 독법과 독립 판본의 확인을 구별하였다
 
-[A.6 독립 연구 문서](../research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md)는 Wogihara/GRETIL 면 표기로 pp.12–15, I.4 및 I.5abc의 주석을 다룬다. 연구의 중심은 ‘번뇌의 대상이 됨’과 ‘그 대상에서 번뇌가 수증함’을 구별하는 데 있다.
+[A.6 독립 연구 문서](../agents/research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md)는 Wogihara/GRETIL 면 표기로 pp.12–15, I.4 및 I.5abc의 주석을 다룬다. 연구의 중심은 ‘번뇌의 대상이 됨’과 ‘그 대상에서 번뇌가 수증함’을 구별하는 데 있다.
 
 그 문서와 후속 제1품 A.6 각주에는 다음 독법의 대조 근거가 기록되어 있다.
 
@@ -85,7 +85,7 @@
 
 ### 3.4 전체 대역에서 추가로 구별한 판본 문제
 
-제1품 전체 대역에는 A.6 이외의 확인 사례도 있다. 예를 들어 [A.7.2](../translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_서문과기본분류.md#unit-a026)의 전자본 중간 탈락문을 1918년판에 근거하여 각주에 보충하고 번역에 반영하였다. 염의 정의에서 `abhilāṣa`와 `abhilāpa`를 구별한 사례도 각주에 남아 있다.
+제1품 전체 대역에는 A.6 이외의 확인 사례도 있다. 예를 들어 [A.7.2](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_01/Yasomitra_Dhatunirdesa_I_01_%EC%84%9C%EB%AC%B8%EA%B3%BC%EA%B8%B0%EB%B3%B8%EB%B6%84%EB%A5%98.md#unit-a026)의 전자본 중간 탈락문을 1918년판에 근거하여 각주에 보충하고 번역에 반영하였다. 염의 정의에서 `abhilāṣa`와 `abhilāpa`를 구별한 사례도 각주에 남아 있다.
 
 이 사례들을 이유로 전자본의 모든 이상을 확정 교감으로 처리하지 않았다. 확인한 판면에 근거한 독법, 제공 본론·한역과 대조한 문맥 독해, 아직 미확정인 추정은 각주의 표현으로 구별한다. 또한 제1품만 수록한 1918년판을 제2·3품의 판면 근거로 사용하지 않는다는 원칙이 후속 품의 지침에 명시되었다.
 
@@ -97,11 +97,11 @@ A.6 독립 연구 문서는 원문·번역 뒤에 화자와 문법·교학 해�
 
 제1·2품은 범어란을 Markdown 인용문으로 배치하였다. 제3품은 범어란을 `original` 코드블록으로 바꾸었고, 상세목차를 여섯 본문 문서에서 분리하였다. 이 형식 차이는 범어의 내용 변경을 의미하지 않는다. 각 품의 범어란을 다시 추출하면 공백·위치표지 정돈을 제외한 대본과 일치한다.
 
-최초 이관 때에는 제1·2품의 본문 문서에 자체 상세목차가 있었다. 이후 제1·2품의 범어 표시와 목차를 개정하고 제1품 본문을 A–D 네 문서로 나눴다. 제3품에서는 [별도 상세목차](../translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md)가 여섯 문서의 절·단위로 연결된다. 이들 소제목은 편집 표제이므로 원저자가 부여한 소제목과 동일시하지 않는다.
+최초 이관 때에는 제1·2품의 본문 문서에 자체 상세목차가 있었다. 이후 제1·2품의 범어 표시와 목차를 개정하고 제1품 본문을 A–D 네 문서로 나눴다. 제3품에서는 [별도 상세목차](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_00_%EC%83%81%EC%84%B8%EB%AA%A9%EC%B0%A8.md)가 여섯 문서의 절·단위로 연결된다. 이들 소제목은 편집 표제이므로 원저자가 부여한 소제목과 동일시하지 않는다.
 
 ## 5. 제2·3품으로 이어진 작업 원칙
 
-제2품은 이십이근, 심·심소, 득·비득, 나머지 심불상응행, 육인, 오과, 사연과 심상속의 일곱 문서로 나누었다. 제3품은 삼계와 유정 분류, 사생·중유·입태, 십이연기와 무명, 명색·촉·수·사식과 생사, 기세간과 척도, 겁·성괴와 물질론의 여섯 문서로 나누었다. 두 품 모두 **현재 문서를 완성·검증·저장한 뒤 다음 문서로 넘어가는 순서**를 적용하였다. 실제 상태는 [제2품 manifest](../work/chapter_02/manifest.json)와 [제3품 manifest](../work/chapter_03/manifest.json)에서 확인할 수 있다.
+제2품은 이십이근, 심·심소, 득·비득, 나머지 심불상응행, 육인, 오과, 사연과 심상속의 일곱 문서로 나누었다. 제3품은 삼계와 유정 분류, 사생·중유·입태, 십이연기와 무명, 명색·촉·수·사식과 생사, 기세간과 척도, 겁·성괴와 물질론의 여섯 문서로 나누었다. 두 품 모두 **현재 문서를 완성·검증·저장한 뒤 다음 문서로 넘어가는 순서**를 적용하였다. 실제 상태는 [제2품 manifest](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/manifest.json)와 [제3품 manifest](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/manifest.json)에서 확인할 수 있다.
 
 후속 번역에서는 다음 구별을 지속적으로 유지하였다.
 
@@ -111,13 +111,13 @@ A.6 독립 연구 문서는 원문·번역 뒤에 화자와 문법·교학 해�
 - 수량과 열거의 개수, 조건·부정, 문법설의 화자, 전승별 설명이 달라지는 지점을 별도로 검토한다.
 - 교학 설명은 해당 범어와 확인한 병행문에 근거한다. 기존 개관 문서의 학파 귀속이나 일반적 설명을 검증 없이 정답으로 옮기지 않는다.
 
-이 원칙과 실제 선행 용어의 확인 결과는 [제2품 번역 지침](../work/chapter_02/TRANSLATION_GUIDE.md), [제3품 번역 지침](../work/chapter_03/TRANSLATION_GUIDE.md), [제3품을 위한 선행 용어 검토](../work/chapter_03/TERMINOLOGY_REVIEW.md)에 보존되어 있다.
+이 원칙과 실제 선행 용어의 확인 결과는 [제2품 번역 지침](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/TRANSLATION_GUIDE.md), [제3품 번역 지침](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/TRANSLATION_GUIDE.md), [제3품을 위한 선행 용어 검토](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/TERMINOLOGY_REVIEW.md)에 보존되어 있다.
 
 ## 6. 제3품 말미의 번호와 범위
 
 제3품의 마지막 명시적 주석 표제는 제공 전자본에서 **III.98, 99**이다. 그 아래 이어지는 긴 주석과 품말까지 제06문서에 포함되어 있다. 이 범위를 ‘III.99까지만 번역했으므로 후반이 빠졌다’고 판단해서도 안 되고, 반대로 다른 판본을 확인하지 않은 채 III.100–102라는 새 번호를 붙여서도 안 된다.
 
-제3품의 완결 기준은 범어 대본의 제3품 표제부터 품말까지의 실제 본문 포괄이다. 이 기준에 따라 588개 원본 XML body 요소를 150개 대역 단위로 수록하였다. 품말의 마지막 숫자 `3`은 품의 차례이며 새로운 게송 번호가 아니다. 범위 설명은 [제3품 상세목차](../translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md)와 [최종 검증 기록](../work/chapter_03/final_validation.json)에 따른다.
+제3품의 완결 기준은 범어 대본의 제3품 표제부터 품말까지의 실제 본문 포괄이다. 이 기준에 따라 588개 원본 XML body 요소를 150개 대역 단위로 수록하였다. 품말의 마지막 숫자 `3`은 품의 차례이며 새로운 게송 번호가 아니다. 범위 설명은 [제3품 상세목차](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_00_%EC%83%81%EC%84%B8%EB%AA%A9%EC%B0%A8.md)와 [최종 검증 기록](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/final_validation.json)에 따른다.
 
 ## 7. 이관 이후에도 남는 미확인 사항
 

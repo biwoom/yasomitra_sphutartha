@@ -1,22 +1,28 @@
 # 산출물 현황과 검증 범위
 
-**이관 점검 기준일 2026-11-28 · 제1품 2차 대조 2026-11-29 · 제1품 3차 윤문 및 제2·3품 2차 대조 2026-11-30 · 제3품 3차 윤문 2026-12-01**
+**2026-12-01 기준**
 
-공통용어집 v1.4는 이관 전 130개 번호를 보존하고 제1품에서 13개, 제2품에서 5개, 제3품에서 3개 표제어를 보충했다. 215개 대표 용례 가운데 제1품 111행과 제3품 47행에는 1·2·3차 역문을, 제2품 53행에는 1·2차 역문을 싣는다. 제1품은 2차 검토표의 21개 묶음에서 내린 판단도 함께 읽을 수 있다. [공통용어집](../glossary/README.md) · [두 한역과 세 한국어 판본 대조](../glossary/판본대조표.md) · [제1품 21개 검토 묶음](../glossary/제1품-용어검토-21묶음.md)
+제1–9품에 1차 대역 초고가 있다. 제1–4품은 2차 학술 감수와 3차 대중윤문을 마쳤다. 제5–9품 학술본은 품 전체 감수 전이며 제9품에 별도 시범 단위가 있다. 품별 2차 차례에서 판과 인용 범위, 교정 기록과 미결 독법을 확인할 수 있다.
 
-이 문서는 현행판의 실제 파일, 완료 범위, 기계적으로 확인한 사항과 아직 전문적 검토가 필요한 사항을 구별한다. 경로는 이 꾸러미의 루트를 기준으로 한다. 개별 작업의 완료 날짜는 확인되지 않은 경우 새로 만들지 않았다.
+| 품 | 1차 대역·단위 | 2차 학술본 | 3차 대중윤문본 |
+|---|---|---|---|
+| I 분별계품 | [차례 · 177](../translations/1st-draft/chapter_01/Yasomitra_Dhatunirdesa_I_00_상세목차.md) | [v0.3](../translations/2nd-academic/chapter_01/감수현황.md) | [v0.2](../translations/3rd-public/chapter_01/README.md) |
+| II 분별근품 | [차례 · 247](../translations/1st-draft/chapter_02/Yasomitra_Indriyanirdesa_II_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_02/감수현황.md) | [v0.1](../translations/3rd-public/chapter_02/README.md) |
+| III 분별세품 | [차례 · 150](../translations/1st-draft/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_03/감수현황.md) | [v0.1](../translations/3rd-public/chapter_03/README.md) |
+| IV 분별업품 | [차례 · 192](../translations/1st-draft/chapter_04/Yasomitra_Karmanirdesa_IV_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_04/감수현황.md) | [v0.1](../translations/3rd-public/chapter_04/README.md) |
+| V 분별수면품 | [차례 · 93](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_00_상세목차.md) | 품 감수 전 | 윤문 전 |
+| VI 분별현성품 | [차례 · 123](../translations/1st-draft/chapter_06/Yasomitra_Pudgalamarganirdesa_VI_00_상세목차.md) | 품 감수 전 | 윤문 전 |
+| VII 분별지품 | [차례 · 68](../translations/1st-draft/chapter_07/Yasomitra_Jnananirdesa_VII_00_상세목차.md) | 품 감수 전 | 윤문 전 |
+| VIII 분별정품 | [차례 · 56](../translations/1st-draft/chapter_08/Yasomitra_Samapattinirdesa_VIII_00_상세목차.md) | 품 감수 전 | 윤문 전 |
+| IX 파집아품 | [차례 · 47](../translations/1st-draft/chapter_09/Yasomitra_Pudgalaviniscaya_IX_00_상세목차.md) | [시범 IX-02-001](../translations/2nd-academic/chapter_09/IX-02-001.md) | 윤문 전 |
 
-2026-12-01에 제3 분별세품 2차 학술본 v0.1을 저본으로 58절·150개 대역의 3차 대중윤문본 v0.1을 작성했다. 여섯 읽기 원고에 절별 안내, 비교표 6개, 독해 질문과 풀이 12쌍을 실었다. 저본의 불꽃 비유에서 한자 오기 한 곳을 발견해 정오에 연결했다. [제3품 대중윤문본 차례와 검토 범위](../translations-3rd-public/chapter_03/README.md) · [학술본 후속 정오·수치 보충](../translations-2nd-academic/chapter_03/교정기록.md#public-addenda)
+품 단위 학술 감수를 이어 갈 때의 다음 범위는 제5품이다. [제5품 대본과 편집 안내](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_README_대본과편집안내.md) · [제5품 용어와 독법](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_용어와독법기록.md)
 
-2026-11-30에 제3 분별세품 6개 본문, 58절 150개 대역의 2차 학술 감수를 마쳤다. GRETIL 전사와 한국어 전 단위를 대조했고, 53개 대역의 판독주에서 인쇄판 독법·번역자의 보충·남은 문제를 밝혔다. [제3품 학술본 차례·인용 안내](../translations-2nd-academic/chapter_03/감수현황.md) · [단위별 교정 기록](../translations-2nd-academic/chapter_03/교정기록.md) · [용어 검토](../translations-2nd-academic/chapter_03/용어검토.md)
+공통용어집 v1.5는 이관 전 130개 번호를 보존하고 제1품에서 13개, 제2품에서 5개, 제3품에서 3개 표제어를 보충했다. 215개 대표 용례 가운데 제1품 111행, 제2품 53행, 제3품 47행, 제4품 2행에는 1·2·3차의 역문을 함께 싣는다. [공통용어집](../agents/glossary/README.md) · [두 한역과 세 판본 대조](../agents/glossary/판본대조표.md) · [제1품 21개 검토 묶음](../agents/glossary/제1품-용어검토-21묶음.md)
 
-2026-11-30에 제2 분별근품 70절 247개 대역 단위를 범어와 대조해 2차 학술본 v0.1을 작성했다. 인쇄본에서 확인한 독법과 문맥상 보충은 단위별로 기록했다. [제2품 학술본 차례·인용 안내](../translations-2nd-academic/chapter_02/감수현황.md) · [단위별 교정 기록](../translations-2nd-academic/chapter_02/교정기록.md) · [제2품 용어 검토](../translations-2nd-academic/chapter_02/용어검토.md)
+아래 1–6절은 2026-11-28 이관에서 확인한 자료와 범위다. 당시 JSON과 보고서는 해당 시점의 고정판으로 연결한다. 현행 원고와 사용 중인 검수 명령은 위 차례 및 [로컬 검수 도구](../agents/guides/tools.md)를 참조한다.
 
-2026-11-30에 제1품 2차 학술본 v0.3을 저본으로 서문부터 품말까지 177개 대역 단위의 3차 대중윤문본 v0.2를 작성했다. 불교학과 학부 1학년 독자를 위한 여덟 읽기 원고에 범어 대조 링크, 독해 질문과 풀이를 실었다. [제1품 대중윤문본 차례](../translations-3rd-public/chapter_01/README.md) · [3차 대중출판 윤문 지침](../translations-3rd-public/윤문지침.md)
-
-2026-11-29에 제1 분별계품 177개 대역 단위 전체의 부정·한정과 발언 주체를 다시 대조하여 2차 학술본 제1품 v0.3에 반영했다. 범어 인쇄판과 한국어 대역, 단위별 역주와 미결 독법은 별도 감수본에 수록했다. 아래의 2026-11-28 집계는 이관 당시의 기록이다. [제1품 2차 감수 현황](../translations-2nd-academic/chapter_01/감수현황.md) · [판본과 인용 안내](../translations-2nd-academic/chapter_01/해제와인용안내.md)
-
-## 1. 현재 확보된 완역의 범위
+## 1. 2026-11-28 이관 당시 집계한 완역의 범위
 
 **제1·2·3품의 범어·한국어 대역 본문은 17개 Markdown 문서, 총 574개 대역 단위이다.** 품별 상세목차 세 문서를 더하면 읽기용 Markdown은 20개이다. A.6 독립 연구 문서는 제1품과 범위가 중복되므로 이 합계에 더하지 않았다.
 
@@ -27,7 +33,7 @@
 | III 분별세품 | 6 | 588 | 150 | 58 | 162 | 146,781 |
 | 합계 | **17** | **1,907** | **574** | **174** | **612** | **535,725** |
 
-수치는 [제1품 최종 검증](../work/chapter_01/final_validation.json), [제2품 최종 검증](../work/chapter_02/final_validation.json), [제3품 최종 검증](../work/chapter_03/final_validation.json) 및 실제 파일의 재집계 결과이다. ‘대역 단위’와 ‘편집 절’은 작업을 위해 나눈 단위이며, 원저자의 문단 수·문장 수·게송 수와 같지 않다. 한국어 문자 수는 작업 JSON의 `translation` 문자열을 합한 값이며 각주·목차·원문은 포함하지 않는다. 원본 XML body 요소 수에는 위치 표지 등도 포함된다.
+수치는 [제1품 최종 검증](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_01/final_validation.json), [제2품 최종 검증](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/final_validation.json), [제3품 최종 검증](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/final_validation.json) 및 실제 파일의 재집계 결과이다. ‘대역 단위’와 ‘편집 절’은 작업을 위해 나눈 단위이며, 원저자의 문단 수·문장 수·게송 수와 같지 않다. 한국어 문자 수는 작업 JSON의 `translation` 문자열을 합한 값이며 각주·목차·원문은 포함하지 않는다. 원본 XML body 요소 수에는 위치 표지 등도 포함된다.
 
 모든 범위에 번역이 있고 원문 수록 범위가 확인된 상태를 **완역 초고 완료**로 표현한다. 이를 모든 독법·학설 귀속·문법 해석의 최종 감수가 끝난 상태와 동일시하지 않는다.
 
@@ -45,7 +51,7 @@
 
 ### 3.1 제1 「분별계품」
 
-기준 파일: [제1품 상세목차](../translations/chapter_01/Yasomitra_Dhatunirdesa_I_00_상세목차.md)
+기준 파일: [제1품 상세목차](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_01/Yasomitra_Dhatunirdesa_I_00_%EC%83%81%EC%84%B8%EB%AA%A9%EC%B0%A8.md)
 
 | 항목 | 확인 내용 |
 |---|---|
@@ -58,41 +64,41 @@
 | 검증 | 원문 177단위의 재추출 일치, 번역 ID 대응, 각주·내부 링크, 검증 기록의 SHA-256 일치 |
 | 감수 수준 | 범위·구조가 확인된 전체 번역 초고. 제1품의 일부 중요 독법은 1918년판 판면과 대조하였지만 전편의 모든 이문을 조사한 비판교정본은 아님. |
 
-작업 증거는 [work/chapter_01](../work/chapter_01/)의 `all_source_units.json`, `verified_source.json`, `source_blocks.json`, `segment_A`–`segment_D`의 원문·번역 JSON, `final_validation.json`이다. 재점검에서 `all_source_units.json`·`verified_source.json`·네 구간 원문 JSON의 결합 결과가 동일함을 확인하였다.
+작업 증거는 [work/chapter_01](https://github.com/biwoom/yasomitra_sphutartha/tree/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_01)의 `all_source_units.json`, `verified_source.json`, `source_blocks.json`, `segment_A`–`segment_D`의 원문·번역 JSON, `final_validation.json`이다. 재점검에서 `all_source_units.json`·`verified_source.json`·네 구간 원문 JSON의 결합 결과가 동일함을 확인하였다.
 
 ### 3.2 제2 「분별근품」 — 일곱 문서
 
-모든 행은 실제 Markdown과 문서별 검증 기록을 확인하였다. [manifest](../work/chapter_02/manifest.json)의 일곱 문서 상태는 모두 `saved`이며, [최종 검증 기록](../work/chapter_02/final_validation.json)에 전체 완료와 저장 완료가 기록되어 있다.
+모든 행은 실제 Markdown과 문서별 검증 기록을 확인하였다. [manifest](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/manifest.json)의 일곱 문서 상태는 모두 `saved`이며, [최종 검증 기록](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/final_validation.json)에 전체 완료와 저장 완료가 기록되어 있다.
 
 | 번호·파일 | 대본 표제 범위 | Wogihara 면 표지 | 대역 단위 | 절 | 각주 |
 |---|---|---|---:|---:|---:|
-| [01 이십이근](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_01_이십이근.md) | II.1–22 | pp.93–123 | 44 | 18 | 46 |
-| [02 공생과 심·심소](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_공생과심심소.md) | II.23–35 | pp.123–142 | 32 | 13 | 34 |
-| [03 득·비득](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_03_득과비득.md) | II.36–41 | pp.142–157 | 22 | 5 | 24 |
-| [04 심불상응행](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_04_심불상응행.md) | II.42–49 | pp.157–188 | 49 | 12 | 51 |
-| [05 육인](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_05_육인.md) | II.50–56ab | pp.188–216 | 44 | 10 | 46 |
-| [06 오과와 인과](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_06_오과와인과.md) | II.56cd–62ab | pp.216–232 | 24 | 5 | 26 |
-| [07 사연과 심상속](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_사연과심상속.md) | II.62cd–74·품말 | pp.232–252 | 32 | 7 | 34 |
+| [01 이십이근](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_01_%EC%9D%B4%EC%8B%AD%EC%9D%B4%EA%B7%BC.md) | II.1–22 | pp.93–123 | 44 | 18 | 46 |
+| [02 공생과 심·심소](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_02_%EA%B3%B5%EC%83%9D%EA%B3%BC%EC%8B%AC%EC%8B%AC%EC%86%8C.md) | II.23–35 | pp.123–142 | 32 | 13 | 34 |
+| [03 득·비득](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_03_%EB%93%9D%EA%B3%BC%EB%B9%84%EB%93%9D.md) | II.36–41 | pp.142–157 | 22 | 5 | 24 |
+| [04 심불상응행](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_04_%EC%8B%AC%EB%B6%88%EC%83%81%EC%9D%91%ED%96%89.md) | II.42–49 | pp.157–188 | 49 | 12 | 51 |
+| [05 육인](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_05_%EC%9C%A1%EC%9D%B8.md) | II.50–56ab | pp.188–216 | 44 | 10 | 46 |
+| [06 오과와 인과](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_06_%EC%98%A4%EA%B3%BC%EC%99%80%EC%9D%B8%EA%B3%BC.md) | II.56cd–62ab | pp.216–232 | 24 | 5 | 26 |
+| [07 사연과 심상속](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_07_%EC%82%AC%EC%97%B0%EA%B3%BC%EC%8B%AC%EC%83%81%EC%86%8D.md) | II.62cd–74·품말 | pp.232–252 | 32 | 7 | 34 |
 | 합계 | 품명부터 품말까지 | pp.93–252 | **247** | **70** | **261** |
 
-원본 XML body 범위는 502–1320번 요소이다. 본문 일곱 문서는 1,238,001바이트이며 범어는 original 코드블록에 실었다. [제2품 상세목차](../translations/chapter_02/Yasomitra_Indriyanirdesa_II_00_상세목차.md)에서 각 절과 대역 단위로 이동할 수 있다.
+원본 XML body 범위는 502–1320번 요소이다. 본문 일곱 문서는 1,238,001바이트이며 범어는 original 코드블록에 실었다. [제2품 상세목차](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_02/Yasomitra_Indriyanirdesa_II_00_%EC%83%81%EC%84%B8%EB%AA%A9%EC%B0%A8.md)에서 각 절과 대역 단위로 이동할 수 있다.
 
 문서의 `method` 각주는 모두 전품의 대역을 위한 **번역 초고**라는 성격과 판본 대조의 한계를 명시한다. 제1품만 수록한 1918년판은 제2품 판면의 근거가 아니다. 병행 본론·한역과 대조한 독해를 독립 인쇄본에 의한 확정 교감과 혼동하지 않는다.
 
 ### 3.3 제3 「분별세품」 — 여섯 문서와 별도 상세목차
 
-목차 파일: [Yasomitra_Lokanirdesa_III_00_상세목차.md](../translations/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md)
+목차 파일: [Yasomitra_Lokanirdesa_III_00_상세목차.md](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_00_%EC%83%81%EC%84%B8%EB%AA%A9%EC%B0%A8.md)
 
-모든 행은 실제 Markdown과 문서별 검증 기록을 확인하였다. [manifest](../work/chapter_03/manifest.json)의 여섯 문서 상태는 모두 `saved`이다. [최종 검증 기록](../work/chapter_03/final_validation.json)에는 여섯 번역문서와 별도 목차, 원문 일치·목차 연결 및 기존 제3품 ZIP 검사 결과가 기록되어 있다.
+모든 행은 실제 Markdown과 문서별 검증 기록을 확인하였다. [manifest](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/manifest.json)의 여섯 문서 상태는 모두 `saved`이다. [최종 검증 기록](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/final_validation.json)에는 여섯 번역문서와 별도 목차, 원문 일치·목차 연결 및 기존 제3품 ZIP 검사 결과가 기록되어 있다.
 
 | 번호·파일 | 대본 표제 범위 | Wogihara 면 표지 | 대역 단위 | 절 | 각주 |
 |---|---|---|---:|---:|---:|
-| [01 삼계와 유정 분류](../translations/chapter_03/Yasomitra_Lokanirdesa_III_01_삼계와유정분류.md) | III.1–8ab | pp.253–265 | 19 | 5 | 21 |
-| [02 사생·중유·입태](../translations/chapter_03/Yasomitra_Lokanirdesa_III_02_사생중유입태.md) | III.8cd–19 | pp.265–284 | 29 | 7 | 31 |
-| [03 십이연기와 무명](../translations/chapter_03/Yasomitra_Lokanirdesa_III_03_십이연기와무명.md) | III.20–29 | pp.284–303 | 29 | 9 | 31 |
-| [04 명색·촉·수와 생사](../translations/chapter_03/Yasomitra_Lokanirdesa_III_04_명색촉수와생사.md) | III.30–44 | pp.303–323 | 33 | 12 | 35 |
-| [05 기세간과 척도](../translations/chapter_03/Yasomitra_Lokanirdesa_III_05_기세간과척도.md) | III.45–88 | pp.324–333 | 22 | 18 | 24 |
-| [06 겁·성괴·물질론](../translations/chapter_03/Yasomitra_Lokanirdesa_III_06_겁성괴물질론.md) | III.89–99 표제 이하 품말 | pp.333–344 | 18 | 7 | 20 |
+| [01 삼계와 유정 분류](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_01_%EC%82%BC%EA%B3%84%EC%99%80%EC%9C%A0%EC%A0%95%EB%B6%84%EB%A5%98.md) | III.1–8ab | pp.253–265 | 19 | 5 | 21 |
+| [02 사생·중유·입태](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_02_%EC%82%AC%EC%83%9D%EC%A4%91%EC%9C%A0%EC%9E%85%ED%83%9C.md) | III.8cd–19 | pp.265–284 | 29 | 7 | 31 |
+| [03 십이연기와 무명](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_03_%EC%8B%AD%EC%9D%B4%EC%97%B0%EA%B8%B0%EC%99%80%EB%AC%B4%EB%AA%85.md) | III.20–29 | pp.284–303 | 29 | 9 | 31 |
+| [04 명색·촉·수와 생사](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_04_%EB%AA%85%EC%83%89%EC%B4%89%EC%88%98%EC%99%80%EC%83%9D%EC%82%AC.md) | III.30–44 | pp.303–323 | 33 | 12 | 35 |
+| [05 기세간과 척도](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_05_%EA%B8%B0%EC%84%B8%EA%B0%84%EA%B3%BC%EC%B2%99%EB%8F%84.md) | III.45–88 | pp.324–333 | 22 | 18 | 24 |
+| [06 겁·성괴·물질론](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/translations/chapter_03/Yasomitra_Lokanirdesa_III_06_%EA%B2%81%EC%84%B1%EA%B4%B4%EB%AC%BC%EC%A7%88%EB%A1%A0.md) | III.89–99 표제 이하 품말 | pp.333–344 | 18 | 7 | 20 |
 | 합계 | 품명부터 품말까지 | pp.253–344 | **150** | **58** | **162** |
 
 원본 XML body 범위는 1322–1909번 요소이다. 여섯 번역문서의 합계 크기는 745,044바이트이며, 별도 목차의 크기는 이 값에 포함하지 않는다. 범어는 모두 `original` 코드블록에 들어 있고, 문서 본문에는 상세목차를 중복하지 않았다.
@@ -101,19 +107,19 @@
 
 ## 4. 초기 연구자료: 확보 여부와 자료 성격
 
-다음 자료는 [research/early_studies](../research/early_studies/)에서 실제 파일을 확인하였다. 초기 추출본과 최종 대역의 표제·범위·교감 방침이 반드시 동일하지 않으므로, 과거 파일을 현재 기준본에 덮어쓰지 않는다.
+다음 자료는 [research/early_studies](../agents/research/early_studies/)에서 실제 파일을 확인하였다. 초기 추출본과 최종 대역의 표제·범위·교감 방침이 반드시 동일하지 않으므로, 과거 파일을 현재 기준본에 덮어쓰지 않는다.
 
 | 자료 | 확인된 내용 | 상태·사용상 구별 |
 |---|---|---|
-| [A.2 귀경게 범어 원문 전문](../research/early_studies/Yasomitra_A2_귀경게_주석_범어원문_전문.md) | 세친 귀경게와 그 주석의 범어 추출, 파일 안내상 pp.2–8 | 실물 확보. 한국어 번역·상세해설 전체 파일이 아님. |
-| [A.3 아비달마 정의·승의세속 범어](../research/early_studies/Yasomitra_A3_아비달마정의_승의세속_범어원문.md) | I.2ab 및 관련 주석의 범어 추출, 파일 안내상 pp.8–10 | 실물 확보. 본문의 대역은 현재 제1품 A.3에서 확인해야 함. |
-| [A.4 명칭의 두 해석 범어](../research/early_studies/Yasomitra_A4_명칭의_두_해석_범어원문.md) | I.2cd, p.10의 범어 추출 | 실물 확보. 당시 채팅 연구해설 전문의 회수본이 아님. |
-| [A.5 설법 목적·전승 주체 범어](../research/early_studies/Yasomitra_A5_아비달마설법의목적과전승주체_범어원문.md) | I.3, 파일 안내상 pp.10–12의 범어 추출과 대조용 본송 | 실물 확보. 본송 대조용 삽입과 주석 추출을 구별해야 함. |
-| [A.6 유루·무루 완역 연구](../research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md) | I.4·I.5abc, pp.12–15, 20개 논리 단위의 원문·번역·화자·문법 및 교학 해설 | 실물 확보. 상세 연구 문서이며 제1품 전체 대역 A.6과 범위 중복. |
-| [초기 분별계품 범어 Markdown](../research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_Sanskrit.md) | 초기 전품 범어 추출, 면수·티베트어 대조 표지 등 보존 | 실물 확보. 한국어 완역본이 아니며 현재 정규화 원문 JSON과 형식이 다름. |
-| [초기 분별계품 XML](../research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_original.xml) | 제1품 부분 XML, body 500요소 | 실물 확보. 추출 경계가 후속 완역의 body 500요소와 다름. 아래 설명 참조. |
-| [초기 연구용 세부목차](../research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md) | A–G로 편집한 주제 목차 | 실물 확보. 후속 A.6 및 전체 대역 A–D 체계와 번호가 다름. |
-| [A.6 원문 작업 JSON](../research/early_studies/a6_units.json)·[번역 작업 JSON](../research/early_studies/a6_translation_units.json) | 원형·정규화 원문·20개 구간·독법 및 번역·각주 작업 자료 | 실물 확보. 독립 연구 문서 생성에 사용한 중간 자료이며 별도 완역량으로 계산하지 않음. |
+| [A.2 귀경게 범어 원문 전문](../agents/research/early_studies/Yasomitra_A2_귀경게_주석_범어원문_전문.md) | 세친 귀경게와 그 주석의 범어 추출, 파일 안내상 pp.2–8 | 실물 확보. 한국어 번역·상세해설 전체 파일이 아님. |
+| [A.3 아비달마 정의·승의세속 범어](../agents/research/early_studies/Yasomitra_A3_아비달마정의_승의세속_범어원문.md) | I.2ab 및 관련 주석의 범어 추출, 파일 안내상 pp.8–10 | 실물 확보. 본문의 대역은 현재 제1품 A.3에서 확인해야 함. |
+| [A.4 명칭의 두 해석 범어](../agents/research/early_studies/Yasomitra_A4_명칭의_두_해석_범어원문.md) | I.2cd, p.10의 범어 추출 | 실물 확보. 당시 채팅 연구해설 전문의 회수본이 아님. |
+| [A.5 설법 목적·전승 주체 범어](../agents/research/early_studies/Yasomitra_A5_아비달마설법의목적과전승주체_범어원문.md) | I.3, 파일 안내상 pp.10–12의 범어 추출과 대조용 본송 | 실물 확보. 본송 대조용 삽입과 주석 추출을 구별해야 함. |
+| [A.6 유루·무루 완역 연구](../agents/research/early_studies/Yasomitra_A6_유루법과무루법_범어완역연구.md) | I.4·I.5abc, pp.12–15, 20개 논리 단위의 원문·번역·화자·문법 및 교학 해설 | 실물 확보. 상세 연구 문서이며 제1품 전체 대역 A.6과 범위 중복. |
+| [초기 분별계품 범어 Markdown](../agents/research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_Sanskrit.md) | 초기 전품 범어 추출, 면수·티베트어 대조 표지 등 보존 | 실물 확보. 한국어 완역본이 아니며 현재 정규화 원문 JSON과 형식이 다름. |
+| [초기 분별계품 XML](../agents/research/early_studies/Yasomitra_Sphutartha_Dhatunirdesa_I_original.xml) | 제1품 부분 XML, body 500요소 | 실물 확보. 추출 경계가 후속 완역의 body 500요소와 다름. 아래 설명 참조. |
+| [초기 연구용 세부목차](../agents/research/early_studies/Yasomitra_Dhatunirdesa_I_Study_TOC.md) | A–G로 편집한 주제 목차 | 실물 확보. 후속 A.6 및 전체 대역 A–D 체계와 번호가 다름. |
+| [A.6 원문 작업 JSON](../agents/research/early_studies/a6_units.json)·[번역 작업 JSON](../agents/research/early_studies/a6_translation_units.json) | 원형·정규화 원문·20개 구간·독법 및 번역·각주 작업 자료 | 실물 확보. 독립 연구 문서 생성에 사용한 중간 자료이며 별도 완역량으로 계산하지 않음. |
 
 ### 초기 추출 경계의 차이
 
@@ -136,7 +142,7 @@
 
 ### 5.1 전체 대본 → 작업 원문
 
-대상은 [GRETIL 전체 XML](../sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.xml)이다. 품별 `source_blocks.json`에 저장된 요소 범위를 원본 XML의 같은 위치와 대조하였다.
+대상은 [GRETIL 전체 XML](../agents/sources/gretil/Yasomitra-Sphutartha-Wogihara-GRETIL.xml)이다. 품별 `source_blocks.json`에 저장된 요소 범위를 원본 XML의 같은 위치와 대조하였다.
 
 - 제2·3품의 저장된 각 원문 요소는 XML의 해당 요소에서 얻은 문자열과 일치한다.
 - 제1품의 서문 게송 8개 요소는 앞뒤 개행이 제거되어 있어 문자열 바이트가 동일하지 않지만, 차이는 공백뿐이다.
@@ -169,23 +175,23 @@
 
 | 증거 종류 | 꾸러미 안의 경로 | 읽는 목적 |
 |---|---|---|
-| 제1품 최종 수량·해시 | [work/chapter_01/final_validation.json](../work/chapter_01/final_validation.json) | 177단위·46절·189개 각주 정의와 문서별 해시 확인 |
-| 제1품 정규화 원문 | [work/chapter_01/all_source_units.json](../work/chapter_01/all_source_units.json) | 전체 범위·단위 ID·원문 순서의 기준 |
-| 제2품 문서 구성·저장기록 | [work/chapter_02/manifest.json](../work/chapter_02/manifest.json) | 일곱 범위와 문서별 저장 상태 확인 |
-| 제2품 전체 검증 | [work/chapter_02/final_validation.json](../work/chapter_02/final_validation.json) | 819요소·247단위와 전체 구조 검증 기록 |
+| 제1품 최종 수량·해시 | [work/chapter_01/final_validation.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_01/final_validation.json) | 177단위·46절·189개 각주 정의와 문서별 해시 확인 |
+| 제1품 정규화 원문 | [work/chapter_01/all_source_units.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_01/all_source_units.json) | 전체 범위·단위 ID·원문 순서의 기준 |
+| 제2품 문서 구성·저장기록 | [work/chapter_02/manifest.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/manifest.json) | 일곱 범위와 문서별 저장 상태 확인 |
+| 제2품 전체 검증 | [work/chapter_02/final_validation.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_02/final_validation.json) | 819요소·247단위와 전체 구조 검증 기록 |
 | 제2품 개별 검증 | `work/chapter_02/part_01_validation.json`부터 `part_07_validation.json` | 문서별 원문 일치·단위 수·해시 확인 |
-| 제3품 문서 구성·저장기록 | [work/chapter_03/manifest.json](../work/chapter_03/manifest.json) | 여섯 범위와 저장 상태 확인 |
-| 제3품 전체 검증 | [work/chapter_03/final_validation.json](../work/chapter_03/final_validation.json) | 588요소·150단위·목차·기존 ZIP 검사 기록 |
+| 제3품 문서 구성·저장기록 | [work/chapter_03/manifest.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/manifest.json) | 여섯 범위와 저장 상태 확인 |
+| 제3품 전체 검증 | [work/chapter_03/final_validation.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/work/chapter_03/final_validation.json) | 588요소·150단위·목차·기존 ZIP 검사 기록 |
 | 제3품 개별 검증·목차 데이터 | `work/chapter_03/part_01_validation.json`부터 `part_06_validation.json`, 각 `part_*_toc.json` | 원문 코드블록과 본문·목차의 대응 확인 |
-| 대본·대조자료의 역할 | [references/SOURCE_INVENTORY.json](../references/SOURCE_INVENTORY.json) | 전체 XML, 범한대조, 한역 XML 및 기존 개관의 성격·경로 구별 |
+| 대본·대조자료의 역할 | [references/SOURCE_INVENTORY.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/SOURCE_INVENTORY.json) | 전체 XML, 범한대조, 한역 XML 및 기존 개관의 성격·경로 구별 |
 
-작업 기록 내부에 이관 전 작업공간의 절대경로가 남아 있을 수 있다. 그것은 당시 기록의 일부이며 새 로컬 환경의 위치를 보장하지 않는다. 실제 읽기용 대역 파일은 `translations/chapter_01`, `translations/chapter_02`, `translations/chapter_03`을 기준으로 찾는다.
+작업 기록 내부에 이관 전 작업공간의 절대경로가 남아 있을 수 있다. 그것은 당시 기록의 일부이며 새 로컬 환경의 위치를 보장하지 않는다. 현행 대역은 [translations/1st-draft/](../translations/1st-draft/)의 각 품 차례에서 찾는다.
 
 ## 7. 아직 확인되었다고 말할 수 없는 사항
 
 ### 번역의 전문 감수
 
-현재 파일들은 제공 범어 대본을 끝까지 수록한 전체 대역 초고이다. 기계적 범위 검증, 선택한 구절의 본론·한역 대조, 일부 중요 독법의 판면 확인과 상호 검토를 거쳤으나, **전 문장에 대한 독립 전문가 최종 감수 완료를 입증하는 기록은 없다.** 제1·2품의 ‘완료’를 특히 ‘완전 감수 완료’와 바꾸어 적지 않는다. 같은 한계는 제3품에도 적용된다.
+1차 대역 초고는 제공 범어 대본을 각 품 끝까지 수록한다. 기계적 범위 검증, 선택한 구절의 본론·한역 대조, 일부 중요 독법의 판면 확인과 상호 검토를 거쳤으나, **전 문장에 대한 독립 전문가 최종 감수 완료를 입증하는 기록은 없다.** 품별 상태는 초고 범위, AI 대조·윤문 범위, 독립 전문가 감수 여부를 각각 보여 준다.
 
 ### 모든 판본·사본의 대조
 
@@ -195,7 +201,7 @@ GRETIL XML과 HTML은 동일 전사 계열이다. 독립된 두 판본의 일치
 
 ### 기존 개관과 1차 자료
 
-`research/prior_overviews`의 기존 개관은 연구 이력을 보존하는 자료이다. 그 안의 학파 귀속·주제 요약을 현재 원문 대역의 검증 결과로 자동 승격하지 않는다. 예컨대 중유 논쟁의 익명 반대자를 경량부와 곧바로 동일시하는 설명은 해당 범어·화자 근거를 별도로 확인해야 한다. 자료별 권위 수준은 [SOURCE_INVENTORY.json](../references/SOURCE_INVENTORY.json)에 구별되어 있다.
+`agents/research/prior_overviews/`의 기존 개관은 연구 이력을 보존하는 자료이다. 그 안의 학파 귀속·주제 요약을 현재 원문 대역의 검증 결과로 자동 승격하지 않는다. 예컨대 중유 논쟁의 익명 반대자를 경량부와 곧바로 동일시하는 설명은 해당 범어·화자 근거를 별도로 확인해야 한다. 자료별 권위 수준은 [SOURCE_INVENTORY.json](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/SOURCE_INVENTORY.json)에 구별되어 있다.
 
 ### 초기 답변과 시간 이력
 
@@ -203,4 +209,4 @@ GRETIL XML과 HTML은 동일 전사 계열이다. 독립된 두 판본의 일치
 
 ### 이후 품의 번역
 
-현재 완역으로 확인되는 범위는 제1·2·3품이다. 전체 범어 대본이나 후속 품의 기존 개관이 들어 있다고 해서 제4품 이후의 야쇼미뜨라 주석 전체 한국어 대역이 완료된 것은 아니다.
+이관 당시 위 집계에서 확인한 완역은 제1·2·3품이다. 제4품은 이후 품별 자료에서 192개 대역을 확인하여 2차 학술본과 3차 대중윤문본을 마련했다. [제4품 학술본](../translations/2nd-academic/chapter_04/감수현황.md) · [제4품 대중윤문본](../translations/3rd-public/chapter_04/README.md)
