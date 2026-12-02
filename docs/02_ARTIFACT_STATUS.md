@@ -1,8 +1,8 @@
 # 산출물 현황과 검증 범위
 
-**2026-12-01 기준**
+**2026-12-02 기준**
 
-제1–9품에 1차 대역 초고가 있다. 제1–4품은 2차 학술 감수와 3차 대중윤문을 마쳤다. 제5–9품 학술본은 품 전체 감수 전이며 제9품에 별도 시범 단위가 있다. 품별 2차 차례에서 판과 인용 범위, 교정 기록과 미결 독법을 확인할 수 있다.
+제1–9품 1,153대역의 1차 대역 초고, 2차 학술본, 3차 대중윤문본이 갖춰졌다. 학술본은 범어와 대조했고, 윤문본은 같은 번호의 학술본을 저본으로 삼았다. 품별 2차 차례에서 판과 인용 범위, 교정 기록과 미결 독법을 확인할 수 있다.
 
 | 품 | 1차 대역·단위 | 2차 학술본 | 3차 대중윤문본 |
 |---|---|---|---|
@@ -10,15 +10,15 @@
 | II 분별근품 | [차례 · 247](../translations/1st-draft/chapter_02/Yasomitra_Indriyanirdesa_II_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_02/감수현황.md) | [v0.1](../translations/3rd-public/chapter_02/README.md) |
 | III 분별세품 | [차례 · 150](../translations/1st-draft/chapter_03/Yasomitra_Lokanirdesa_III_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_03/감수현황.md) | [v0.1](../translations/3rd-public/chapter_03/README.md) |
 | IV 분별업품 | [차례 · 192](../translations/1st-draft/chapter_04/Yasomitra_Karmanirdesa_IV_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_04/감수현황.md) | [v0.1](../translations/3rd-public/chapter_04/README.md) |
-| V 분별수면품 | [차례 · 93](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_00_상세목차.md) | 품 감수 전 | 윤문 전 |
-| VI 분별현성품 | [차례 · 123](../translations/1st-draft/chapter_06/Yasomitra_Pudgalamarganirdesa_VI_00_상세목차.md) | 품 감수 전 | 윤문 전 |
-| VII 분별지품 | [차례 · 68](../translations/1st-draft/chapter_07/Yasomitra_Jnananirdesa_VII_00_상세목차.md) | 품 감수 전 | 윤문 전 |
-| VIII 분별정품 | [차례 · 56](../translations/1st-draft/chapter_08/Yasomitra_Samapattinirdesa_VIII_00_상세목차.md) | 품 감수 전 | 윤문 전 |
-| IX 파집아품 | [차례 · 47](../translations/1st-draft/chapter_09/Yasomitra_Pudgalaviniscaya_IX_00_상세목차.md) | [시범 IX-02-001](../translations/2nd-academic/chapter_09/IX-02-001.md) | 윤문 전 |
+| V 분별수면품 | [차례 · 93](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_05/감수현황.md) | [v0.1](../translations/3rd-public/chapter_05/README.md) |
+| VI 분별현성품 | [차례 · 123](../translations/1st-draft/chapter_06/Yasomitra_Pudgalamarganirdesa_VI_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_06/감수현황.md) | [v0.1](../translations/3rd-public/chapter_06/README.md) |
+| VII 분별지품 | [차례 · 68](../translations/1st-draft/chapter_07/Yasomitra_Jnananirdesa_VII_00_상세목차.md) | [v0.1](../translations/2nd-academic/chapter_07/감수현황.md) | [v0.1](../translations/3rd-public/chapter_07/README.md) |
+| VIII 분별정품 | [차례 · 56](../translations/1st-draft/chapter_08/Yasomitra_Samapattinirdesa_VIII_00_상세목차.md) | [v0.1 · 56](../translations/2nd-academic/chapter_08/감수현황.md) | [v0.1 · 56](../translations/3rd-public/chapter_08/README.md) |
+| IX 파집아품 | [차례 · 47](../translations/1st-draft/chapter_09/Yasomitra_Pudgalaviniscaya_IX_00_상세목차.md) | [v0.1 · 47](../translations/2nd-academic/chapter_09/감수현황.md) | [v0.1 · 47](../translations/3rd-public/chapter_09/README.md) |
 
-품 단위 학술 감수를 이어 갈 때의 다음 범위는 제5품이다. [제5품 대본과 편집 안내](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_README_대본과편집안내.md) · [제5품 용어와 독법](../translations/1st-draft/chapter_05/Yasomitra_Anusayanirdesa_V_용어와독법기록.md)
+제9품은 품머리에서 전서 권말의 길상구까지 네 글로 읽을 수 있다. [제9품 대중윤문본 차례](../translations/3rd-public/chapter_09/README.md) · [학술본 차례와 후속 정오](../translations/2nd-academic/chapter_09/감수현황.md)
 
-공통용어집 v1.5는 이관 전 130개 번호를 보존하고 제1품에서 13개, 제2품에서 5개, 제3품에서 3개 표제어를 보충했다. 215개 대표 용례 가운데 제1품 111행, 제2품 53행, 제3품 47행, 제4품 2행에는 1·2·3차의 역문을 함께 싣는다. [공통용어집](../agents/glossary/README.md) · [두 한역과 세 판본 대조](../agents/glossary/판본대조표.md) · [제1품 21개 검토 묶음](../agents/glossary/제1품-용어검토-21묶음.md)
+공통용어집 v1.15에는 이관 전 표제어 130개와 제1품에서 보충한 13개, 제2품에서 보충한 5개, 제3품에서 보충한 3개, 제9품에서 보충한 보특가라가 실려 있다. 229개 대표 용례 가운데 제1품 111행, 제2품 53행, 제3품 47행, 제4품 2행, 제5품 3행, 제6품의 세 지혜와 염·이욕 대상 4행, 제7품의 ‘법’과 ‘앎’ 2행, 제8품의 삼마지·사무량의 평정·정법 3행, 제9품의 보특가라·무기·상속·기억 4행에 1·2·3차 역문을 함께 실었다. [공통용어집](../agents/glossary/README.md) · [두 한역과 세 판본 대조](../agents/glossary/판본대조표.md) · [제1품 21개 검토 묶음](../agents/glossary/제1품-용어검토-21묶음.md)
 
 아래 1–6절은 2026-11-28 이관에서 확인한 자료와 범위다. 당시 JSON과 보고서는 해당 시점의 고정판으로 연결한다. 현행 원고와 사용 중인 검수 명령은 위 차례 및 [로컬 검수 도구](../agents/guides/tools.md)를 참조한다.
 
@@ -210,3 +210,21 @@ GRETIL XML과 HTML은 동일 전사 계열이다. 독립된 두 판본의 일치
 ### 이후 품의 번역
 
 이관 당시 위 집계에서 확인한 완역은 제1·2·3품이다. 제4품은 이후 품별 자료에서 192개 대역을 확인하여 2차 학술본과 3차 대중윤문본을 마련했다. [제4품 학술본](../translations/2nd-academic/chapter_04/감수현황.md) · [제4품 대중윤문본](../translations/3rd-public/chapter_04/README.md)
+
+제5품은 이후 54절·93대역의 2차 학술 감수와 3차 대중윤문을 마쳤다. 초고의 독법 59건을 인쇄면과 대조한 근거 및 티베트어 보충 구간을 현행 판에서 찾을 수 있다. [제5품 학술본과 인용 안내](../translations/2nd-academic/chapter_05/감수현황.md) · [초고 독법과 현행 판독](../translations/2nd-academic/chapter_05/교정기록.md#first-readings) · [제5품 대중윤문본과 두 판의 검토](../translations/3rd-public/chapter_05/README.md#review)
+
+제6품은 9개 원고 63절·123대역을 범어와 대조했다. 51대역의 역문을 고치고 63대역에 판독·대조주 78건을 달았다. [제6품 학술본과 인용 안내](../translations/2nd-academic/chapter_06/감수현황.md) · [교정 전후와 근거](../translations/2nd-academic/chapter_06/교정기록.md#changes) · [주요 용어 14묶음](../translations/2nd-academic/chapter_06/용어검토.md)
+
+같은 학술본 v0.1을 저본으로 63절·123대역 전체의 대중윤문본 v0.1을 완성했다. 각 대역에서 범어와 역주로 돌아갈 수 있으며, 아홉 글에 비교표 9개와 독해 질문·풀이 18쌍이 있다. [대중윤문본 차례](../translations/3rd-public/chapter_06/README.md) · [학술 감수와 윤문을 맞대어 읽은 대목](../translations/3rd-public/chapter_06/README.md#review)
+
+제7품은 5개 원고 41절·68대역을 범어와 대조했다. 41대역의 역문을 고쳤고 39대역에 판독·대조주 58건을 달았다. [제7품 학술본과 인용 안내](../translations/2nd-academic/chapter_07/감수현황.md) · [교정 전후와 어구별 근거](../translations/2nd-academic/chapter_07/교정기록.md#changes) · [주요 용어 16묶음](../translations/2nd-academic/chapter_07/용어검토.md)
+
+제7품 학술본 v0.1을 저본으로 다섯 원고·41절·68대역 전체를 대중윤문했다. 판독·대조주 58건과 용어주 16건을 어구에 연결했고, 두 판을 대조하며 확인한 한자 병기 2건은 학술본 정오에 실었다. [윤문본의 다섯 글](../translations/3rd-public/chapter_07/README.md) · [두 단계의 검토와 지침 반영](../translations/3rd-public/chapter_07/README.md#review) · [학술본 후속 정오](../translations/2nd-academic/chapter_07/교정기록.md#public-errata)
+
+제8 분별정품은 네 원고 27절·56대역(VIII-01-001–VIII-04-017)을 범어와 대조했다. 53대역의 역문을 고치고 3대역의 한자 병기를 정비했다. 41대역에 판독주 54건을 붙이고 그 가운데 판정이 남은 27건을 어구별로 정리했다. [제8품 학술본과 인용 안내](../translations/2nd-academic/chapter_08/감수현황.md) · [교정 전후와 판면 근거](../translations/2nd-academic/chapter_08/교정기록.md) · [주요 용어 17묶음](../translations/2nd-academic/chapter_08/용어검토.md)
+
+제8품 학술본 v0.1을 저본으로 네 원고의 434문단·56대역을 대중윤문했다. 54개 판독주와 17개 용어주를 이었고, W 674.24의 신식·신근에 관한 교감주 근거를 학술본 교정 기록에 보충했다. [대중윤문본의 네 글](../translations/3rd-public/chapter_08/README.md) · [두 단계의 검토와 지침 반영](../translations/3rd-public/chapter_08/README.md#review) · [신식과 신근의 후속 판독](../translations/2nd-academic/chapter_08/교정기록.md#public-viii-02-004)
+
+제9 파집아품 2차 학술본 v0.1은 네 원고 47절·47대역(IX-01-001–IX-04-010)이다. 오기하라 697–723쪽의 표제부터 전서 권말까지 범어와 한국어를 대조했다. 35대역에 판독주 49건을 붙였고 미결 27건은 어구별로 표시했다. 기존 시범 대역은 통합본에서 한 번만 센다. [판과 확인 범위](../translations/2nd-academic/chapter_09/감수현황.md) · [교정 전후와 판면](../translations/2nd-academic/chapter_09/교정기록.md) · [주요 용어 19묶음](../translations/2nd-academic/chapter_09/용어검토.md) · [시범 감수 보존본](../translations/2nd-academic/chapter_09/IX-02-001.md)
+
+제9품 학술본 v0.1의 420문단·47대역을 네 글로 윤문했다. 판독주 49건과 용어주 19건을 잇고, 두 뿔과 소유자의 비유에서 잘못 붙은 所依 두 곳을 판면 대조에 따라 바로잡았다. [대중윤문본과 판 정보](../translations/3rd-public/chapter_09/README.md#edition) · [두 단계의 검토와 지침 반영](../translations/3rd-public/chapter_09/README.md#review) · [학술본 v0.1의 후속 정오](../translations/2nd-academic/chapter_09/교정기록.md#public-corrections)

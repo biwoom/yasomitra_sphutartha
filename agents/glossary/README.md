@@ -2,17 +2,27 @@
 
 [공통용어집](README.md) · [판본 대조표](판본대조표.md) · [제1품 21개 검토 묶음](제1품-용어검토-21묶음.md) · [한국어 찾아보기](한국어-찾아보기.md)
 
-**v1.5 · 2026-12-01 · 기획 biwoom.github.io**
+**v1.15 · 2026-12-02 · 기획 biwoom.github.io**
 
 같은 범어가 문맥에 따라 어떻게 달리 읽히는지 살피는 용어집이다. 범어와 번호로 찾으면 기본역과 뜻풀이가 나오고, 번호 옆의 대조 링크를 열면 두 한역과 세 한국어 판본의 실제 표현을 읽을 수 있다. 한국어로 읽다가 막힌 경우에는 찾아보기에서 본문 표현을 바로 찾을 수 있다.
 
-이관 전의 **YSM-T0001–YSM-T0130**은 번호와 범어 표제를 그대로 이어받았다. 제1품 검토표에서 기존 번호가 없던 말 12개에 **0131–0142**를 부여하고, 행온 문답에서 의도와 나란히 논한 *chanda*를 **0143**으로 보충했다. 제2품 대조에서 0144–0148을, 제3품 대조에서 0149–0151을 추가했다. 한 번호 아래 뜻이 여럿이면 대조표에서 문맥별로 행을 나눴다. [이관 전 130행 원표](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv) · [제1품 2차 용어검토표](../../translations/2nd-academic/chapter_01/용어검토.md)
+이관 전의 **YSM-T0001–YSM-T0130**은 번호와 범어 표제를 그대로 이어받았다. 제1품 검토표에서 기존 번호가 없던 말 12개에 **0131–0142**를 부여하고, 행온 문답에서 의도와 나란히 논한 *chanda*를 **0143**으로 보충했다. 제2품 대조에서 0144–0148을, 제3품 대조에서 0149–0151을 추가했다. 제9품에서는 보특가라에 0152를 부여했다. 한 번호 아래 뜻이 여럿이면 대조표에서 문맥별로 행을 나눴다. [이관 전 130행 원표](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv) · [제1품 2차 용어검토표](../../translations/2nd-academic/chapter_01/용어검토.md)
 
 **이관 표기**는 당시의 채택역·판정·문맥 주의이다. 판정 문자를 누르면 원표의 해당 행에서 이관 당시의 근거 위치까지 볼 수 있다. G는 공통 지침 채택, L은 대역 용례 확인, P는 문맥 한정 잠정역을 뜻한다. **기본역**은 이 용어집에서 먼저 찾아볼 한국어 이름이다. 제1·2·3품은 모두 대조표에서 1차 초고, 2차 학술본과 3차 대중윤문본의 같은 대역을 비교할 수 있다. 제3품에서는 47개 용례를 실었다. 다른 품의 초고에만 근거하는 기본역은 그 품을 감수할 때 다시 판단한다. ‘내속인’과 ‘계기인’은 이 판에서도 잠정역이다. [제2품 용어 검토](../../translations/2nd-academic/chapter_02/용어검토.md) · [제2품 대중윤문본](../../translations/3rd-public/chapter_02/README.md) · [제3품 대중윤문본](../../translations/3rd-public/chapter_03/README.md)
 
 제4 분별업품의 표·무표, 의도, 율의와 복업사는 해당 품의 용어 검토에서 확인할 수 있다. 범어 원어에서 본론의 두 한역과 학술본·대중윤문본의 같은 대역으로 연결된다. [제4품 용어 검토](../../translations/2nd-academic/chapter_04/용어검토.md)
 
-[법과 분류](#s1) · [온·처·계와 물질](#s14) · [마음과 마음 작용](#s27) · [근·의지·획득과 번뇌](#s45) · [원인·조건과 결과](#s61) · [연기와 생존](#s79) · [논사·학파와 세계](#s99) · [부분·실체·수량과 그 밖의 용어](#s114) · [제1품에서 보충한 표제어](#s131) · [제2품에서 보충한 표제어](#s144) · [제3품에서 보충한 표제어](#s149)
+제5 분별수면품에서는 같은 ‘수면’으로 읽히는 번뇌 분류(隨眠)와 졸음(睡眠), 같은 한자 有漏로 적는 두 범어를 따로 풀이했다. 공통 대조표에서는 수면·변행인·후유의 1·2·3차 표현을 비교할 수 있다. [제5품 주요 용어 15묶음](../../translations/2nd-academic/chapter_05/용어검토.md) · [수면](판본대조표.md#t0059-2) · [변행인](판본대조표.md#t0065-3) · [후유](판본대조표.md#t0089)
+
+제6 분별현성품에서는 들음·사유·닦음에서 생기는 세 지혜를 어떻게 구별하는지, 염(厭)과 이욕의 대상을 가리키는 *vastu*가 연기에서 말하는 ‘기반’과 어떻게 다른지 볼 수 있다. [제6품 윤문본과 읽기 안내](../../translations/3rd-public/chapter_06/README.md) · [제6품 용어 14묶음](../../translations/2nd-academic/chapter_06/용어검토.md) · [세 지혜](판본대조표.md#t0134-2) · [염과 이욕의 대상](판본대조표.md#t0151-2)
+
+제7 분별지품에서는 *jñāna*를 단독으로 정의할 때 ‘앎’으로 풀고, 십지(十智)의 개별 이름에서는 법지·류지·타심지 같은 분류명을 쓴다. 말에 대한 무애해(詞無礙解)와 네 무애해(四無礙解)의 표기도 구별했다. [앎의 세 판본](판본대조표.md#t0030) · [제7품 주요 용어 16묶음](../../translations/2nd-academic/chapter_07/용어검토.md)
+
+제8 분별정품은 한 대상에 모인 마음과 삼마지의 관계, 사무량의 평정, 교법과 증법의 존속을 다룬다. 공통 대조표에서 세친 본론의 두 한역과 주석의 초고·학술본·대중윤문본을 함께 읽을 수 있다. [제8품 주요 용어 17묶음](../../translations/2nd-academic/chapter_08/용어검토.md) · [제8품 대중윤문본](../../translations/3rd-public/chapter_08/README.md#terms)
+
+제9 파집아품은 보특가라를 현장역의 補特伽羅와 진제역의 我·人에 대조하고, 답변하지 않은 문제·과거 경험의 기억·윤회의 상속을 같은 표제어의 다른 용례에 연결했다. [제9품 용어 19묶음](../../translations/2nd-academic/chapter_09/용어검토.md) · [보특가라](판본대조표.md#t0152) · [제9품 대중윤문본 용어 길잡이](../../translations/3rd-public/chapter_09/README.md#terms)
+
+[법과 분류](#s1) · [온·처·계와 물질](#s14) · [마음과 마음 작용](#s27) · [근·의지·획득과 번뇌](#s45) · [원인·조건과 결과](#s61) · [연기와 생존](#s79) · [논사·학파와 세계](#s99) · [부분·실체·수량과 그 밖의 용어](#s114) · [제1품에서 보충한 표제어](#s131) · [제2품에서 보충한 표제어](#s144) · [제3품에서 보충한 표제어](#s149) · [제9품에서 보충한 표제어](#s152)
 
 
 <a id="s1"></a>
@@ -21,7 +31,7 @@
 
 | 고유 번호 · 대조 | 범어 표제 | 이관 표기 · 판정 | 기본역 · 처음 읽는 이를 위한 뜻풀이 |
 |---|---|---|---|
-| <a id="t0001"></a>[YSM-T0001](판본대조표.md#t0001) | *dharma* | 법 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L2)<br>일반적 사물·가르침·분류항을 문맥으로 구별 | **법**. 분석의 대상이 되는 현상. 부처의 가르침을 가리킬 때도 있다. |
+| <a id="t0001"></a>[YSM-T0001](판본대조표.md#t0001) | *dharma* | 법 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L2)<br>일반적 사물·가르침·분류항을 문맥으로 구별 | **법**. 분석의 대상이 되는 현상. 제7품에서 야쇼미뜨라는 설하는 가르침, 실천하는 팔정도, 귀의의 대상인 열반을 구별한다. [세 가지 용례](판본대조표.md#t0001-2)<br>[정법의 두 가지 뜻](판본대조표.md#t0001-3) |
 | <a id="t0002"></a>[YSM-T0002](판본대조표.md#t0002) | *saṃskṛta* | 유위 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L3)<br>원인과 조건에 의해 생긴 법의 분류 | **유위**. 원인과 조건에 의존해 생겨나고 사라지는 것. |
 | <a id="t0003"></a>[YSM-T0003](판본대조표.md#t0003) | *asaṃskṛta* | 무위 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L4)<br>유위와 구별하며 특정 학파의 무위 목록을 보편화하지 않음 | **무위**. 원인과 조건으로 지어지지 않는 법을 가리키는 분류명. |
 | <a id="t0004"></a>[YSM-T0004](판본대조표.md#t0004) | *sāsrava* | 유루 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L5)<br>번뇌의 소연이 된다는 사실만으로 일괄 판정하지 않음 | **유루**. 번뇌가 그 법을 따라 자랄 수 있다는 점에서 붙인 분류명. |
@@ -30,7 +40,7 @@
 | <a id="t0007"></a>[YSM-T0007](판본대조표.md#t0007) | *akliṣṭa* | 불염오 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L8)<br>무루와 동일하지 않음 | **불염오**. 번뇌에 물들지 않은 성질. 어떤 무지는 이 범주에 들 수 있다. |
 | <a id="t0008"></a>[YSM-T0008](판본대조표.md#t0008) | *kuśala* | 선 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L9)<br>선성 및 선법의 분류 | **선**. 행위나 마음의 성질을 선·불선·무기로 나눌 때의 첫째 부류. |
 | <a id="t0009"></a>[YSM-T0009](판본대조표.md#t0009) | *akuśala* | 불선 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L10)<br>무기와 구별 | **불선**. 행위나 마음이 해로운 결과를 낳는 성질. |
-| <a id="t0010"></a>[YSM-T0010](판본대조표.md#t0010) | *avyākṛta* | 무기 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L11)<br>유부무기와 무부무기를 구별 | **무기**. 선과 불선 가운데 어느 쪽으로도 규정되지 않는 성질. |
+| <a id="t0010"></a>[YSM-T0010](판본대조표.md#t0010) | *avyākṛta* | 무기 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L11)<br>유부무기와 무부무기를 구별 | **무기(無記)**. 선·불선의 분류에서는 어느 쪽으로도 규정되지 않는 성질이다. 경의 문답에서는 확정적 답을 주지 않은 문제를 가리킨다. [제9품의 열네 물음](판본대조표.md#t0010-2) |
 | <a id="t0011"></a>[YSM-T0011](판본대조표.md#t0011) | *nivṛtāvyākṛta* | 유부무기 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L12)<br>염오성과 윤리적 선불선 분류를 구별 | **유부무기**. 선·불선으로 분류되지는 않으나 번뇌의 가림은 있는 경우. |
 | <a id="t0012"></a>[YSM-T0012](판본대조표.md#t0012) | *anivṛtāvyākṛta* | 무부무기 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L13)<br>번뇌와 상응한다는 뜻을 무기법 전부에 적용하지 않음 | **무부무기**. 선·불선으로 분류되지 않으며 번뇌의 가림도 없는 경우. |
 | <a id="t0013"></a>[YSM-T0013](판본대조표.md#t0013) | *āsrava* | 누(漏) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L14)<br>sāsrava·anāsrava는 각각 유루·무루 | **번뇌**. 유루·무루의 이름을 설명할 때 ‘누’라고 부르는 번뇌. 원어를 따질 때는 kleśa와 구별한다.<br>[경에서 아직 남아 있는 번뇌를 다한다고 말할 때](판본대조표.md#t0013-2)<br>[앎과 양립하지 않는 번뇌의 발생](판본대조표.md#t0013-3) |
@@ -64,13 +74,13 @@
 | <a id="t0027"></a>[YSM-T0027](판본대조표.md#t0027) | *citta* | 심 · 마음 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L28)<br>vitarka의 심(尋)과 구별 | **마음**. 대상을 알아차리는 작용의 중심. 여기서 ‘심’의 한자는 心이다. |
 | <a id="t0028"></a>[YSM-T0028](판본대조표.md#t0028) | *caitta / caitasika* | 심소 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L29)<br>심과 함께 생기더라도 동일한 법으로 합치지 않음 | **심소**. 느낌·의도처럼 마음과 함께 일어나 각기 다른 일을 하는 작용. |
 | <a id="t0029"></a>[YSM-T0029](판본대조표.md#t0029) | *prajñā* | 혜 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L30)<br>jñāna 지와 구별 | **지혜**. 대상을 살펴 법을 가려내는 마음 작용. 무루혜·혜온은 분류명이다. |
-| <a id="t0030"></a>[YSM-T0030](판본대조표.md#t0030) | *jñāna* | 지 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L31)<br>prajñā 혜와 구별 | **앎**. 무엇을 아는 작용. 지혜·견해와 범위를 비교할 때 독립된 술어로 읽는다.<br>[무지를 대치하는 무루의 앎](판본대조표.md#t0030-2) |
+| <a id="t0030"></a>[YSM-T0030](판본대조표.md#t0030) | *jñāna* | 지 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L31)<br>prajñā 혜와 구별 | **앎**. 무엇을 아는 작용. 지혜·견해와 범위를 비교할 때 독립된 술어로 읽는다.<br>[제7품의 앎과 지혜](../../translations/2nd-academic/chapter_07/용어검토.md#term-03) · [무지를 대치하는 무루의 앎](판본대조표.md#t0030-2) |
 | <a id="t0031"></a>[YSM-T0031](판본대조표.md#t0031) | *vedanā* | 수(受) · [L](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L32)<br>수명·수생·수행과 동음 구별 | **느낌**. 즐겁거나 괴롭거나 그 어느 쪽도 아닌 것으로 경험하는 마음 작용.<br>[연기의 고리 가운데 느낌이 두드러지는 시기](판본대조표.md#t0031-2) |
 | <a id="t0032"></a>[YSM-T0032](판본대조표.md#t0032) | *sukha* | 낙 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L33)<br>일반 문맥에서는 즐거움·행복 가능 · 낙근과 범위 확인 | **즐거움**. 기분 좋게 경험되는 느낌. 감수 기능의 분류에서는 낙근이라고 한다. |
 | <a id="t0033"></a>[YSM-T0033](판본대조표.md#t0033) | *duḥkha* | 고 · 괴로움 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L34)<br>고근·고제·일반 고통의 문맥을 구별 | **괴로움**. 괴롭게 경험되는 느낌. 고제에서 고가 포괄하는 범위는 더 넓다. |
 | <a id="t0034"></a>[YSM-T0034](판본대조표.md#t0034) | *saumanasya* | 희 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L35)<br>śraddhā 신과 다르며 prīti와의 대응은 문맥별 검토 | **기쁨**. 마음으로 느끼는 기쁨. 근의 목록에서는 희근이다. |
 | <a id="t0035"></a>[YSM-T0035](판본대조표.md#t0035) | *daurmanasya* | 우 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L36)<br>신수인 고와 구별 | **근심**. 마음으로 느끼는 괴로움. 근의 목록에서는 우근이다. |
-| <a id="t0036"></a>[YSM-T0036](판본대조표.md#t0036) | *upekṣā* | 사(捨) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L37)<br>vicāra 사(伺), cetanā 사(思)와 구별 | **평온한 느낌**. 느낌의 분류에서는 즐겁지도 괴롭지도 않은 느낌. 평정이라는 별도 마음 작용과 문맥을 가른다.<br>[다섯 느낌의 근 가운데 사근](판본대조표.md#t0036-2)<br>[선한 마음 작용으로서의 평정](판본대조표.md#t0036-3) |
+| <a id="t0036"></a>[YSM-T0036](판본대조표.md#t0036) | *upekṣā* | 사(捨) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L37)<br>vicāra 사(伺), cetanā 사(思)와 구별 | **평온한 느낌**. 느낌의 분류에서는 즐겁지도 괴롭지도 않은 느낌. 평정이라는 별도 마음 작용과 문맥을 가른다.<br>[다섯 느낌의 근 가운데 사근](판본대조표.md#t0036-2)<br>[선한 마음 작용으로서의 평정](판본대조표.md#t0036-3)<br>[사무량의 평정](판본대조표.md#t0036-4) |
 | <a id="t0037"></a>[YSM-T0037](판본대조표.md#t0037) | *vitarka* | 심(尋) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L38)<br>citta 심(心)과 구별 | **심(尋)**. 마음이 대상을 거칠게 살피는 작용. 사(伺)와 함께 논할 때 두 작용의 선후를 전제하지 않는다.<br>[말을 일으키는 거친 작용](판본대조표.md#t0037-2) |
 | <a id="t0038"></a>[YSM-T0038](판본대조표.md#t0038) | *vicāra* | 사(伺) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L39)<br>사(捨)·사(思)와 구별 | **사(伺)**. 마음이 대상을 미세하게 살피는 작용. 함께 일어날 수 있는지를 두고 논쟁한다.<br>[말을 일으키는 미세한 작용](판본대조표.md#t0038-2) |
 | <a id="t0039"></a>[YSM-T0039](판본대조표.md#t0039) | *cetanā* | 사(思) · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L40)<br>운동을 뜻하는 승론의 karman과 혼동하지 않음 | **의도**. 마음을 움직여 어떤 행위를 하게 하는 작용. 경에서 행온을 설명할 때 대표로 든다.<br>[열 가지 마음 작용 가운데 의도. 진제역은 作意](판본대조표.md#t0039-2) · [의도한 뒤에 하는 행위. 동족어 cetayitvā의 풀이](판본대조표.md#t0039-3)<br>[의도에서 일어났다는 다른 논사의 풀이](판본대조표.md#t0039-4) |
@@ -95,7 +105,7 @@
 | <a id="t0051"></a>[YSM-T0051](판본대조표.md#t0051) | *ādhāra* | 의지처 · 받침 · [L](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L52)<br>A2의 원격성 및 세계의 받침 문맥을 구별 · 대종으로 일괄 확정하지 않음 | **의지처**. 무엇을 받쳐 주거나 떠받치는 것. 세계가 무엇 위에 서 있는지를 논하는 경우도 있다.<br>[세계의 층을 받치는 바탕](판본대조표.md#t0051-2) |
 | <a id="t0052"></a>[YSM-T0052](판본대조표.md#t0052) | *ālambana* | 소연 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L53)<br>의지처나 소재지와 바꾸지 않음 | **소연**. 마음이 알아차리는 대상으로 삼는 것. |
 | <a id="t0053"></a>[YSM-T0053](판본대조표.md#t0053) | *saṃprayoga* | 상응 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L54)<br>구유·결합 일반과 문맥별 구별 | **상응**. 마음과 마음 작용이 함께 일어나 일정한 조건을 공유하는 관계. |
-| <a id="t0054"></a>[YSM-T0054](판본대조표.md#t0054) | *saṃtāna* | 상속 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L55)<br>pratisaṃdhi 결생과 구별 | **상속**. 찰나마다 생겨나고 사라지는 법들이 서로 이어지는 흐름. |
+| <a id="t0054"></a>[YSM-T0054](판본대조표.md#t0054) | *saṃtāna* | 상속 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L55)<br>pratisaṃdhi 결생과 구별 | **상속**. 찰나마다 생겨나고 사라지는 법들이 서로 이어지는 흐름.<br>[묘안과 부처의 한 상속](판본대조표.md#t0054-2) |
 | <a id="t0055"></a>[YSM-T0055](판본대조표.md#t0055) | *prāpti* | 득 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L56)<br>pratilambha 획득, samanvāgama 성취와 구별 | **득(得)**. 어떤 법을 얻거나 갖추고 있음을 설명하는 분류명.<br>[획득과 성취를 아우르는 교학 용어](판본대조표.md#t0055-2)<br>[화살이 다른 장소에 이르는 사건](판본대조표.md#t0055-3) |
 | <a id="t0056"></a>[YSM-T0056](판본대조표.md#t0056) | *pratilambha* | 획득 · [G](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L57)<br>득이라는 심불상응행과 일률적으로 동일시하지 않음 | **획득**. 전에 없었거나 잃었던 것을 새로 얻는 일.<br>[없었거나 잃은 법을 얻는 사건](판본대조표.md#t0056-2) |
 | <a id="t0057"></a>[YSM-T0057](판본대조표.md#t0057) | *samanvāgama* | 성취 · [L](https://github.com/biwoom/yasomitra_sphutartha/blob/a519913298487fa8d41c04e5a785b6057932ffb3/references/TERMINOLOGY.tsv#L58)<br>현재 현행과 동일하지 않음 | **성취**. 이미 얻은 법을 갖추고 있는 상태. 지금 그 법이 작용하는지와는 별개의 물음이다.<br>[획득한 법을 이후에도 갖추는 상태](판본대조표.md#t0057-2) |
@@ -210,9 +220,9 @@
 | <a id="t0131"></a>[YSM-T0131](판본대조표.md#t0131) | *ajñāna* | 이번 판 보충 | **무지**. 알지 못함. 번뇌에 물들었는지를 가를 때 쓰며, 모든 무지가 곧 무명인 것은 아니다. |
 | <a id="t0132"></a>[YSM-T0132](판본대조표.md#t0132) | *akliṣṭam ajñānam* | 이번 판 보충 | **불염오무지**. 번뇌의 물듦이 없어도 특정한 사정을 알지 못하는 경우. 성문·독각과 부처를 비교할 때 쓰인다. |
 | <a id="t0133"></a>[YSM-T0133](판본대조표.md#t0133) | *dharmapravicaya* | 이번 판 보충 | **법을 가려 살핌**. 지혜가 법들의 성격을 살펴 분별하는 일.<br>[혜가 대상을 분별하는 작용](판본대조표.md#t0133-2) |
-| <a id="t0134"></a>[YSM-T0134](판본대조표.md#t0134) | *śrutamayī prajñā* | 이번 판 보충 | **문소성혜**. 다른 이의 가르침을 들음으로써 생긴 지혜. |
-| <a id="t0135"></a>[YSM-T0135](판본대조표.md#t0135) | *cintāmayī prajñā* | 이번 판 보충 | **사소성혜**. 들은 가르침을 이치에 맞게 숙고하여 생긴 지혜. |
-| <a id="t0136"></a>[YSM-T0136](판본대조표.md#t0136) | *bhāvanāmayī prajñā* | 이번 판 보충 | **수소성혜**. 집중하여 거듭 닦음으로써 생긴 지혜. |
+| <a id="t0134"></a>[YSM-T0134](판본대조표.md#t0134) | *śrutamayī prajñā* | 이번 판 보충 | **문소성혜**. 다른 이의 가르침을 들음으로써 생긴 지혜. [제6품 대조](판본대조표.md#t0134-2) |
+| <a id="t0135"></a>[YSM-T0135](판본대조표.md#t0135) | *cintāmayī prajñā* | 이번 판 보충 | **사소성혜**. 들은 가르침을 이치에 맞게 숙고하여 생긴 지혜. [제6품 대조](판본대조표.md#t0135-2) |
+| <a id="t0136"></a>[YSM-T0136](판본대조표.md#t0136) | *bhāvanāmayī prajñā* | 이번 판 보충 | **수소성혜**. 집중하여 거듭 닦음으로써 생긴 지혜. [제6품 대조](판본대조표.md#t0136-2) |
 | <a id="t0137"></a>[YSM-T0137](판본대조표.md#t0137) | *karman* | 이번 판 보충 | **업(業)**. 행위와 그 작용을 말한다. 범어 문법에서 같은 낱말은 동작이 미치는 목적어를 뜻한다.<br>[행위를 뜻하는 업](판본대조표.md#t0137-2) · [경례라는 행위 자체를 가리키는 일상 용법](판본대조표.md#t0137-3)<br>[승론의 운동과 그 운동의 원인](판본대조표.md#t0137-4) |
 | <a id="t0138"></a>[YSM-T0138](판본대조표.md#t0138) | *saṃjñā* | 이번 판 보충 | **알아봄**. 표지를 취해 대상을 무엇이라고 알아보는 마음 작용. 문법의 용례에서는 이름 또는 명칭을 뜻한다.<br>[문법 규칙에서 정하는 이름](판본대조표.md#t0138-2) · [특정인의 이름을 가리키는 개별 명칭](판본대조표.md#t0138-3)<br>[데바닷따라는 사회적 명칭](판본대조표.md#t0138-4)<br>[명칭으로 말미암아 일어나는 마음 작용](판본대조표.md#t0138-5) |
 | <a id="t0139"></a>[YSM-T0139](판본대조표.md#t0139) | *viṣaya* | 이번 판 보충 | **작용이 미치는 대상**. 눈 등 감관이나 마음의 작용이 미치는 범위. |
@@ -227,8 +237,8 @@
 
 | 고유 번호 · 대조 | 범어 표제 | 이관 표기 · 판정 | 기본역 · 처음 읽는 이를 위한 뜻풀이 |
 |---|---|---|---|
-| <a id="t0144"></a>[YSM-T0144](판본대조표.md#t0144) | *smṛti* | 제2품 검토 | **염(念)**. 대상을 잊지 않고 마음에 새겨 두는 작용.<br>[염의 정의에서 잊지 않음을 읽는 근거](판본대조표.md#t0144) |
-| <a id="t0145"></a>[YSM-T0145](판본대조표.md#t0145) | *samādhi* | 제2품 검토 | **삼매(三摩地)**. 마음이 하나의 대상에 모이는 작용. 문맥에 따라 선정을 닦아 성취한 강한 집중을 가리킨다.<br>[대지법의 삼매](판본대조표.md#t0145) |
+| <a id="t0144"></a>[YSM-T0144](판본대조표.md#t0144) | *smṛti* | 제2품 검토 | **염(念)**. 대상을 잊지 않고 마음에 새겨 두는 작용.<br>[염의 정의에서 잊지 않음을 읽는 근거](판본대조표.md#t0144)<br>[경험한 대상의 기억](판본대조표.md#t0144-2) |
+| <a id="t0145"></a>[YSM-T0145](판본대조표.md#t0145) | *samādhi* | 제2품 검토 | **삼매(三摩地)**. 마음이 하나의 대상에 모이는 작용. 문맥에 따라 선정을 닦아 성취한 강한 집중을 가리킨다.<br>[대지법의 삼매](판본대조표.md#t0145)<br>[제8품의 삼마지 논쟁](판본대조표.md#t0145-2) |
 | <a id="t0146"></a>[YSM-T0146](판본대조표.md#t0146) | *jāti* | 제2품 검토 | **생(生)·출생 신분**. 유위상에서는 법이 생겨남을 뜻한다. 유정을 나눌 때는 바라문 등 사람이 태어난 신분을 뜻한다.<br>[바라문 등 출생에 따른 신분](판본대조표.md#t0146)<br>[유위법을 생겨나게 하는 생상](판본대조표.md#t0146-2) |
 | <a id="t0147"></a>[YSM-T0147](판본대조표.md#t0147) | *hetu* | 제2품 검토 | **원인·논거**. 법을 생기게 하는 원인 또는 추론에서 주장을 뒷받침하는 이유.<br>[발생의 원인을 여섯으로 분류함](판본대조표.md#t0147)<br>[자재천을 유일한 원인으로 주장하는 근거](판본대조표.md#t0147-2) |
 | <a id="t0148"></a>[YSM-T0148](판본대조표.md#t0148) | *kaukṛtya* | 제2품 검토 | **악작(惡作)·뉘우침**. 잘못 행한 일을 대상으로 뒤에 뉘우치는 마음 작용. 하지 않은 일을 뉘우치는 경우도 포함한다.<br>[행위에 대한 뒤늦은 뉘우침](판본대조표.md#t0148) |
@@ -241,7 +251,15 @@
 |---|---|---|---|
 | <a id="t0149"></a>[YSM-T0149](판본대조표.md#t0149) | *bimba* | 제3품 검토 | **본래 형상**. 얼굴이 거울에 비칠 때 비치는 쪽의 원래 모습을 가리킨다. |
 | <a id="t0150"></a>[YSM-T0150](판본대조표.md#t0150) | *pratibimba* | 제3품 검토 | **영상**. 본래 형상이 거울이나 물에 비쳐 보이는 모습. 이 논쟁에서는 영상이 별개의 실물인지가 쟁점이다. |
-| <a id="t0151"></a>[YSM-T0151](판본대조표.md#t0151) | *vastu* | 제3품 검토 | **기반·사(事)**. 식 등 일곱 연기지가 번뇌와 업이 의지하는 바라는 뜻이다. |
+| <a id="t0151"></a>[YSM-T0151](판본대조표.md#t0151) | *vastu* | 제3품 검토 | **기반·대상(事)**. 제3품에서는 일곱 연기지가 번뇌와 업이 의지하는 기반이고, 제6품에서는 염과 이욕이 향하는 대상이다. [제6품 대조](판본대조표.md#t0151-2) |
+
+<a id="s152"></a>
+
+## 제9품에서 보충한 표제어
+
+| 고유 번호 · 대조 | 범어 표제 | 이관 표기 · 판정 | 기본역 · 처음 읽는 이를 위한 뜻풀이 |
+|---|---|---|---|
+| <a id="t0152"></a>[YSM-T0152](판본대조표.md#t0152) | *pudgala* | 제9품 검토 | **보특가라(補特伽羅)**. 한 사람을 가리키는 말. 제9품에서는 온에 의거해 사람이라 부르는 일과, 그 사람이 실체로 존재하는지를 구별하여 논한다. 진제역은 문맥에 따라 我 또는 人을 쓴다. [두 한역과 주석의 판단](판본대조표.md#t0152) · [짐을 지는 이](../../translations/2nd-academic/chapter_09/용어검토.md#term-09) |
 
 ## 다음 판에서 용례를 더할 때
 
@@ -249,6 +267,6 @@
 
 ## 이 판의 대조 범위
 
-151개 표제어의 215개 용례를 수록했다. 제1품 111행, 제2품 53행, 제3품 47행, 제4품 2행에는 1·2·3차 표현을 실었다. 나머지 2행에는 해당 품의 1차 역문이 있다. 한역과의 관계는 해당 구절 115행, 다른 대목 83행, 주석 고유 14행, 확인 보류 3행이다.
+152개 표제어의 229개 용례를 수록했다. 제1품 111행, 제2품 53행, 제3품 47행, 제4품 2행, 제5품 3행, 제6품 4행, 제7품의 ‘법’과 ‘앎’ 2행, 제8품의 삼마지·사무량의 평정·정법 3행에서 한국어 세 판의 표현을 확인할 수 있다. 제9품 4행도 1차 초고·2차 학술본·3차 대중윤문본을 같은 대역에서 비교한다. 한역과의 관계는 해당 구절 128행, 다른 대목 83행, 주석 고유 15행, 확인 보류 3행이다.
 
 확인 보류는 수륜·금륜이 받침이라는 설명, 이야기가 성립할 인연, 뒤이은 물질의 질료인에 관한 한역 대응이다. [받침](판본대조표.md#t0051-2) · [이야기의 인연](판본대조표.md#t0067-2) · [질료인](판본대조표.md#t0096-2)

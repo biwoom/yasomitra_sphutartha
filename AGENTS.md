@@ -6,7 +6,7 @@
 
 1. [산출물 현황](docs/02_ARTIFACT_STATUS.md)에서 요청한 품과 판의 상태를 확인한다. 이어서 현재 품의 차례·교정 기록·용어 검토와 [작업 스킬](agents/skills/yasomitra-research-translation/SKILL.md)의 해당 작업 줄을 읽는다. 스킬을 자동으로 불러오지 않는 환경에서도 이 링크로 직접 읽는다.
 2. [공통 번역 기준](agents/guides/translation.md)과 [작업·재개 절차](agents/guides/workflow.md)를 적용한다. 요청에 맞춰 [1차 초고](agents/guides/draft.md), [2차 학술 감수](agents/guides/academic.md), [3차 대중윤문](agents/guides/public.md)의 지침을 읽는다. 출전과 직접 확인 범위는 [원천자료·서지](docs/03_SOURCE_AND_BIBLIOGRAPHY.md), 채택어와 문맥별 예외는 [공통용어집](agents/glossary/README.md)에서 확인한다.
-3. 작업하기 전에 해당 품·판·파일·첫째와 마지막 대역 ID를 특정한다. 이후 품으로 이어 가는 일반 요청에서는 제5품 2차 학술 감수부터 이어진다. 사용자가 작업 대상을 정한 경우 그 범위를 따른다.
+3. 작업하기 전에 해당 품·판·파일·첫째와 마지막 대역 ID를 특정한다. 제1–9품의 2차 학술 감수와 3차 대중윤문이 완료되었다. 후속 교정은 해당 품의 차례와 정오부터 확인한다. 사용자가 작업 대상을 정한 경우 그 범위를 따른다.
 
 ## 지켜야 할 기준
 
